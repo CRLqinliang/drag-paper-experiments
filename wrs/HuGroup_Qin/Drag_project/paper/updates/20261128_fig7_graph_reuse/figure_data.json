@@ -1,0 +1,159 @@
+{
+  "groups": {
+    "1->0": {
+      "n_task_seed_runs": 212,
+      "n_independent_tasks": 80,
+      "n_objects": 6,
+      "mean_components_s": [
+        3.0345550399951082,
+        9.331530063332563,
+        1.4714819679980475,
+        1.2212860539399937,
+        0.1199368085961099,
+        3.728795213580748
+      ],
+      "baseline_total_s": 12.366085103327672,
+      "optimized_total_s": 6.541500044114899,
+      "object_range_baseline_s": [
+        6.737974830500524,
+        14.296471429391747
+      ],
+      "object_range_optimized_s": [
+        4.1260210387025404,
+        9.6286514495243
+      ]
+    },
+    "2->1": {
+      "n_task_seed_runs": 6,
+      "n_independent_tasks": 2,
+      "n_objects": 2,
+      "mean_components_s": [
+        7.030289432163245,
+        17.823353966920124,
+        1.5206917204583685,
+        1.0839258272511263,
+        3.6103588269971723,
+        12.337710301523442
+      ],
+      "baseline_total_s": 24.853643399083367,
+      "optimized_total_s": 18.55268667623011,
+      "object_range_baseline_s": [
+        22.359132575477425,
+        27.348154222689317
+      ],
+      "object_range_optimized_s": [
+        18.19214228771911,
+        18.913231064741105
+      ]
+    },
+    "2->0": {
+      "n_task_seed_runs": 23,
+      "n_independent_tasks": 9,
+      "n_objects": 5,
+      "mean_components_s": [
+        9.085148709257501,
+        17.04425330500217,
+        2.1297848608810455,
+        1.4732906332352396,
+        0.15260532922064415,
+        4.229145372680442
+      ],
+      "baseline_total_s": 26.129402014259668,
+      "optimized_total_s": 7.984826196017371,
+      "object_range_baseline_s": [
+        23.93907441083239,
+        32.37959093976569
+      ],
+      "object_range_optimized_s": [
+        6.409517193035131,
+        10.547324708226867
+      ]
+    },
+    "1->1": {
+      "n_task_seed_runs": 102,
+      "n_independent_tasks": 51,
+      "n_objects": 6,
+      "mean_components_s": [
+        3.12501980311303,
+        9.318174136418039,
+        1.2500557653612046,
+        1.1731179953092552,
+        3.2472978189115214,
+        10.451447361034408
+      ],
+      "baseline_total_s": 12.443193939531069,
+      "optimized_total_s": 16.12191894061639,
+      "object_range_baseline_s": [
+        11.261159333685905,
+        13.88092870294858
+      ],
+      "object_range_optimized_s": [
+        12.830004688373634,
+        17.540464814787043
+      ]
+    }
+  },
+  "panel_d": {
+    "tau0": {
+      "mean": 0.3394404089319344,
+      "lo": 0.01694915254237288,
+      "hi": 0.7944444444444444
+    },
+    "both": {
+      "mean": 0.3195856873822975,
+      "lo": 0.01694915254237288,
+      "hi": 0.7833333333333333
+    },
+    "rescue": {
+      "mean": 0.4333333333333333,
+      "lo": 0.12222222222222222,
+      "hi": 0.7062146892655368
+    },
+    "star": {
+      "mean": 0.7727737422652677,
+      "lo": 0.6111111111111112,
+      "hi": 0.9388888888888889
+    },
+    "selected": {
+      "mean": 0.752919020715631,
+      "lo": 0.5555555555555556,
+      "hi": 0.9111111111111111
+    },
+    "fallback": {
+      "mean": 0.019854721549636804,
+      "lo": 0.0,
+      "hi": 0.05555555555555555
+    },
+    "n_trial": 1254
+  },
+  "timing_components": "Uniform audited original same-SSH components with freshly measured graph retention/handoff, plus fresh supplementary optimization and planning.",
+  "averaging": "Equal weight to represented objects, preserving original Fig7(e) aggregation.",
+  "supplementary_cohort": "20 frozen unused initial-C2 tasks, 3 seeds each. Only C2->C1 transitions received downstream planning. Three paired-success runs from one Pitcher task enter panel e.",
+  "supplementary_data_added_to_panels": [
+    "e"
+  ],
+  "original_top_panel_preserved": true,
+  "original_panel_d_cohort_and_values_preserved": true,
+  "page_size_pt": [
+    216.139375,
+    138.784486
+  ],
+  "sources_sha256": {
+    "ral_v2/analytic_g20_100k80_20261126/fig7_graph_reuse_20261128/component_reuse_v3/COMPLETE.json": "8f616780abbdaed1c769588376848793665e1ec1144fd7edbfcb3f0fdc07b3b0",
+    "ral_v2/analytic_g20_100k80_20261126/fig7_graph_reuse_20261128/component_reuse_v3/REVIEW_READY.json": "d9273a4707146372fb7d77ca037b751e1c1a9b3e73dfd88c217242519b2aa5ef",
+    "ral_v2/analytic_g20_100k80_20261126/fig7_graph_reuse_20261128/component_reuse_v3/PREPARED.json": "a448c2a4890fd5f99e6ad8b3c09f0ec54c0bc8cd75b1daaa45650124070fbb18",
+    "ral_v2/analytic_g20_100k80_20261126/fig7_graph_reuse_20261128/component_reuse_v3/paired_time_rows.jsonl": "9bbfd095fb2e3ec35d5b97af09b44a5cb3171957298793849aa04cd0d0e93c21",
+    "ral_v2/analytic_g20_100k80_20261126/fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/COMPLETE.json": "41f44ec4274fcaebea0cbb55d6644ca642e01fa66e6c9facca1d148ffd5d08e2",
+    "ral_v2/analytic_g20_100k80_20261126/fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/REVIEW_READY.json": "42d6e008f191494f992293014b382f4966764326bf6ce0cc656f383a2d00333d",
+    "ral_v2/analytic_g20_100k80_20261126/fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/all_optimization_and_planning_rows.json": "90c4d742e9439d827397152521840c45fd13f89799b8069e58ddb9002721e968",
+    "ral_v2/analytic_g20_100k80_20261126/fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/READY.json": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7",
+    "paper/updates/20261128_recheck_final/fig7_top.pdf": "e6e57e761a062b6ad8ce2689236e7d0d92aefd6f30fbd26af9a90da202e788c3",
+    "paper/imgs_program/task_time_c.py": "dd4f78ff16a589c6e85caed287056dadad2673ab1a97dcb9210192d4463ba107",
+    "paper/imgs_program/update_fig7_graph_reuse_20261128.py": "1565d4ba84fba01a83542008d0df4ef24eee2e1b86414a5c28a1782eacdf3d52"
+  },
+  "exports_sha256": {
+    "paper/imgs/task_time_graph_reuse_20261128.pdf": "a863bedb5a3c56d2dd7114b09caf1c7f46f2dd99f976deb62ae43bc873697b68",
+    "paper/updates/20261128_fig7_graph_reuse/fig7e_combined_rows.jsonl": "1b64f5cba556dcaffca42c4348bca5c1807ad0d0e876ce6c77cf98528527412d",
+    "paper/updates/20261128_fig7_graph_reuse/fig7-preview.png": "b425f14c1c6f41b9282f574f52d0f5ff106c7a36ae4a03e1ab76f7975d57d575"
+  }
+}

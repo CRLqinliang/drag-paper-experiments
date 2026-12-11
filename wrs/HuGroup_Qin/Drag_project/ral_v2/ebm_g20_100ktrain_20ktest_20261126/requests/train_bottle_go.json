@@ -1,0 +1,11 @@
+{
+  "id": "train_bottle_go",
+  "stage": "train",
+  "object_id": "bottle",
+  "variant": "go",
+  "protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+  "output": "artifacts/train_bottle_go",
+  "expected_inputs": {
+    "data/bottle/models/go/train_template.json": "03d64245dd71ed418a528a3b545f4173917b47558e86c0fcc625c5cc98a9ae4f"
+  }
+}

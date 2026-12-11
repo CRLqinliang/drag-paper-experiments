@@ -1,0 +1,76 @@
+{
+  "branch_convention": "nova2_analytic_sew_v1",
+  "protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+  "n_samples": {
+    "train": 100000,
+    "val": 10000,
+    "cal": 10000,
+    "test": 20000
+  },
+  "split_assignment_hash": "a5a395cd08fce9095a72ad0c86c681bc6a5d5bd5a8dfc2fdefccedcb434d978c",
+  "cell_size_xy": 0.05,
+  "spatial_cell_overlaps": 0,
+  "duplicate_poses": 0,
+  "normalization": "Computed from training poses and fixed G20 only",
+  "sampling": "Legacy eligible unique rows plus pre-frozen LHS topups; no model-score-based sampling",
+  "reuse": {
+    "train": {
+      "original_records": 66556,
+      "region_eligible_unique_records": 66515,
+      "reused_poses": 66515,
+      "new_poses_required": 33485,
+      "known_labels": 10642400,
+      "positive_labels": 246023
+    },
+    "val": {
+      "original_records": 11904,
+      "region_eligible_unique_records": 11878,
+      "reused_poses": 10000,
+      "new_poses_required": 0,
+      "known_labels": 1600000,
+      "positive_labels": 31300
+    },
+    "cal": {
+      "original_records": 9398,
+      "region_eligible_unique_records": 9383,
+      "reused_poses": 9383,
+      "new_poses_required": 617,
+      "known_labels": 1501280,
+      "positive_labels": 28632
+    },
+    "test": {
+      "original_records": 12142,
+      "region_eligible_unique_records": 12121,
+      "reused_poses": 12121,
+      "new_poses_required": 7879,
+      "known_labels": 1939360,
+      "positive_labels": 37038
+    }
+  },
+  "split_metrics": {
+    "train": {
+      "poses": 100000,
+      "known_nodes": 16000000,
+      "positive_nodes": 371942,
+      "positive_pose_rate": 0.49997
+    },
+    "val": {
+      "poses": 10000,
+      "known_nodes": 1600000,
+      "positive_nodes": 31300,
+      "positive_pose_rate": 0.427
+    },
+    "cal": {
+      "poses": 10000,
+      "known_nodes": 1600000,
+      "positive_nodes": 30310,
+      "positive_pose_rate": 0.4
+    },
+    "test": {
+      "poses": 20000,
+      "known_nodes": 3200000,
+      "positive_nodes": 60969,
+      "positive_pose_rate": 0.3925
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "all_alpha32_reference_checks": 8091,
+  "all_seven_new_FA_models_verified": true,
+  "alpha32_max_absolute_error": 0.00033559704777985644,
+  "export_hashes_verified": 1827,
+  "independent_alpha_dp_checks": 1827,
+  "independent_dp_max_absolute_error": 2.2737367544323206e-13,
+  "n_candidates": 8091,
+  "n_scores": 56637,
+  "n_tasks": 261,
+  "no_hseq_offset": true,
+  "protocol_sha256": "56331827cfdd4f0ebbda8f440467f4459ac1004188a31b1d6c27f160d9f5c7c6",
+  "report_sha256": "6b12edd61e9d789efd2f84239ebc6321d0a00865d21ec5f73497f44e4b15275a",
+  "same_geometries_and_hard_labels_all_alphas": true,
+  "summary_sha256": "fc8d73045cabcb7f1e8b1378e69b30c01348ad83a227e78c7fc4fbdd9a5ba0c3",
+  "verified_at": 1795761284.9735496
+}

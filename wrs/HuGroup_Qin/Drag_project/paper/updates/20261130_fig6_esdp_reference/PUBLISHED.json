@@ -1,0 +1,16 @@
+{
+  "completed_at": "2026-11-30T10:47:25.577468",
+  "scope": "ESDP mean horizontal dashed green reference in Fig6(a-d)",
+  "numerical_plot_data_and_sources_unchanged": true,
+  "manuscript_text_unchanged": true,
+  "figure_dimensions_unchanged": true,
+  "files_sha256": {
+    "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/paper/main.tex": "630559a742143cb4426eb96c11a1f17326535eeffdfc1031192bdf2d7a458594",
+    "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/paper/main.pdf": "7062988bb9c91bb6897985dcd69cce519eea8f61817c89c15491a3dbb8cbbfbe",
+    "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/paper/imgs/verification_time_recheck_20261128.pdf": "73998b26ad3fd4b95ce9dffb76f60aa92fd41365b3aea4fc69deb1df4493db0c",
+    "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/paper/imgs/verification_time_recheck_20261128.png": "9e74bd211c57658c8c589d7eb7eb4873b72e8d4d865d4e934e40cd1158079bba",
+    "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/paper/imgs_program/plot_fig6_time_reference_20261130.py": "a63cc6333357c5fc117ec847faec9b8ebd8cb507704dec8bb0ad8d0cd2672458",
+    "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/paper/updates/20261130_fig6_esdp_reference/figure_data.json": "461c5e5846ea463f1b2094aab64c9e7e4bbf43f54ea63b4d59443c9791fde5f9"
+  },
+  "hgdp_curve_and_legend_style": "solid blue"
+}

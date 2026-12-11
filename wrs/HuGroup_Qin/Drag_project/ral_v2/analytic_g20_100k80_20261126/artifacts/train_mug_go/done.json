@@ -1,0 +1,39 @@
+{
+  "elapsed_s": 819.8937730789185,
+  "execution": "pretrained_model_import",
+  "exports": {
+    "artifacts/train_mug_go/comparison.json": "abd71550e840c68a060bd4a12d4fa5e8f051958c52f57b45b785e546de814a5a",
+    "artifacts/train_mug_go/curve.jsonl": "dbd79982a03c1b3f4a22ae8444466134ca63da6757686eadda97a6305d688a7c",
+    "artifacts/train_mug_go/execution_platform.json": "aff44de143464e32d7d33ea95231c9badf9ca3f9a161a64649c56227f22d63e9",
+    "artifacts/train_mug_go/progress.json": "39cb656a7122555fba046d14a016c9a161197f9f9012fcbb08babb1280d505d0",
+    "data/mug/models/go/calibration_report.json": "ecffbf512014c537177b5ea6005c7eeaa4e8a96a99774717ee33dd36861c77ee",
+    "data/mug/models/go/checkpoints/best.pt": "b7431a0ba07e22d9ad6e40e2f5a7a7fe7b48a12eec9defc65c2bae2258817328",
+    "data/mug/models/go/checkpoints/latest.pt": "50a7e0ea6a12655180e2fa5165c827451acf8a98980e466cd78d0d087f6628e3",
+    "data/mug/models/go/train.yaml": "8238193cb4bed6c4aafd0aba7f966ba03044eeaafeb3987e0770b0d3b24795b6",
+    "data/mug/models/go/train_template.json": "07453d1c4d6f79572d11b2657d56f821817a3adcbcb18c6c3465952443e5f6c6"
+  },
+  "fingerprint": "54809f95ca93e286f586044a368479c2042f655814ff4084906047a95424f687",
+  "finished_at": 1795669815.358058,
+  "imported_at": 1795678370.6561155,
+  "job": {
+    "expected_inputs": {
+      "data/mug/models/go/train_template.json": "07453d1c4d6f79572d11b2657d56f821817a3adcbcb18c6c3465952443e5f6c6"
+    },
+    "id": "train_mug_go",
+    "object_id": "mug",
+    "output": "artifacts/train_mug_go",
+    "protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+    "stage": "train",
+    "variant": "go"
+  },
+  "job_id": "train_mug_go",
+  "manifest_hash": "0885e93d30ac575ecaa807ea19126c266159494f73b37ba02d25f45ab21f5193",
+  "protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+  "result_hash": "138fd48c510b2caf18a3cb6f2228ebb24d7f3fe6fa456a29b884a1f4be16282b",
+  "reused_from": {
+    "done_json": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/ebm_g20_100ktrain_20ktest_20261126/artifacts/train_mug_go/done.json",
+    "done_sha256": "251f93a302fa102a1fd11922c1ce4610f7c9554bc6abc7635fdc32802584bffa",
+    "manifest_hash": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee"
+  },
+  "stage": "train"
+}

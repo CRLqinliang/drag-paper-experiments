@@ -1,0 +1,53 @@
+{
+  "source_tree": "29feddada3d48ad419a6edb81558bb62f365803e",
+  "drag_source_tree": "433c44e06bcfbfba984b7fea1b09843365c10237",
+  "campaign_manifest": "wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/manifest.json",
+  "files": {
+    "code_sha256": 564,
+    "runtime_sha256": 851,
+    "asset_sha256": 57,
+    "frozen_files": 2607,
+    "dependencies": 70,
+    "supplement": 566
+  },
+  "bytes": {
+    "code_sha256": 5290336,
+    "runtime_sha256": 216084223,
+    "asset_sha256": 3644310,
+    "frozen_files": 636261357,
+    "dependencies": 1823744,
+    "supplement": 54630883
+  },
+  "matching_paper_manifest": {
+    "code_sha256": 564,
+    "runtime_sha256": 851,
+    "asset_sha256": 57,
+    "frozen_files": 2607
+  },
+  "missing_from_git": [],
+  "mismatches": [],
+  "fig7_publication_checksum_matches": 14,
+  "fig7_publication_checksum_total": 14,
+  "fig7_publication_checksum_unmatched": [],
+  "single_host_release": {
+    "restored_inputs_and_reference_files": {
+      "reference": 5382,
+      "sensitivity": 678,
+      "training": 1848,
+      "score_masks": 537,
+      "campaign": 1562,
+      "c2_input": 40
+    },
+    "entry_point": "reproduce.py",
+    "original_experiment_jobs": 1658,
+    "frozen_trained_models": 14,
+    "frozen_refinement_and_repair_tasks": 840,
+    "recovered_final_labeled_training_splits": 28,
+    "label_chunks": 474,
+    "ranking_pools": 261,
+    "frozen_figure_7_supplementary_tasks": 20,
+    "timing_measurement": "Fresh local hardware times. Original archived timing data remains a reference.",
+    "original_source_identity": "Original code, resources, models and frozen data remain hash-verified.",
+    "full_Linux_CUDA_campaign_run": false
+  }
+}

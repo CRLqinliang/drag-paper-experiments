@@ -1,0 +1,38 @@
+{
+  "elapsed_s": 2158.6213805675507,
+  "execution": "pretrained_model_import",
+  "exports": {
+    "artifacts/train_pitcher_go/comparison.json": "7a1cd09f05e72738b1ab174b89e8b78a764dde3880a2ca0510798ff0982df59f",
+    "artifacts/train_pitcher_go/curve.jsonl": "057fc9a7403128d4f564ba77a7fb7a52efa941ec24916876dc0637228cf9317f",
+    "artifacts/train_pitcher_go/progress.json": "0956b4bee2b3620337c61c867b1c168f0cdebbc6d3c102e51950d0d12cebdabc",
+    "data/pitcher/models/go/calibration_report.json": "0c0be6bc02e7aa0177fd9caf58bddd59d771fe6233b26d5fb6b3531b8f1bc469",
+    "data/pitcher/models/go/checkpoints/best.pt": "bd98bac757b9beb827047dbe5ba4b4c67574a5492011c51129da3bc2ec2c0df3",
+    "data/pitcher/models/go/checkpoints/latest.pt": "e1b5208ae37f0576dd9296961639c54c143cda241dcd01f7acbcd70119070e56",
+    "data/pitcher/models/go/train.yaml": "eeb0cd500ccc3c25acb1e0b0326ea1b4106fc889684cc8cdcf75ed62d9a258d3",
+    "data/pitcher/models/go/train_template.json": "7e082336ef81d87f4a77030dd7cb0b25b5010c9e85e8644f0b7ef8daec9d37ba"
+  },
+  "fingerprint": "e79ce650b7774fb11a97b266e7a51e4ae2486e4ff6c075e3c433df25899e7a78",
+  "finished_at": 1795665689.3983088,
+  "imported_at": 1795678371.0174098,
+  "job": {
+    "expected_inputs": {
+      "data/pitcher/models/go/train_template.json": "7e082336ef81d87f4a77030dd7cb0b25b5010c9e85e8644f0b7ef8daec9d37ba"
+    },
+    "id": "train_pitcher_go",
+    "object_id": "pitcher",
+    "output": "artifacts/train_pitcher_go",
+    "protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+    "stage": "train",
+    "variant": "go"
+  },
+  "job_id": "train_pitcher_go",
+  "manifest_hash": "0885e93d30ac575ecaa807ea19126c266159494f73b37ba02d25f45ab21f5193",
+  "protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+  "result_hash": "c59b934f874a3f382e085c38ae1542046bc2bb29d9bbc37c83d9a8169081c7b8",
+  "reused_from": {
+    "done_json": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/ebm_g20_100ktrain_20ktest_20261126/artifacts/train_pitcher_go/done.json",
+    "done_sha256": "a36125281f3625e18f36c62fe0a88a149cbf980b1dd3f3cdb46faa9eff8c5a3b",
+    "manifest_hash": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee"
+  },
+  "stage": "train"
+}

@@ -1,0 +1,16 @@
+{
+  "phase": "initial_geometry_only",
+  "object_id": "big_box",
+  "checked_current_object": 47,
+  "total_current_object": 47,
+  "admitted_current_object": 3,
+  "finished_objects": {
+    "bottle": 3,
+    "bunny": 1,
+    "big_screwer": 3,
+    "mug": 5,
+    "pitcher": 3,
+    "long_bench": 2
+  },
+  "updated_at": 1795868397.2014198
+}

@@ -1,0 +1,14 @@
+{
+  "completed_at": 1795682472.4556217,
+  "mask_hashes_sha256": "2220dd042749436078f0bc1d6a8f90e0957819a1e36f8038b710e23963892ff0",
+  "migration_sha256": "8a6c9d49be668179a2491eb44ab74b4f0c91049ecf5c6359f947e2cc50d5b5c7",
+  "planning_results_used_for_selection": false,
+  "replaced": 8,
+  "retained": 22,
+  "source_sha256": "cd7d0500215627489c3e2a07a4e62eaaaa317bf039ce6835d9019e8235a751d0",
+  "splits": {
+    "e08_calibration": 8,
+    "e08_test": 22
+  },
+  "tasks": 30
+}

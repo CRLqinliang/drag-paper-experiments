@@ -1,0 +1,12 @@
+{
+  "id": "label_big_screwer_017000",
+  "stage": "label",
+  "object_id": "big_screwer",
+  "start": 17000,
+  "end": 17500,
+  "protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+  "output": "artifacts/label_big_screwer_017000",
+  "expected_inputs": {
+    "data/big_screwer/topup_poses.npz": "fefa61cc63fdd8388a4d0c0979fe53a06bd656b646af7e9c07ea25b869c68107"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "verified_at": 1795764029.1854355,
+  "all_exports_verified": 788,
+  "n_tasks": 261,
+  "n_candidates": 8091,
+  "n_scores": 64728,
+  "new_alpha_scores": 32364,
+  "n_new_fa_models": 7,
+  "n_available_pools": 217,
+  "all_top10_indices_and_hits_verified": true,
+  "all_shared_scores_bit_exact": true,
+  "all_source_energy_and_model_bindings_verified": true,
+  "alphas": [
+    4.0,
+    8.0,
+    12.0,
+    16.0,
+    20.0,
+    24.0,
+    28.0,
+    32.0
+  ],
+  "hits": [
+    215,
+    217,
+    217,
+    216,
+    217,
+    217,
+    217,
+    217
+  ],
+  "equal_object_s10": [
+    0.8206992706992707,
+    0.8278421278421277,
+    0.8278421278421277,
+    0.8242706992706994,
+    0.8278421278421277,
+    0.8278421278421277,
+    0.8278421278421277,
+    0.8278421278421277
+  ],
+  "original_full_range_study_preserved": true,
+  "source_verified_sha256": "ea0151993da8ee8593881717db0b974c5cd17f453b910b4f0e0da295f1ea3414",
+  "summary_sha256": "9ca9d0fef60f363a4d76e518c774004ef95254f024bbcdaa37305cdd9c663f19"
+}

@@ -1,0 +1,7 @@
+{
+  "poses": 500,
+  "elapsed_s": 5.270045518875122,
+  "positive_nodes": 5818,
+  "masked_nodes": 0,
+  "scene": "training_wall_scene_all_objects_v1"
+}

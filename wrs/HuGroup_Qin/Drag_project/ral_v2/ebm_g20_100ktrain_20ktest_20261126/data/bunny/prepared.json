@@ -1,0 +1,64 @@
+{
+  "object_id": "bunny",
+  "complete": true,
+  "protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+  "seed": 202,
+  "stable_placements": 7,
+  "grasp_count": 20,
+  "splits": {
+    "train": {
+      "original_records": 69957,
+      "region_eligible_unique_records": 69934,
+      "reused_poses": 69934,
+      "new_poses_required": 30066,
+      "known_labels": 11189440,
+      "positive_labels": 184886
+    },
+    "val": {
+      "original_records": 8425,
+      "region_eligible_unique_records": 8403,
+      "reused_poses": 8403,
+      "new_poses_required": 1597,
+      "known_labels": 1344480,
+      "positive_labels": 25625
+    },
+    "cal": {
+      "original_records": 11619,
+      "region_eligible_unique_records": 11608,
+      "reused_poses": 10000,
+      "new_poses_required": 0,
+      "known_labels": 1600000,
+      "positive_labels": 28739
+    },
+    "test": {
+      "original_records": 9999,
+      "region_eligible_unique_records": 9981,
+      "reused_poses": 9981,
+      "new_poses_required": 10019,
+      "known_labels": 1596960,
+      "positive_labels": 25664
+    }
+  },
+  "new_pose_count": 41682,
+  "inputs_sha256": {
+    "data/bunny/datasets/fa/train.npz": "6a125c3dd4f657339e04ac1d7fe67aee370677634a5fbc6d703391b19320538a",
+    "data/bunny/datasets/fa/val.npz": "226b95bfe1a61d2d69147e713317c88f6db4b9a25714ea2b7df3f2e5e14870a5",
+    "data/bunny/datasets/fa/cal.npz": "c74363197241e3ac97f3ca9d60621fc8fadef5bfcbc04bd9aac4ebed423d7902",
+    "data/bunny/datasets/fa/test.npz": "add59ae29bafc66a1a9f92414b13b98b6e04b12a68659b64bd02688efb546d5e"
+  },
+  "exports": {
+    "data/bunny/grasps.npy": "47d065a7fa7f0422400cf5beeb82e4c2868722cb0599e05ff49115768d1e6d9d",
+    "data/bunny/topup_poses.npz": "16602514f127ffe69082ca276d2d90be047a13b27e9a773f327847afedcc0606",
+    "data/bunny/base/train.npz": "37f818eb44afb490a7c63f32ecfd55cc6885f953b4c579ae0aa7c8dd3b3fc68e",
+    "data/bunny/base/cal.npz": "e8cb375280e1d985877e819b9e7d27534153d6ea9bf973bf33381f274b08b5aa",
+    "data/bunny/base/val.npz": "4b806db7e4c55a9ef078e86bdf9c8cd4b755c2dc72e6e5a5841e2d9ea763cde9",
+    "data/bunny/base/test.npz": "9bc257828272db564d0d019a37aa1c98f7532b87cf04f9d71d880bf521d2454e",
+    "data/bunny/models/go/train_template.json": "7fd7c9b4b48cce1fb6cd4c6539464c1eca3d3fd0d9084369367c51df956b33ef",
+    "data/bunny/models/fa/train_template.json": "643451041a30f84aec5b45767814b1ea0d58e865de5759111e1e47d5b64181d1"
+  },
+  "config_templates": {
+    "fa": "data/bunny/models/fa/train_template.json",
+    "go": "data/bunny/models/go/train_template.json"
+  },
+  "prepared_at": 1795663079.468364
+}

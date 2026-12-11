@@ -1,0 +1,64 @@
+{
+  "object_id": "pitcher",
+  "complete": true,
+  "protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+  "seed": 505,
+  "stable_placements": 4,
+  "grasp_count": 20,
+  "splits": {
+    "train": {
+      "original_records": 67101,
+      "region_eligible_unique_records": 67079,
+      "reused_poses": 67079,
+      "new_poses_required": 32921,
+      "known_labels": 10732640,
+      "positive_labels": 447331
+    },
+    "val": {
+      "original_records": 12939,
+      "region_eligible_unique_records": 12921,
+      "reused_poses": 10000,
+      "new_poses_required": 0,
+      "known_labels": 1600000,
+      "positive_labels": 64476
+    },
+    "cal": {
+      "original_records": 9892,
+      "region_eligible_unique_records": 9866,
+      "reused_poses": 9866,
+      "new_poses_required": 134,
+      "known_labels": 1578560,
+      "positive_labels": 64210
+    },
+    "test": {
+      "original_records": 10068,
+      "region_eligible_unique_records": 10039,
+      "reused_poses": 10039,
+      "new_poses_required": 9961,
+      "known_labels": 1606240,
+      "positive_labels": 72469
+    }
+  },
+  "new_pose_count": 43016,
+  "inputs_sha256": {
+    "data/pitcher/datasets/fa/train.npz": "205c13920ad87c81b14c81752745bfc56c02976b667d7ea715c46d3808a25482",
+    "data/pitcher/datasets/fa/val.npz": "424f01615530e6678772f754df5a45bced415dd3189577b69a6b09e71010fa90",
+    "data/pitcher/datasets/fa/cal.npz": "03158faf8b6a5061677c858c9ea8b687bea99bfd9371095db707727ae518a85a",
+    "data/pitcher/datasets/fa/test.npz": "7896039e8861130f9257608109f453970cfbfe1594e780b105720b7eceda4c4a"
+  },
+  "exports": {
+    "data/pitcher/grasps.npy": "c9595c8e2b78cfeb9ee2c742ce544dd937de9d1790f0f4fab2727f25bfffa61e",
+    "data/pitcher/topup_poses.npz": "8c5ccf3b275895d14a2b2e32ce39da506a17f6d88ed12737ab6c502c7d58a42e",
+    "data/pitcher/base/train.npz": "49794164f3f06d90bfed4106e057cd22c8a2eb65b6c28b67e18043be3b4092ae",
+    "data/pitcher/base/cal.npz": "5eb02df92df880e4000b100f4b1861e42dd3a0248229e381c02d35d1a282ee82",
+    "data/pitcher/base/val.npz": "20cc2958bb5ea1fab16d4ebfe061e8b81a329fbb7056991b681d87681b1e17b2",
+    "data/pitcher/base/test.npz": "b85c7953172d143f24407dc98757b2e40d1deac84541b6fc7de18c0bc0b3b056",
+    "data/pitcher/models/go/train_template.json": "7e082336ef81d87f4a77030dd7cb0b25b5010c9e85e8644f0b7ef8daec9d37ba",
+    "data/pitcher/models/fa/train_template.json": "07933545f4c02628a4216eebf05404443953b6c85174d250fe4174e4e7b5cc28"
+  },
+  "config_templates": {
+    "fa": "data/pitcher/models/fa/train_template.json",
+    "go": "data/pitcher/models/go/train_template.json"
+  },
+  "prepared_at": 1795663068.4630117
+}

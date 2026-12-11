@@ -1,0 +1,90 @@
+[
+  {
+    "endpoint_mode_counts": [
+      4,
+      0
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "reason": "endpoint_invalid",
+    "task_id": "c0425e1cd1dbf413"
+  },
+  {
+    "endpoint_mode_counts": [
+      12,
+      0
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "reason": "endpoint_invalid",
+    "task_id": "728b47f8252cc558"
+  },
+  {
+    "endpoint_mode_counts": [
+      5,
+      0
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "reason": "endpoint_invalid",
+    "task_id": "786cd5906745beea"
+  },
+  {
+    "endpoint_mode_counts": [
+      5,
+      1
+    ],
+    "independent_C1_candidate_count": 0,
+    "kind": "diagnose",
+    "qualified": false,
+    "reason": "trajectory_C1_contrast_loss",
+    "task_id": "a7a924381b678575"
+  },
+  {
+    "endpoint_mode_counts": [
+      0,
+      8
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "reason": "endpoint_invalid",
+    "task_id": "9e9ea9c7314c3b0a"
+  },
+  {
+    "endpoint_mode_counts": [
+      8,
+      0
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "reason": "endpoint_invalid",
+    "task_id": "6ab023d1643821bb"
+  },
+  {
+    "endpoint_mode_counts": [
+      0,
+      9
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "reason": "endpoint_invalid",
+    "task_id": "e5c550219d715ee9"
+  },
+  {
+    "endpoint_mode_counts": [
+      0,
+      9
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "reason": "endpoint_invalid",
+    "task_id": "52c51ef578280e14"
+  }
+]

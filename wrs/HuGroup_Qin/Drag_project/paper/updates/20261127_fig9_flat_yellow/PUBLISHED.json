@@ -1,0 +1,31 @@
+{
+  "completed_at": "2026-11-27T07:04:24.664474+00:00",
+  "main_tex_sha256": "63965446ff525834059658c8e9a87f6123389c6da43b985329ded557bfda571d",
+  "main_pdf_sha256": "dfb149a9d38a99a9e09112f39cb15768d37e21fc65cf1b0b3177146f17a302d4",
+  "figure9_data_sha256": "459e97808ae65e17057defccfbd8dc22a1e8a601680a77278e91466db8645d92",
+  "figure9_pdf_sha256": "c2c1d173bf7c0142fbe94ebb7052d45a9a7a0820c66a1271ce5a78e5ab4545fb",
+  "figure10_data_sha256": "66e0ecc5091cc19c48f8d62b1ed37add28282099e4a801bc4927f64b63967fba",
+  "figure10_pdf_sha256": "16642a607abb9479e706f39d5deae9c543318bd85c8a147eae96d9854a3c2d96",
+  "all_experiment_numbers_unchanged": true,
+  "figure9_width_unchanged": true,
+  "figure9_height_ratio": 0.5,
+  "figure9_stars": false,
+  "figure9_marker": "yellow border on nearest grid cell to default",
+  "figure10_ceiling_label_and_line_removed": true,
+  "figure10_c_ylim": [
+    0.82,
+    0.83
+  ],
+  "figure10_single_column": true,
+  "main_alpha_e_unchanged": 32,
+  "wording": "retain the preset32; larger values improve rank correlation/AP with identical S10, no optimality claim",
+  "build_passed": true,
+  "visual_review_passed": true,
+  "reviewed_pages": [
+    6,
+    8,
+    9
+  ],
+  "pages": 9,
+  "numerical_study_completion_markers_preserved": true
+}

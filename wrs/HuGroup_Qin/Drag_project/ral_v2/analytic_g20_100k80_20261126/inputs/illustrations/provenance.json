@@ -1,0 +1,174 @@
+{
+  "protocol": "original_fig3_count_fingerprint_v1",
+  "reference_notebook": "paper/imgs_program/exp_bars/draw.ipynb",
+  "Lambda": [
+    0.01,
+    0.05,
+    0.1,
+    0.25,
+    0.5,
+    1,
+    2,
+    5,
+    10,
+    20,
+    50
+  ],
+  "search": {
+    "files": 35934,
+    "graphs": 7254,
+    "matching_length": 571
+  },
+  "note": "Geometry identity remains ambiguous for case 2. Recompute every matching geometry and require equality of all reported quantities. Never pick a geometry by its new results.",
+  "cases": [
+    {
+      "case_index": 0,
+      "original_W": [
+        4,
+        956,
+        129952
+      ],
+      "original_M": 49,
+      "candidates": [
+        {
+          "source": "ral_v2/bottle/e08_g10gate_bank_v1/094f626afa78187e.npz",
+          "source_sha256": "e258a13d70b3889e9113819e8dd4a1f84c4143fdbc64db93f1cd83b9b13da139",
+          "geometry_hash": "dcfb21ef273005c78cadd7da4d94fe29efe06bd94ae7e9a9b37b86e605c6b9e5"
+        }
+      ]
+    },
+    {
+      "case_index": 1,
+      "original_W": [
+        3,
+        589,
+        55611
+      ],
+      "original_M": 31,
+      "candidates": [
+        {
+          "source": "ral_v2/bottle/e08_g10gate_bank_v1/761c8b9ac588d0fb.npz",
+          "source_sha256": "18c36a7cb96d2b835708527cbca76e87d4c29b74e84106dd6e78c8dd08568a01",
+          "geometry_hash": "81489ac2fa5deca1f081cce5c3511fc2beeb9adcfa810fd4f39f41d80072a9ad"
+        }
+      ]
+    },
+    {
+      "case_index": 2,
+      "original_W": [
+        2,
+        102,
+        2494
+      ],
+      "original_M": 32,
+      "candidates": [
+        {
+          "source": "ral_v2/bottle/straight_bank_unconstrained/11fb747a7d171363.npz",
+          "source_sha256": "dfdfa5735d672312564617c0c250b38bfa513e77e75c118e733498d637bbf015",
+          "geometry_hash": "53920e0828c8c235fed84b4e61c6d8de69452b3491ca86787be51aaea65c99de"
+        },
+        {
+          "source": "ral_v2/bottle/e08_g10gate_bank_v1/bbc3569b7bf53b50.npz",
+          "source_sha256": "dedb495e30925c5930bef082504f887156a18d5dd2baabe7a488aa1cef8f2ad4",
+          "geometry_hash": "05df9aebf8f18aa574595cc22515b7b3644d17ea28a9d1ef7701c3817cb4c021"
+        }
+      ]
+    },
+    {
+      "case_index": 3,
+      "original_W": [
+        0,
+        801,
+        434357
+      ],
+      "original_M": 53,
+      "candidates": [
+        {
+          "source": "ral_v2/bottle/e08_g10gate_bank_v1/728b47f8252cc558.npz",
+          "source_sha256": "48645af4429ca0825933f3dfc1d23ba078f645e94cf7862a9d6af11c3647fb1f",
+          "geometry_hash": "1833300607b8e825bd84398efc6f982000a3b0e5643c5e71ee0db018aa0af982"
+        }
+      ]
+    },
+    {
+      "case_index": 4,
+      "original_W": [
+        0,
+        987,
+        734719
+      ],
+      "original_M": 114,
+      "candidates": [
+        {
+          "source": "ral_v2/bottle/e08_g10gate_bank_v1/d0d9df28447f1798.npz",
+          "source_sha256": "fcedb5334832f8b9b6e103b5771218077cfabd2cf23f400540e1dac4590634e9",
+          "geometry_hash": "6a9fd35fd801a8e181489cc0b4189d133e80453f168c8a6b53036a5ecaae8e39"
+        }
+      ]
+    },
+    {
+      "case_index": 5,
+      "original_W": [
+        0,
+        223,
+        23122
+      ],
+      "original_M": 37,
+      "candidates": [
+        {
+          "source": "ral_v2/bottle/e08_g10gate_bank_v1/cef88d830f83923b.npz",
+          "source_sha256": "4f570859c52ba51aceed99f218a6d44c34d86abf3c016f94dc87a929c31cd1f0",
+          "geometry_hash": "f35eca59a5a43d06f3ecbfdca45f0dcd5f0dc2730bcd7b88ed90db59b3d91faf"
+        }
+      ]
+    },
+    {
+      "case_index": 6,
+      "original_W": [
+        0,
+        0,
+        5188
+      ],
+      "original_M": 104,
+      "candidates": [
+        {
+          "source": "ral_v2/bottle/e08_g10gate_bank_v1/5c50e8a301a44649.npz",
+          "source_sha256": "2c156f70c6beaa4a0167fc8637aa142d95ae7faf5829c72a1d6453b7700259b5",
+          "geometry_hash": "fad41229fc8b2b30ccc375511c76bb7bdeb081638cbec9aaa2192173b9e8f822"
+        }
+      ]
+    },
+    {
+      "case_index": 7,
+      "original_W": [
+        0,
+        0,
+        1470
+      ],
+      "original_M": 100,
+      "candidates": [
+        {
+          "source": "ral_v2/bottle/e08_g10gate_bank_v1/dbae932eefb547b3.npz",
+          "source_sha256": "d2f94c835103e42565effcf1f833fe73b7b12e207ba4bc6d78b603077803118e",
+          "geometry_hash": "091d40e09fc0bd79741614219744c0ce634e14ce6aee04adafabb71dbddda296"
+        }
+      ]
+    },
+    {
+      "case_index": 8,
+      "original_W": [
+        0,
+        0,
+        1291
+      ],
+      "original_M": 99,
+      "candidates": [
+        {
+          "source": "ral_v2/bottle/e08_g10gate_bank_v1/0efd91757cbdbd89.npz",
+          "source_sha256": "d5d517fb188a4d4e424b28e2815f02096dad93c7224523fdeb26e99be2c08dfe",
+          "geometry_hash": "e1c538e0f70015621689fbbd081652f987abfaa037e6f1eb2d74c328caccac51"
+        }
+      ]
+    }
+  ]
+}

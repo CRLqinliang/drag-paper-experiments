@@ -1,0 +1,64 @@
+{
+  "object_id": "big_screwer",
+  "complete": true,
+  "protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+  "seed": 303,
+  "stable_placements": 7,
+  "grasp_count": 20,
+  "splits": {
+    "train": {
+      "original_records": 66556,
+      "region_eligible_unique_records": 66515,
+      "reused_poses": 66515,
+      "new_poses_required": 33485,
+      "known_labels": 10642400,
+      "positive_labels": 246023
+    },
+    "val": {
+      "original_records": 11904,
+      "region_eligible_unique_records": 11878,
+      "reused_poses": 10000,
+      "new_poses_required": 0,
+      "known_labels": 1600000,
+      "positive_labels": 31300
+    },
+    "cal": {
+      "original_records": 9398,
+      "region_eligible_unique_records": 9383,
+      "reused_poses": 9383,
+      "new_poses_required": 617,
+      "known_labels": 1501280,
+      "positive_labels": 28632
+    },
+    "test": {
+      "original_records": 12142,
+      "region_eligible_unique_records": 12121,
+      "reused_poses": 12121,
+      "new_poses_required": 7879,
+      "known_labels": 1939360,
+      "positive_labels": 37038
+    }
+  },
+  "new_pose_count": 41981,
+  "inputs_sha256": {
+    "data/big_screwer/datasets/fa/train.npz": "6b9e52b551fb830d2254aa5112746afc06f730f6806c5df770f3d51a7bc1517f",
+    "data/big_screwer/datasets/fa/val.npz": "fda2d2b923f6bbe18928716f7300b02c2f9f411b712cadb42cc1b84fa322acfd",
+    "data/big_screwer/datasets/fa/cal.npz": "5cd84a17fe6c3a4ce7e6a6cb61304dbba552fe1bbfeb08582139cb3456ad05d1",
+    "data/big_screwer/datasets/fa/test.npz": "6768e0b998fcc750edf47508b9b21f41b0e3f4a534d21ea689b570f390c84f50"
+  },
+  "exports": {
+    "data/big_screwer/grasps.npy": "ec91e5d6f9dc5d1e8f070010633806aec551e498170b0021b9b3f5bbb2a0fe36",
+    "data/big_screwer/topup_poses.npz": "fefa61cc63fdd8388a4d0c0979fe53a06bd656b646af7e9c07ea25b869c68107",
+    "data/big_screwer/base/train.npz": "9e9af227ddcf26ec4d76190785d339ccbffc2809a0e4fc513817b8025334dabd",
+    "data/big_screwer/base/cal.npz": "c8bf2202f57d90cfbc6f24381666bc16469dfe1ad42fb2fef802e3314f2f058d",
+    "data/big_screwer/base/val.npz": "a85fc589f23e46d19ffa347919bc1b024f3f0e75f91c88c41bef1d845aa0d9bc",
+    "data/big_screwer/base/test.npz": "7b25dca0888ecf4bef5797d3e65729462f87445189b88667bb32b11a02433ad6",
+    "data/big_screwer/models/go/train_template.json": "75ff1718a111ffa2640e22a5b722597aae147b78363d0ab60662ec57b7c6b4c3",
+    "data/big_screwer/models/fa/train_template.json": "16a94eb9853656491c5149999f21a62e7fdff6f459319a880b7158b0951c0a43"
+  },
+  "config_templates": {
+    "fa": "data/big_screwer/models/fa/train_template.json",
+    "go": "data/big_screwer/models/go/train_template.json"
+  },
+  "prepared_at": 1795663083.2706027
+}

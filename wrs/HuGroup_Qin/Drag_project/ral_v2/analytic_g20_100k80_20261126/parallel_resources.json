@@ -1,0 +1,28 @@
+{
+  "a6000": {
+    "cpu": 25,
+    "gpu": 2,
+    "memory_gb": 96,
+    "mix_cpu_gpu_search": true,
+    "optimize_memory_gb": 12,
+    "python": "/home/lqin/drag_analytic_runs/analytic_branch_v4_20261124/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/bounded_worker.py",
+    "ranking_limit": 18,
+    "surrogate_cpu": 2,
+    "surrogate_limit": 2,
+    "surrogate_memory_gb": 12,
+    "vram_gb": 43
+  },
+  "local": {
+    "cpu": 28,
+    "gpu": 2,
+    "memory_gb": 44,
+    "mix_cpu_gpu_search": true,
+    "optimize_memory_gb": 8,
+    "python": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/bounded_worker.py",
+    "ranking_limit": 16,
+    "surrogate_cpu": 2,
+    "surrogate_limit": 1,
+    "surrogate_memory_gb": 12,
+    "vram_gb": 10.0
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "basis": "saved alpha=1 hard-check masks, no recomputation",
+  "diagnosis_priority": "endpoint node, internal node, shared mode, seeded continuation, joint threshold",
+  "valid_cost_counts": {
+    "2": 5,
+    "1": 14,
+    "0": 1
+  },
+  "invalid_reason_counts": {
+    "endpoint_no_IK": 6,
+    "interior_no_IK": 4
+  },
+  "details": [
+    {
+      "task_id": "simple_00015_a000099_s0.0100",
+      "reason": "endpoint_no_IK",
+      "waypoints": 130,
+      "empty_layers": 42,
+      "empty_segments_no_common_mode": 42,
+      "empty_segments_no_continuation": 42,
+      "empty_segments_at_0.3": 42,
+      "all_settings_invalid": true
+    },
+    {
+      "task_id": "simple_00014_a000098_s0.0100",
+      "reason": "endpoint_no_IK",
+      "waypoints": 79,
+      "empty_layers": 17,
+      "empty_segments_no_common_mode": 17,
+      "empty_segments_no_continuation": 17,
+      "empty_segments_at_0.3": 17,
+      "all_settings_invalid": true
+    },
+    {
+      "task_id": "simple_00074_a000342_s0.0100",
+      "reason": "endpoint_no_IK",
+      "waypoints": 126,
+      "empty_layers": 54,
+      "empty_segments_no_common_mode": 55,
+      "empty_segments_no_continuation": 55,
+      "empty_segments_at_0.3": 55,
+      "all_settings_invalid": true
+    },
+    {
+      "task_id": "simple_00060_a000247_s0.0100",
+      "reason": "interior_no_IK",
+      "waypoints": 105,
+      "empty_layers": 3,
+      "empty_segments_no_common_mode": 4,
+      "empty_segments_no_continuation": 4,
+      "empty_segments_at_0.3": 4,
+      "all_settings_invalid": true
+    },
+    {
+      "task_id": "simple_00073_a000341_s0.0100",
+      "reason": "endpoint_no_IK",
+      "waypoints": 151,
+      "empty_layers": 37,
+      "empty_segments_no_common_mode": 38,
+      "empty_segments_no_continuation": 38,
+      "empty_segments_at_0.3": 38,
+      "all_settings_invalid": true
+    },
+    {
+      "task_id": "simple_00126_a000651_s0.0100",
+      "reason": "interior_no_IK",
+      "waypoints": 188,
+      "empty_layers": 34,
+      "empty_segments_no_common_mode": 35,
+      "empty_segments_no_continuation": 35,
+      "empty_segments_at_0.3": 35,
+      "all_settings_invalid": true
+    },
+    {
+      "task_id": "simple_00106_a000544_s0.0100",
+      "reason": "endpoint_no_IK",
+      "waypoints": 61,
+      "empty_layers": 15,
+      "empty_segments_no_common_mode": 15,
+      "empty_segments_no_continuation": 15,
+      "empty_segments_at_0.3": 15,
+      "all_settings_invalid": true
+    },
+    {
+      "task_id": "simple_00029_a000118_s0.0100",
+      "reason": "interior_no_IK",
+      "waypoints": 91,
+      "empty_layers": 35,
+      "empty_segments_no_common_mode": 36,
+      "empty_segments_no_continuation": 36,
+      "empty_segments_at_0.3": 36,
+      "all_settings_invalid": true
+    },
+    {
+      "task_id": "simple_00036_a000142_s0.0100",
+      "reason": "endpoint_no_IK",
+      "waypoints": 115,
+      "empty_layers": 10,
+      "empty_segments_no_common_mode": 10,
+      "empty_segments_no_continuation": 10,
+      "empty_segments_at_0.3": 10,
+      "all_settings_invalid": true
+    },
+    {
+      "task_id": "simple_00034_a000134_s0.0100",
+      "reason": "interior_no_IK",
+      "waypoints": 236,
+      "empty_layers": 8,
+      "empty_segments_no_common_mode": 9,
+      "empty_segments_no_continuation": 9,
+      "empty_segments_at_0.3": 9,
+      "all_settings_invalid": true
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+checkpoint:
+  mode: max
+  monitor: val_auprc
+  save_dir: /home/lqin/drag_analytic_runs/analytic_branch_v4_20261124/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_branch_v4_20261124/data/big_box/models/fa/checkpoints
+data:
+  batch_size: 256
+  format: dense
+  num_workers: 0
+  train_path: /home/lqin/drag_analytic_runs/analytic_branch_v4_20261124/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_branch_v4_20261124/data/big_box/datasets/fa/train.npz
+  val_path: /home/lqin/drag_analytic_runs/analytic_branch_v4_20261124/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_branch_v4_20261124/data/big_box/datasets/fa/val.npz
+eval:
+  topk:
+  - 1
+  - 5
+  - 10
+  - 20
+loss:
+  h_E: 0.0
+  lambda_rank: 0.1
+  lambda_reg: 0.0001
+  margin: 1.0
+  num_pairs_per_pose: 16
+  temperature: 0.2
+model:
+  activation: selu
+  beta_embed_dim: 8
+  dropout: 0.0
+  grasp_dim: 10
+  hidden_dim: 512
+  num_families: 8
+  num_layers: 3
+  pose_dim: 9
+  variant: family_aware
+optim:
+  epochs: 80
+  grad_clip_norm: 5.0
+  lr: 0.001
+  patience: 8
+  use_amp: true
+  use_cosine_scheduler: true
+  weight_decay: 0.0
+runtime:
+  device: cuda
+  require_gpu: true
+seed: 606
+wandb:
+  enabled: false

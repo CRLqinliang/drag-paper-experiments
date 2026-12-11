@@ -1,0 +1,9 @@
+{
+  "job": "equivalence",
+  "protocol_sha256": "6717fc6d16ad67e871ac82791bc9dd473bcda842c06d8d97c68c2d81bb44cf8c",
+  "output": "fig7_graph_reuse_20261128/attempts/equivalence/002",
+  "study_done_sha256": "723585230f21f3696eb6407f43aee54614d5401f812d1dc42224c57412e7228b",
+  "resource_audit_sha256": "61dc65c647895cce283be77af8a250e237da3d5bfe5511c52aaa7f3f3c2a6790",
+  "clean": true,
+  "accepted_at": 1795863880.6355412
+}

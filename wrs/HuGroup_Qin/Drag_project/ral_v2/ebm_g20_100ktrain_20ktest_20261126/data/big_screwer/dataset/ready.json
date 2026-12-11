@@ -1,0 +1,10 @@
+{
+  "protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+  "exports": {
+    "data/big_screwer/dataset/split_manifest.json": "f616a28c1187a9b36c20fa46ba1aa539a833900e1a755a8efb2deb94cf46b282",
+    "data/big_screwer/dataset/train.npz": "6f06e7f0edb3f0b053b6c3ad947fea29dd293b73fe3836f5a462f050988aba30",
+    "data/big_screwer/dataset/cal.npz": "4fb5efccb825af9f25b309041f7791fdabc80741359b44d93ed03bdb4c63d51f",
+    "data/big_screwer/dataset/val.npz": "461e8ba896aaea35482ff31748fe0f22bd8a0f7873d1a5975c6bcfd3305d745c",
+    "data/big_screwer/dataset/test.npz": "d84ed126a4990211f2fea58bf96b5e388c80e5455c45498cd1e05d779549aa73"
+  }
+}

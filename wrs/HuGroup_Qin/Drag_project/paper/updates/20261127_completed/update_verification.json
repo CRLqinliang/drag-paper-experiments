@@ -1,0 +1,43 @@
+{
+  "updated_at": 1795748174.211012,
+  "campaign_manifest_sha": "0885e93d30ac575ecaa807ea19126c266159494f73b37ba02d25f45ab21f5193",
+  "numerical_audit_sha256": "abfd71efde663b7f3cb8288520c5d04cfe58d905c2ed75e7cb58b20af5892428",
+  "updated": [
+    "Table I(a-g), all objects and means, highlights",
+    "abstract and introduction numerical claims",
+    "Fig.3 corrected branch hard-score examples",
+    "Fig.6 deformation budget and frozen illustrative tasks",
+    "Fig.8 all panels and paired CI",
+    "Fig.9 sensitivity",
+    "training/split/calibration setup",
+    "raw straight task grouping versus fitted initialization"
+  ],
+  "pending": [
+    "Fig.6(a-d) timing",
+    "Fig.7 task timing and full-plan outcomes"
+  ],
+  "old_pending_quantitative_claims_removed": true,
+  "table_cells_verified": 160,
+  "latex_compilation_passed": true,
+  "no_overfull_or_undefined_references": true,
+  "files_sha256": {
+    "paper/main.tex": "24b88327a5367f37bf303aecee61a89855b2c49f737f7f394fa4ba3dc37a3367",
+    "paper/main.pdf": "b48c43941a035d405697f71a12a996fcfbbe4713ea6ec4f1e5b189fedc4efb7e",
+    "paper/imgs_program/update_completed_20261127.py": "9c2626e54f8f8b97adb7d020958513777ce3dcfa1865f9eb0fdf52b949d06d3d",
+    "paper/imgs/dev_budget_new_ebm.pdf": "8115764e4199ae9cfbb2043faf1f75a718906133e9f4a6160cbe9699241e564e",
+    "paper/imgs/downstream_bars_new_ebm.pdf": "a820af7cef2a94ecd52ffffffd12e22e5bd0fdc8eba4e36aadb5cb9436a51c97",
+    "paper/imgs/b_traj_row_new_ebm.pdf": "daf8aafadaf336422bc1c3e40d60f3376b0fd6b373297729c1f7b5a718d72b0d",
+    "paper/imgs/Jshgdp_exp_new_ebm.pdf": "65b15b0e18fc9ef30c374bb1307c57813edf35806bc00f38b26139d538712fc8",
+    "paper/imgs/discretization_sensitivity_new_ebm.pdf": "ed1c95f6b9c2f5ccfa384ac101be302a29302d6afb16f81fcb44470a18a30b18",
+    "paper/imgs/discretization_c0_sensitivity_20261127.pdf": "9ecf1332b46a4e0680a1c71926c03d27fd4e4b69d5fe73efd628e69d0d992746"
+  },
+  "coordinator_pid_unchanged": true,
+  "coordinator_sha_unchanged": true,
+  "fig9_setup_comparison": "fig9_old_new_setup_audit.json",
+  "fig9_white_annotations": true,
+  "fig9_representative_object_explanation": true,
+  "fig9_current_amendment": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/fig9_c0_sensitivity_20261127",
+  "fig9_C0_tasks": 30,
+  "fig9_evaluations": 750,
+  "fig9_independent_verification_sha256": "7932038801d2fc8e7f8823c6bec1968107a9224546b21c3cda43d35d4bea18b1"
+}

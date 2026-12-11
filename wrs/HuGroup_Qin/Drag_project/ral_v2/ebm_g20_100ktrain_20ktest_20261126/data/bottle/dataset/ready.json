@@ -1,0 +1,10 @@
+{
+  "protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+  "exports": {
+    "data/bottle/dataset/split_manifest.json": "3bc09b853269aca7befaedd44b537a811cdd43062c12c9ad6e81e48fa85c2624",
+    "data/bottle/dataset/train.npz": "c8ec476a909aff2f59731e39e674b147e8e76031682f1883bc70a1d9ddf59fd3",
+    "data/bottle/dataset/cal.npz": "4b11b9db7cec3dd3f5231e833b4ef74367e05bff2b8a462beb5367420ba88efa",
+    "data/bottle/dataset/val.npz": "4756eb436eaeeb4ef62f2ca7c62a724dceba693a037aa013b20da1d25af0e387",
+    "data/bottle/dataset/test.npz": "c2f11b95fb58a869bcfa921316a812132609a887a39196eddfeb6a572217b7e4"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "label_mug_000000",
+  "stage": "label",
+  "object_id": "mug",
+  "start": 0,
+  "end": 500,
+  "protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+  "output": "artifacts/label_mug_000000",
+  "expected_inputs": {
+    "data/mug/topup_poses.npz": "1530b5c03a9a6246acb35244bf5c322f675795af6f662847149c0a288dc9a7fa"
+  }
+}

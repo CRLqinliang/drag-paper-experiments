@@ -1,0 +1,86 @@
+protocol_version: ral_v2
+object_id: big_box
+object_radius: 0.3690867202314784
+grasp_subset: G20
+stretch_max: 1.3
+paths:
+  grasp_pickle: '@HU@/Shared_grasp_project/grasps/Big_box/big_box_grasp_fps_20.pickle'
+  object_mesh: '@HU@/objects/meshes/big_box.stl'
+  trajectory_cache: ''
+  family_aware_checkpoint: '@RAL@/big_box/models/fa/checkpoints/best.pt'
+  grasp_only_checkpoint: '@RAL@/big_box/models/go/checkpoints/best.pt'
+  mask_cache_dir: '@RAL@/big_box/cache'
+  master_grasp_manifest: '@RAL@/big_box/grasp_manifest.json'
+graph:
+  num_grasps: 20
+  num_ik_families: 8
+  mu_switch: 1.0
+  mu_regrasp: 1.0
+  tau_joint_deg: 17.2
+  lambda_eval: 0.25
+surrogate:
+  energy_threshold: FROM_CALIBRATION
+  energy_temperature: FROM_CALIBRATION
+  gamma_e: 32.0
+straight_sampling:
+  step_xy: 0.01
+  step_theta: 0.05
+  min_waypoints: 20
+  max_waypoints: 300
+proposal:
+  num_chains: 10
+  num_gradient_steps: 10
+  shortlist_k: 10
+  cma_budget: 110
+  step_size: 0.01
+  init_scale: 0.5
+  noise_std: 0.5
+  n_ctrl: 5
+  degree: 3
+  opt_scale_xy: 0.05
+  opt_scale_theta: 0.3
+  lambda_gen:
+  - 0.25
+  seeds:
+  - 0
+  - 1
+  - 2
+  resample:
+    target_step_xy: 0.01
+    target_step_theta: 0.05
+    min_waypoints: 20
+    max_waypoints: 300
+data:
+  mode: full
+  smoke:
+    common_pool_tasks: 5
+    perturbations_per_scale: 2
+    calibration_tasks_per_cohort: 3
+    test_tasks_per_cohort: 5
+    sensitivity_tasks: 2
+    e3_n_pass: 2
+    e3_n_fail: 2
+  full:
+    common_pool_tasks: 30
+    perturbations_per_scale: 6
+    calibration_tasks_per_cohort: 20
+    test_tasks_per_cohort: 50
+    sensitivity_tasks: 20
+    e3_n_pass: 50
+    e3_n_fail: 50
+  perturb_scales:
+    s002: 0.02
+    s004: 0.04
+    s007: 0.07
+    s011: 0.11
+    s016: 0.16
+e1: {}
+e2: {}
+e3: {}
+e7: {}
+e8: {}
+stats:
+  bootstrap_B: 1000
+  ci: 0.95
+device: cuda
+seed: 606

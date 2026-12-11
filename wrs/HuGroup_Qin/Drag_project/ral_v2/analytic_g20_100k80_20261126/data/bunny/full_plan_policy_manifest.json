@@ -1,0 +1,393 @@
+{
+  "cell_n_target": 10,
+  "forbid_witness_warmstart": true,
+  "manifest_hash": "192b855bc104bcd6c580e6de0071dd72af513809899a5a92ce9df2abebf5e595",
+  "migration_parent_manifest_hash": "6c1b2582544ccc34",
+  "object_id": "bunny",
+  "optimizer_seed": 0,
+  "policies": [
+    "fixed_mode",
+    "path_only",
+    "hybrid"
+  ],
+  "protocol": "known_connected_paired_v1",
+  "selected": {
+    "Rf-P0": [
+      "545509db20b10165",
+      "2e4ef021cc664781",
+      "c10bdf54a1484176",
+      "ce6652d403ec2eda",
+      "cad129c69b9b4f20",
+      "0766438a91b9cb96",
+      "ac8d5faaddd5f357",
+      "9a864230e059e891",
+      "12df29aa6679b02b",
+      "5a7016c025bd4b13"
+    ],
+    "Rf-P1": [
+      "047383a7a5ab03bc",
+      "beb99971def3b4b5",
+      "6335fe15b5909c3a",
+      "988b78f4b731ee61",
+      "c3e531ab3ecc59f2",
+      "776562f79db5abc9",
+      "ea4a310ae994d6a6",
+      "0c232e0685187ee8",
+      "4bc3e1d14b391fa2",
+      "4324dcb1915dbba5"
+    ],
+    "Rp-P0": [
+      "c68d28cea12dafb6",
+      "16fb7a97082ea596",
+      "f55d31521f455c42",
+      "b9292ad71a7e3a94",
+      "95a8aa14388a6967",
+      "e3770be77659c2a2",
+      "57b755af2adc17e9",
+      "5d1ba77865b48939",
+      "45c4267ccabd6352",
+      "7bac69901c86ce96"
+    ],
+    "Rp-P1": [
+      "f06aa822bf32926b",
+      "7d885bd6f951e2cd",
+      "319530b319a0e02d",
+      "1881892e687e28e6",
+      "edc0768c5b8f2a47",
+      "ab23dc9c3a32bf4e",
+      "25a2b7413d8f66be",
+      "7e2ab39f5ad2b267",
+      "cf2a01a56fc9aff6",
+      "c642def661899dd9"
+    ]
+  },
+  "shortfall": {
+    "Rf-P0": 0,
+    "Rf-P1": 0,
+    "Rp-P0": 0,
+    "Rp-P1": 0
+  },
+  "subset": "G20",
+  "tasks": [
+    {
+      "cell": "Rf-P0",
+      "endpoint_mode_overlap": 2,
+      "p_label": "P0",
+      "straight_type": "refinement",
+      "task_id": "545509db20b10165",
+      "witness_release_cost": 0.0
+    },
+    {
+      "cell": "Rf-P0",
+      "endpoint_mode_overlap": 2,
+      "p_label": "P0",
+      "straight_type": "refinement",
+      "task_id": "2e4ef021cc664781",
+      "witness_release_cost": 0.0
+    },
+    {
+      "cell": "Rf-P0",
+      "endpoint_mode_overlap": 3,
+      "p_label": "P0",
+      "straight_type": "refinement",
+      "task_id": "c10bdf54a1484176",
+      "witness_release_cost": 0.0
+    },
+    {
+      "cell": "Rf-P0",
+      "endpoint_mode_overlap": 2,
+      "p_label": "P0",
+      "straight_type": "refinement",
+      "task_id": "ce6652d403ec2eda",
+      "witness_release_cost": 0.0
+    },
+    {
+      "cell": "Rf-P0",
+      "endpoint_mode_overlap": 2,
+      "p_label": "P0",
+      "straight_type": "refinement",
+      "task_id": "cad129c69b9b4f20",
+      "witness_release_cost": 0.0
+    },
+    {
+      "cell": "Rf-P0",
+      "endpoint_mode_overlap": 3,
+      "p_label": "P0",
+      "straight_type": "refinement",
+      "task_id": "0766438a91b9cb96",
+      "witness_release_cost": 0.0
+    },
+    {
+      "cell": "Rf-P0",
+      "endpoint_mode_overlap": 3,
+      "p_label": "P0",
+      "straight_type": "refinement",
+      "task_id": "ac8d5faaddd5f357",
+      "witness_release_cost": 0.0
+    },
+    {
+      "cell": "Rf-P0",
+      "endpoint_mode_overlap": 2,
+      "p_label": "P0",
+      "straight_type": "refinement",
+      "task_id": "9a864230e059e891",
+      "witness_release_cost": 0.0
+    },
+    {
+      "cell": "Rf-P0",
+      "endpoint_mode_overlap": 1,
+      "p_label": "P0",
+      "straight_type": "refinement",
+      "task_id": "12df29aa6679b02b",
+      "witness_release_cost": 0.0
+    },
+    {
+      "cell": "Rf-P0",
+      "endpoint_mode_overlap": 2,
+      "p_label": "P0",
+      "straight_type": "refinement",
+      "task_id": "5a7016c025bd4b13",
+      "witness_release_cost": 0.0
+    },
+    {
+      "cell": "Rf-P1",
+      "endpoint_mode_overlap": 0,
+      "p_label": "P1_exact",
+      "straight_type": "refinement",
+      "task_id": "047383a7a5ab03bc",
+      "witness_release_cost": 1.0
+    },
+    {
+      "cell": "Rf-P1",
+      "endpoint_mode_overlap": 0,
+      "p_label": "P1_exact",
+      "straight_type": "refinement",
+      "task_id": "beb99971def3b4b5",
+      "witness_release_cost": 1.0
+    },
+    {
+      "cell": "Rf-P1",
+      "endpoint_mode_overlap": 0,
+      "p_label": "P1_exact",
+      "straight_type": "refinement",
+      "task_id": "6335fe15b5909c3a",
+      "witness_release_cost": 1.0
+    },
+    {
+      "cell": "Rf-P1",
+      "endpoint_mode_overlap": 0,
+      "p_label": "P1_exact",
+      "straight_type": "refinement",
+      "task_id": "988b78f4b731ee61",
+      "witness_release_cost": 1.0
+    },
+    {
+      "cell": "Rf-P1",
+      "endpoint_mode_overlap": 0,
+      "p_label": "P1_exact",
+      "straight_type": "refinement",
+      "task_id": "c3e531ab3ecc59f2",
+      "witness_release_cost": 1.0
+    },
+    {
+      "cell": "Rf-P1",
+      "endpoint_mode_overlap": 0,
+      "p_label": "P1_exact",
+      "straight_type": "refinement",
+      "task_id": "776562f79db5abc9",
+      "witness_release_cost": 1.0
+    },
+    {
+      "cell": "Rf-P1",
+      "endpoint_mode_overlap": 0,
+      "p_label": "P1_exact",
+      "straight_type": "refinement",
+      "task_id": "ea4a310ae994d6a6",
+      "witness_release_cost": 1.0
+    },
+    {
+      "cell": "Rf-P1",
+      "endpoint_mode_overlap": 0,
+      "p_label": "P1_exact",
+      "straight_type": "refinement",
+      "task_id": "0c232e0685187ee8",
+      "witness_release_cost": 1.0
+    },
+    {
+      "cell": "Rf-P1",
+      "endpoint_mode_overlap": 0,
+      "p_label": "P1_exact",
+      "straight_type": "refinement",
+      "task_id": "4bc3e1d14b391fa2",
+      "witness_release_cost": 1.0
+    },
+    {
+      "cell": "Rf-P1",
+      "endpoint_mode_overlap": 0,
+      "p_label": "P1_exact",
+      "straight_type": "refinement",
+      "task_id": "4324dcb1915dbba5",
+      "witness_release_cost": 1.0
+    },
+    {
+      "cell": "Rp-P0",
+      "endpoint_mode_overlap": 3,
+      "p_label": "P0",
+      "straight_type": "repair",
+      "task_id": "c68d28cea12dafb6",
+      "witness_release_cost": 0.0
+    },
+    {
+      "cell": "Rp-P0",
+      "endpoint_mode_overlap": 6,
+      "p_label": "P0",
+      "straight_type": "repair",
+      "task_id": "16fb7a97082ea596",
+      "witness_release_cost": 0.0
+    },
+    {
+      "cell": "Rp-P0",
+      "endpoint_mode_overlap": 6,
+      "p_label": "P0",
+      "straight_type": "repair",
+      "task_id": "f55d31521f455c42",
+      "witness_release_cost": 0.0
+    },
+    {
+      "cell": "Rp-P0",
+      "endpoint_mode_overlap": 2,
+      "p_label": "P0",
+      "straight_type": "repair",
+      "task_id": "b9292ad71a7e3a94",
+      "witness_release_cost": 0.0
+    },
+    {
+      "cell": "Rp-P0",
+      "endpoint_mode_overlap": 1,
+      "p_label": "P0",
+      "straight_type": "repair",
+      "task_id": "95a8aa14388a6967",
+      "witness_release_cost": 0.0
+    },
+    {
+      "cell": "Rp-P0",
+      "endpoint_mode_overlap": 3,
+      "p_label": "P0",
+      "straight_type": "repair",
+      "task_id": "e3770be77659c2a2",
+      "witness_release_cost": 0.0
+    },
+    {
+      "cell": "Rp-P0",
+      "endpoint_mode_overlap": 3,
+      "p_label": "P0",
+      "straight_type": "repair",
+      "task_id": "57b755af2adc17e9",
+      "witness_release_cost": 0.0
+    },
+    {
+      "cell": "Rp-P0",
+      "endpoint_mode_overlap": 2,
+      "p_label": "P0",
+      "straight_type": "repair",
+      "task_id": "5d1ba77865b48939",
+      "witness_release_cost": 0.0
+    },
+    {
+      "cell": "Rp-P0",
+      "endpoint_mode_overlap": 1,
+      "p_label": "P0",
+      "straight_type": "repair",
+      "task_id": "45c4267ccabd6352",
+      "witness_release_cost": 0.0
+    },
+    {
+      "cell": "Rp-P0",
+      "endpoint_mode_overlap": 2,
+      "p_label": "P0",
+      "straight_type": "repair",
+      "task_id": "7bac69901c86ce96",
+      "witness_release_cost": 0.0
+    },
+    {
+      "cell": "Rp-P1",
+      "endpoint_mode_overlap": 0,
+      "p_label": "P1_exact",
+      "straight_type": "repair",
+      "task_id": "f06aa822bf32926b",
+      "witness_release_cost": 1.0
+    },
+    {
+      "cell": "Rp-P1",
+      "endpoint_mode_overlap": 0,
+      "p_label": "P1_exact",
+      "straight_type": "repair",
+      "task_id": "7d885bd6f951e2cd",
+      "witness_release_cost": 1.0
+    },
+    {
+      "cell": "Rp-P1",
+      "endpoint_mode_overlap": 0,
+      "p_label": "P1_exact",
+      "straight_type": "repair",
+      "task_id": "319530b319a0e02d",
+      "witness_release_cost": 1.0
+    },
+    {
+      "cell": "Rp-P1",
+      "endpoint_mode_overlap": 0,
+      "p_label": "P1_exact",
+      "straight_type": "repair",
+      "task_id": "1881892e687e28e6",
+      "witness_release_cost": 1.0
+    },
+    {
+      "cell": "Rp-P1",
+      "endpoint_mode_overlap": 0,
+      "p_label": "P1_exact",
+      "straight_type": "repair",
+      "task_id": "edc0768c5b8f2a47",
+      "witness_release_cost": 1.0
+    },
+    {
+      "cell": "Rp-P1",
+      "endpoint_mode_overlap": 0,
+      "p_label": "P1_exact",
+      "straight_type": "repair",
+      "task_id": "ab23dc9c3a32bf4e",
+      "witness_release_cost": 1.0
+    },
+    {
+      "cell": "Rp-P1",
+      "endpoint_mode_overlap": 0,
+      "p_label": "P1_exact",
+      "straight_type": "repair",
+      "task_id": "25a2b7413d8f66be",
+      "witness_release_cost": 1.0
+    },
+    {
+      "cell": "Rp-P1",
+      "endpoint_mode_overlap": 0,
+      "p_label": "P1_exact",
+      "straight_type": "repair",
+      "task_id": "7e2ab39f5ad2b267",
+      "witness_release_cost": 1.0
+    },
+    {
+      "cell": "Rp-P1",
+      "endpoint_mode_overlap": 0,
+      "p_label": "P1_exact",
+      "straight_type": "repair",
+      "task_id": "cf2a01a56fc9aff6",
+      "witness_release_cost": 1.0
+    },
+    {
+      "cell": "Rp-P1",
+      "endpoint_mode_overlap": 0,
+      "p_label": "P1_exact",
+      "straight_type": "repair",
+      "task_id": "c642def661899dd9",
+      "witness_release_cost": 1.0
+    }
+  ]
+}

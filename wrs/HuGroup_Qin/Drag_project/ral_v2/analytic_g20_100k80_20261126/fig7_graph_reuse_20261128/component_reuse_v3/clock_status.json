@@ -1,0 +1,29 @@
+{
+  "phase": "measuring",
+  "completed": 341,
+  "total": 343,
+  "resource": {
+    "time": 1795868158.543836,
+    "external_cpu_cores": 0,
+    "external_busy_processes": [],
+    "desktop_baseline_cpu": [
+      {
+        "pid": 2366,
+        "comm": "TeamViewer",
+        "cores": 0.940396920830695
+      }
+    ],
+    "desktop_baseline_gpu": [
+      {
+        "pid": 2267,
+        "memory_mib": 266.0,
+        "sm_percent": 0,
+        "encoder_percent": 0
+      }
+    ],
+    "desktop_baseline_sha256": "5f9d2cc0a8b5df698ac2418c0a8911c274d8120575160e1d403db73badb09fcc",
+    "external_gpu_pids": [],
+    "clean": true,
+    "sampling_interval_s": 0.09570426912978292
+  }
+}

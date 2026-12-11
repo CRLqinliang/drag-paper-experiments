@@ -1,0 +1,8 @@
+{
+  "hostname": "WRS-A6000",
+  "prepared_sha256": "a448c2a4890fd5f99e6ad8b3c09f0ec54c0bc8cd75b1daaa45650124070fbb18",
+  "clocks_sha256": "cf22a1a31d7e833b58be19612b2f730d934a018d081b8cc7b354840f18a9b1a5",
+  "resource_audit_sha256": "845dec55a1b25a407e847e6495077e8eec70be3a9ee861fe5b55cc0b9c764007",
+  "records": 343,
+  "clean": true
+}

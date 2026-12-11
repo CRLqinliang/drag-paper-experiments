@@ -1,0 +1,10 @@
+{
+  "endpoint_mode_counts": [
+    0,
+    3
+  ],
+  "kind": "reserve",
+  "qualified": false,
+  "reason": "endpoint_invalid",
+  "task_id": "c188cd2e64e7449e"
+}

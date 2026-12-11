@@ -1,0 +1,10 @@
+{
+  "created_at": 1795750692.559009,
+  "gpu_used": false,
+  "main_campaign_modified": false,
+  "previous_results_preserved": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/fig9_c0_sensitivity_20261127",
+  "protocol_sha256": "4db841eb5e19b6233d91d4a89e75dc990d3d63c7047625c3f3172254011060aa",
+  "reason": "Default-graph C0 admission guarantees the default answer and is not an independent reference.",
+  "ssh_used": false,
+  "recovery": "recovery_rotation_metric_v2/recovery.json"
+}

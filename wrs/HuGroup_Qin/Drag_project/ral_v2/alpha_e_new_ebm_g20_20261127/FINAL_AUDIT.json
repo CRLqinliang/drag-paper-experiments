@@ -1,0 +1,52 @@
+{
+  "verified_at": 1795761354.8058746,
+  "n_pools": 261,
+  "n_candidates": 8091,
+  "n_scores": 56637,
+  "hard_valid_available_pools": 217,
+  "C0_available_pools": 166,
+  "alpha32_finite_task_rho_checks": 217,
+  "alpha32_rho_max_difference": 0.0,
+  "largest_cross_GPU_alpha32_score_error": {
+    "job_id": "rank_big_box_014",
+    "candidate_i": 23,
+    "absolute_error": 0.00033559704777985644,
+    "reference_score": 143.1734697605392,
+    "relative_error": 2.3439890668372424e-06
+  },
+  "maximum_fraction_of_declared_score_tolerance": 0.9977704814490367,
+  "counts": {
+    "4.0": {
+      "top10_valid_hits": 215.0,
+      "top10_C0_hits": 166.0
+    },
+    "8.0": {
+      "top10_valid_hits": 217.0,
+      "top10_C0_hits": 166.0
+    },
+    "16.0": {
+      "top10_valid_hits": 216.0,
+      "top10_C0_hits": 166.0
+    },
+    "32.0": {
+      "top10_valid_hits": 217.0,
+      "top10_C0_hits": 166.0
+    },
+    "64.0": {
+      "top10_valid_hits": 217.0,
+      "top10_C0_hits": 166.0
+    },
+    "128.0": {
+      "top10_valid_hits": 217.0,
+      "top10_C0_hits": 165.0
+    },
+    "256.0": {
+      "top10_valid_hits": 217.0,
+      "top10_C0_hits": 165.0
+    }
+  },
+  "visual_review_passed": true,
+  "visual_review": "Viewed both source PNGs and PDF-rendered pages. Labels, legends and CI bands clear. G10 explicitly conditional on finite hits, S10 includes availability ceiling.",
+  "no_main_manuscript_or_experiment_inputs_changed": true,
+  "report_sha256": "6b12edd61e9d789efd2f84239ebc6321d0a00865d21ec5f73497f44e4b15275a"
+}

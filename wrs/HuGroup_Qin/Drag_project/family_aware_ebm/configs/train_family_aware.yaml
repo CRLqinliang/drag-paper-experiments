@@ -1,0 +1,54 @@
+seed: 42
+
+runtime:
+  device: "cuda"
+  require_gpu: true
+
+wandb:
+  enabled: true
+  project: "Drag_EBM"
+  name: "plan_b_family_aware_ebm"
+  entity: null
+  tags: ["plan_b", "family_aware_ebm"]
+  log_model: false
+
+data:
+  train_path: "data/train_family_aware.npz"
+  val_path: "data/val_family_aware.npz"
+  format: "dense"   # "dense" or "flat"
+  batch_size: 1024
+  num_workers: 16
+
+model:
+  pose_dim: 9         # pos3 + rot6d (SE3 object pose)
+  grasp_dim: 10       # 3 pos + 6d rot + 1 ee
+  num_families: 8
+  beta_embed_dim: 8
+  hidden_dim: 512
+  num_layers: 3
+  activation: "selu"
+  dropout: 0.2
+
+loss:
+  h_E: 0.0            # feasible-infeasible energy boundary
+  temperature: 0.5
+  margin: 1.0
+  lambda_rank: 0.1
+  lambda_reg: 1.0e-4
+  num_pairs_per_pose: 16
+
+optim:
+  lr: 1.0e-3
+  weight_decay: 1.0e-4
+  epochs: 40
+  grad_clip_norm: 5.0
+  use_cosine_scheduler: true
+  use_amp: true
+
+eval:
+  topk: [1, 5, 10, 20]
+
+checkpoint:
+  save_dir: "checkpoints/family_aware_ebm"
+  monitor: "val_auprc"
+  mode: "max"

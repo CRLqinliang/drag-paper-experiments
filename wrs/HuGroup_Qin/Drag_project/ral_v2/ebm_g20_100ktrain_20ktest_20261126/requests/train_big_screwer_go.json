@@ -1,0 +1,11 @@
+{
+  "id": "train_big_screwer_go",
+  "stage": "train",
+  "object_id": "big_screwer",
+  "variant": "go",
+  "protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+  "output": "artifacts/train_big_screwer_go",
+  "expected_inputs": {
+    "data/big_screwer/models/go/train_template.json": "75ff1718a111ffa2640e22a5b722597aae147b78363d0ab60662ec57b7c6b4c3"
+  }
+}

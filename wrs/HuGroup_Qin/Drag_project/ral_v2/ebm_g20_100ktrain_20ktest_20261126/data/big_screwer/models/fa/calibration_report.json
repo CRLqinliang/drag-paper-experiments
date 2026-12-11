@@ -1,0 +1,30 @@
+{
+  "protocol_version": "j_shgdp_v1",
+  "checkpoint": "/home/lqin/drag_analytic_runs/analytic_branch_v4_20261124/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/ebm_g20_100ktrain_20ktest_20261126/data/big_screwer/models/fa/checkpoints/best.pt",
+  "val_npz": "/home/lqin/drag_analytic_runs/analytic_branch_v4_20261124/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/ebm_g20_100ktrain_20ktest_20261126/data/big_screwer/dataset/cal.npz",
+  "split_hash": "a5a395cd08fce9095a72ad0c86c681bc6a5d5bd5a8dfc2fdefccedcb434d978c",
+  "variant": "family_aware",
+  "label_level": "grasp_family",
+  "method": "h_e: validation F1-max grid search; t_e: validation NLL-min grid search",
+  "h_e": -1.8842455949944417,
+  "t_e": 0.36809574707594306,
+  "metrics": {
+    "n_samples": 1600000,
+    "n_positive": 30310,
+    "positive_rate": 0.01894375,
+    "best_f1": 0.9230571612074502,
+    "auroc": 0.9995986595196706,
+    "auprc": 0.9797760529412948,
+    "nll_at_h_e_t_e": 0.007283046700720731,
+    "ece_10bin": 0.0011184923383726893,
+    "confusion_at_h_e": {
+      "tp": 28744,
+      "fp": 3226,
+      "fn": 1566,
+      "tn": 1566464
+    },
+    "accuracy_at_h_e": 0.997005,
+    "precision_at_h_e": 0.8990928995933688,
+    "recall_at_h_e": 0.9483338832068624
+  }
+}

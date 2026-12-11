@@ -1,0 +1,17 @@
+{
+  "shortlist": {
+    "n_objects": 7,
+    "n_tasks": 280,
+    "paired_effects": {
+      "min_j_minus_random": {
+        "ci95": [
+          -0.00238095238095238,
+          0.017857142857142856
+        ],
+        "difference": 0.007142857142857144,
+        "resamples": 5000,
+        "unit": "task within object, random draws averaged within task"
+      }
+    }
+  }
+}

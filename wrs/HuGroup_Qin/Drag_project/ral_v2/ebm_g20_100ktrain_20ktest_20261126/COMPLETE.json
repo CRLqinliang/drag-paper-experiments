@@ -1,0 +1,9 @@
+{
+  "completed_at": 1795676058.5112135,
+  "models": 14,
+  "epochs_each": 80,
+  "protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+  "report": "training_report.txt",
+  "legacy_gate_released": true,
+  "placement_amendment_sha256": "0398834bdebe1ac113dcd67643d77a20c7af3254d1f494d5c9628fec7f824b9a"
+}

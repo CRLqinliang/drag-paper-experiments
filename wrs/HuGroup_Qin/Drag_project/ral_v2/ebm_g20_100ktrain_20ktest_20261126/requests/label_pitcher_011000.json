@@ -1,0 +1,12 @@
+{
+  "id": "label_pitcher_011000",
+  "stage": "label",
+  "object_id": "pitcher",
+  "start": 11000,
+  "end": 11500,
+  "protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+  "output": "artifacts/label_pitcher_011000",
+  "expected_inputs": {
+    "data/pitcher/topup_poses.npz": "8c5ccf3b275895d14a2b2e32ce39da506a17f6d88ed12737ab6c502c7d58a42e"
+  }
+}

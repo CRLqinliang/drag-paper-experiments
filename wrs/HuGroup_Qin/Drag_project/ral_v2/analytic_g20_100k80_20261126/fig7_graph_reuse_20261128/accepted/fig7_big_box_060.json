@@ -1,0 +1,9 @@
+{
+  "job": "fig7_big_box_060",
+  "protocol_sha256": "6717fc6d16ad67e871ac82791bc9dd473bcda842c06d8d97c68c2d81bb44cf8c",
+  "output": "fig7_graph_reuse_20261128/attempts/fig7_big_box_060/001",
+  "study_done_sha256": "ef83d1ffc8e4768483753eefd99014b0e88a691c01f1c771fdc8319ab0757011",
+  "resource_audit_sha256": "a27922ac5bb5b73dc8012c78ab286d880266b79d47423ff2deb3ece0551bf5ec",
+  "clean": true,
+  "accepted_at": 1795864855.6703596
+}

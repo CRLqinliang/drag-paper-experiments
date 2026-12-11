@@ -1,0 +1,200 @@
+[
+  {
+    "endpoint_mode_counts": [
+      0,
+      14
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "reason": "endpoint_invalid",
+    "task_id": "d338be3e8ac3f53d"
+  },
+  {
+    "endpoint_mode_counts": [
+      0,
+      35
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "reason": "endpoint_invalid",
+    "task_id": "6c017013b1c6ca32"
+  },
+  {
+    "endpoint_mode_counts": [
+      22,
+      0
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "reason": "endpoint_invalid",
+    "task_id": "eca9bb36704453a8"
+  },
+  {
+    "endpoint_mode_counts": [
+      0,
+      6
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "reason": "endpoint_invalid",
+    "task_id": "1ba34dd27e3fa298"
+  },
+  {
+    "endpoint_mode_counts": [
+      0,
+      0
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "reason": "endpoint_invalid",
+    "task_id": "2dbf20977aa9e609"
+  },
+  {
+    "endpoint_mode_counts": [
+      21,
+      16
+    ],
+    "independent_C1_candidate_count": 0,
+    "kind": "diagnose",
+    "qualified": false,
+    "reason": "trajectory_C1_contrast_loss",
+    "task_id": "521c6788ccbc966b"
+  },
+  {
+    "endpoint_mode_counts": [
+      6,
+      0
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "reason": "endpoint_invalid",
+    "task_id": "0be33a3b45a44509"
+  },
+  {
+    "endpoint_mode_counts": [
+      10,
+      0
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "reason": "endpoint_invalid",
+    "task_id": "069a3c62b5ea923f"
+  },
+  {
+    "endpoint_mode_counts": [
+      0,
+      20
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "reason": "endpoint_invalid",
+    "task_id": "cba3f1efce3d6f62"
+  },
+  {
+    "endpoint_mode_counts": [
+      16,
+      0
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "reason": "endpoint_invalid",
+    "task_id": "dfc06329b6a62afd"
+  },
+  {
+    "endpoint_mode_counts": [
+      0,
+      16
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "reason": "endpoint_invalid",
+    "task_id": "188f18eb2c76e988"
+  },
+  {
+    "endpoint_mode_counts": [
+      0,
+      31
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "reason": "endpoint_invalid",
+    "task_id": "c5369cd200ccecf8"
+  },
+  {
+    "endpoint_mode_counts": [
+      0,
+      0
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "reason": "endpoint_invalid",
+    "task_id": "954995d93ed9493f"
+  },
+  {
+    "endpoint_mode_counts": [
+      8,
+      0
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "reason": "endpoint_invalid",
+    "task_id": "a443b4d2d1664f93"
+  },
+  {
+    "endpoint_mode_counts": [
+      11,
+      0
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "reason": "endpoint_invalid",
+    "task_id": "5097147ae8dd088d"
+  },
+  {
+    "endpoint_mode_counts": [
+      8,
+      0
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "reason": "endpoint_invalid",
+    "task_id": "62a346d9754ef5f9"
+  },
+  {
+    "endpoint_mode_counts": [
+      20,
+      17
+    ],
+    "independent_C1_candidate_count": 0,
+    "kind": "diagnose",
+    "qualified": false,
+    "reason": "trajectory_C1_contrast_loss",
+    "task_id": "69878bffbd764f12"
+  },
+  {
+    "endpoint_mode_counts": [
+      0,
+      19
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "reason": "endpoint_invalid",
+    "task_id": "6793a72210c9ae68"
+  }
+]

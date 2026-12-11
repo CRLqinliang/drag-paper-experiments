@@ -1,0 +1,19 @@
+{
+  "published_at": 1795748066.0875328,
+  "protocol_sha256": "26901e625026861bab11aadcb36b590c1f4549f364ae393d8b607ee34f4542f7",
+  "summary_sha256": "e5aa4db7b0ab470586adbe769636703339dfa6aa1c1f73462fbf2d078ca21fe7",
+  "main_tex_sha256": "24b88327a5367f37bf303aecee61a89855b2c49f737f7f394fa4ba3dc37a3367",
+  "main_pdf_sha256": "b48c43941a035d405697f71a12a996fcfbbe4713ea6ec4f1e5b189fedc4efb7e",
+  "figure_pdf_sha256": "9ecf1332b46a4e0680a1c71926c03d27fd4e4b69d5fe73efd628e69d0d992746",
+  "figure_png_sha256": "dfc9830bb0328abf63bb6304ad35d72b27827175eefbcdb9e95efd5f19c53604",
+  "R0_min": 0.9,
+  "R0_max": 1.0,
+  "graph_invalid_evaluations": 5,
+  "n_tasks": 30,
+  "n_evaluations": 750,
+  "white_cell_values": true,
+  "visual_review_pending": false,
+  "review_page": 8,
+  "visual_reviewed_at": 1795748174.2107115,
+  "independent_verification_sha256": "7932038801d2fc8e7f8823c6bec1968107a9224546b21c3cda43d35d4bea18b1"
+}

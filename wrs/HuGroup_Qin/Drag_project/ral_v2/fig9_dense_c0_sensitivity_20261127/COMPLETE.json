@@ -1,0 +1,12 @@
+{
+  "completed_at": 1795750936.2728713,
+  "dense_reference_all_passed": true,
+  "exports": {
+    "all_rows.json": "0a31e122cff52aef114fdc66d8dc8e5b7c3021692a6ca43bb3e1e3a35f5dce10",
+    "cohort.json": "a9bb278004ec21d9e0da1f1ddc8a5ccddd17bb3726842d8c7b663b5c856005c1",
+    "protocol.json": "4db841eb5e19b6233d91d4a89e75dc990d3d63c7047625c3f3172254011060aa",
+    "summary.json": "b7949cca876f076a26bca4fc75fedb5cd4a39cd2caa37c306ab9ff5a39435c48"
+  },
+  "n_evaluations": 750,
+  "n_tasks": 30
+}

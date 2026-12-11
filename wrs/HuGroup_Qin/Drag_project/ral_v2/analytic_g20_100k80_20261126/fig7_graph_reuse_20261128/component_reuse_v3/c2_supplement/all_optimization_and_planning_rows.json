@@ -1,0 +1,3352 @@
+[
+  {
+    "key": "big_box:2a40836688b098f0:0",
+    "object_id": "big_box",
+    "task_id": "2a40836688b098f0",
+    "seed": 0,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 17.418396426840918,
+    "selected_id": "tau0",
+    "selected_c": 2.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 1.1811296921223402,
+    "optimization_preverification_s": 0.7470693769864738,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.0002098199911415577,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "d1fba4afb0a35473abfd57d050f217b04b6f180e7f8d56ab7fb5e99521f88f55",
+    "tau0_graph_input_key": "668cad497f3bf9b18c61bd8a961369ffa5879fa340d6f24688351b9d49190c1a",
+    "selected_graph_input_key": "668cad497f3bf9b18c61bd8a961369ffa5879fa340d6f24688351b9d49190c1a",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/big_box_2a40836688b098f0/001/graph_seed0.npz",
+    "graph_sha256": "1f510b1d9e8886430c38ff7aa3b9e5416573d2f8146aae684b9a32b5d2cbe138",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "big_box:2a40836688b098f0:1",
+    "object_id": "big_box",
+    "task_id": "2a40836688b098f0",
+    "seed": 1,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 17.418396426840918,
+    "selected_id": "tau0",
+    "selected_c": 2.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 1.2653669137507677,
+    "optimization_preverification_s": 0.739347729831934,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.00021282490342855453,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "d1fba4afb0a35473abfd57d050f217b04b6f180e7f8d56ab7fb5e99521f88f55",
+    "tau0_graph_input_key": "668cad497f3bf9b18c61bd8a961369ffa5879fa340d6f24688351b9d49190c1a",
+    "selected_graph_input_key": "668cad497f3bf9b18c61bd8a961369ffa5879fa340d6f24688351b9d49190c1a",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/big_box_2a40836688b098f0/001/graph_seed1.npz",
+    "graph_sha256": "1f510b1d9e8886430c38ff7aa3b9e5416573d2f8146aae684b9a32b5d2cbe138",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "big_box:2a40836688b098f0:2",
+    "object_id": "big_box",
+    "task_id": "2a40836688b098f0",
+    "seed": 2,
+    "ks": 3,
+    "skip": null,
+    "planning_performed": true,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 17.418396426840918,
+    "selected_id": "cma_g6_2",
+    "selected_c": 1.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": true,
+    "tau0": {
+      "n_seq": 40,
+      "draws": [
+        [
+          {
+            "ok": false,
+            "t_seq": 1.1849078643135726,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 1.0635754019021988,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 1.1832981863990426,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ]
+      ]
+    },
+    "winner": {
+      "n_seq": 1,
+      "draws": [
+        [
+          {
+            "ok": false,
+            "t_seq": 0.018420449923723936,
+            "t_arm": 0.0,
+            "n_tries": 1
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 0.017379402182996273,
+            "t_arm": 0.0,
+            "n_tries": 1
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 0.017305715009570122,
+            "t_arm": 0.0,
+            "n_tries": 1
+          }
+        ]
+      ]
+    },
+    "t_opt": 1.1903796652331948,
+    "optimization_preverification_s": 0.7284727450460196,
+    "downstream_verification_s": 0.00034760311245918274,
+    "graph_retention_s": 0.00020992103964090347,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "d1fba4afb0a35473abfd57d050f217b04b6f180e7f8d56ab7fb5e99521f88f55",
+    "tau0_graph_input_key": "668cad497f3bf9b18c61bd8a961369ffa5879fa340d6f24688351b9d49190c1a",
+    "selected_graph_input_key": "32467a236db0d438b34e80219cf69a0fd954da1e1ca9588af2e3031b7b8b979a",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/big_box_2a40836688b098f0/001/graph_seed2.npz",
+    "graph_sha256": "b3cb208af6f1485e8c16c1131689f133b47782c217db84d1c6b3280214a5cc15",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "big_box:79ddbc27549be585:0",
+    "object_id": "big_box",
+    "task_id": "79ddbc27549be585",
+    "seed": 0,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 18.310957018272788,
+    "selected_id": "tau0",
+    "selected_c": 2.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 0.8581109317019582,
+    "optimization_preverification_s": 0.521566977724433,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.0002119629643857479,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "d1fba4afb0a35473abfd57d050f217b04b6f180e7f8d56ab7fb5e99521f88f55",
+    "tau0_graph_input_key": "3b013ef3db09011fcf59a9d30a7bd5ecb400c1c899637eddc2dfc80e631cb2e8",
+    "selected_graph_input_key": "3b013ef3db09011fcf59a9d30a7bd5ecb400c1c899637eddc2dfc80e631cb2e8",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/big_box_79ddbc27549be585/001/graph_seed0.npz",
+    "graph_sha256": "c47c72dd86e3633f26813b8919b4da5b86d95ff191fb0229f7458e821706ad14",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "big_box:79ddbc27549be585:1",
+    "object_id": "big_box",
+    "task_id": "79ddbc27549be585",
+    "seed": 1,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 18.310957018272788,
+    "selected_id": "tau0",
+    "selected_c": 2.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 0.7668931041844189,
+    "optimization_preverification_s": 0.44995443103834987,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.0002224920317530632,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "d1fba4afb0a35473abfd57d050f217b04b6f180e7f8d56ab7fb5e99521f88f55",
+    "tau0_graph_input_key": "3b013ef3db09011fcf59a9d30a7bd5ecb400c1c899637eddc2dfc80e631cb2e8",
+    "selected_graph_input_key": "3b013ef3db09011fcf59a9d30a7bd5ecb400c1c899637eddc2dfc80e631cb2e8",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/big_box_79ddbc27549be585/001/graph_seed1.npz",
+    "graph_sha256": "c47c72dd86e3633f26813b8919b4da5b86d95ff191fb0229f7458e821706ad14",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "big_box:79ddbc27549be585:2",
+    "object_id": "big_box",
+    "task_id": "79ddbc27549be585",
+    "seed": 2,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 18.310957018272788,
+    "selected_id": "tau0",
+    "selected_c": 2.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 0.8225325867533684,
+    "optimization_preverification_s": 0.4925922346301377,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.0002058008685708046,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "d1fba4afb0a35473abfd57d050f217b04b6f180e7f8d56ab7fb5e99521f88f55",
+    "tau0_graph_input_key": "3b013ef3db09011fcf59a9d30a7bd5ecb400c1c899637eddc2dfc80e631cb2e8",
+    "selected_graph_input_key": "3b013ef3db09011fcf59a9d30a7bd5ecb400c1c899637eddc2dfc80e631cb2e8",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/big_box_79ddbc27549be585/001/graph_seed2.npz",
+    "graph_sha256": "c47c72dd86e3633f26813b8919b4da5b86d95ff191fb0229f7458e821706ad14",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "big_box:9e569e6f8bd1e5f3:0",
+    "object_id": "big_box",
+    "task_id": "9e569e6f8bd1e5f3",
+    "seed": 0,
+    "ks": 3,
+    "skip": null,
+    "planning_performed": true,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 20.47385733202645,
+    "selected_id": "cma_g10_2",
+    "selected_c": 1.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": true,
+    "tau0": {
+      "n_seq": 40,
+      "draws": [
+        [
+          {
+            "ok": false,
+            "t_seq": 1.6608920232392848,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 1.6755064092576504,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 1.6105875838547945,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ]
+      ]
+    },
+    "winner": {
+      "n_seq": 40,
+      "draws": [
+        [
+          {
+            "ok": false,
+            "t_seq": 1.361147295217961,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 1.0806896165013313,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 0.7592894146218896,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ]
+      ]
+    },
+    "t_opt": 1.700149760581553,
+    "optimization_preverification_s": 1.0129071339033544,
+    "downstream_verification_s": 0.00033807987347245216,
+    "graph_retention_s": 0.00021641328930854797,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "d1fba4afb0a35473abfd57d050f217b04b6f180e7f8d56ab7fb5e99521f88f55",
+    "tau0_graph_input_key": "5a4aa9d5f5471969d2a56575b51976098960550b114a379492e0179b578f6590",
+    "selected_graph_input_key": "c3c89e0d6c890387ab7dec09b639fadd569e4cc09b3bdc2718d84af87955f93b",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/big_box_9e569e6f8bd1e5f3/001/graph_seed0.npz",
+    "graph_sha256": "acb707de9b8412dbd95a552bced2f17c2058354f97efebce576eb898ec57260c",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "big_box:9e569e6f8bd1e5f3:1",
+    "object_id": "big_box",
+    "task_id": "9e569e6f8bd1e5f3",
+    "seed": 1,
+    "ks": 3,
+    "skip": null,
+    "planning_performed": true,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 20.47385733202645,
+    "selected_id": "cma_g9_4",
+    "selected_c": 1.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": true,
+    "tau0": {
+      "n_seq": 40,
+      "draws": [
+        [
+          {
+            "ok": false,
+            "t_seq": 1.7554139229469001,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 1.7632054928690195,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 1.8695423509925604,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ]
+      ]
+    },
+    "winner": {
+      "n_seq": 40,
+      "draws": [
+        [
+          {
+            "ok": false,
+            "t_seq": 2.1285059368237853,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 2.1310458155348897,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 2.139189461711794,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ]
+      ]
+    },
+    "t_opt": 2.3519424512051046,
+    "optimization_preverification_s": 1.0912530063651502,
+    "downstream_verification_s": 0.00035679666325449944,
+    "graph_retention_s": 0.00020943395793437958,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "d1fba4afb0a35473abfd57d050f217b04b6f180e7f8d56ab7fb5e99521f88f55",
+    "tau0_graph_input_key": "5a4aa9d5f5471969d2a56575b51976098960550b114a379492e0179b578f6590",
+    "selected_graph_input_key": "9b783275d6d7a5a220f823173fe553450515fe9654025ede6fc97222f22e6a42",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/big_box_9e569e6f8bd1e5f3/001/graph_seed1.npz",
+    "graph_sha256": "674be049f774e5b2002c6bfbbc6c1f80e566a0b28b6b550de04de590cc80cdfb",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "big_box:9e569e6f8bd1e5f3:2",
+    "object_id": "big_box",
+    "task_id": "9e569e6f8bd1e5f3",
+    "seed": 2,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 20.47385733202645,
+    "selected_id": "cma_g5_0",
+    "selected_c": 2.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 1.6751200971193612,
+    "optimization_preverification_s": 1.0199668118730187,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.00020919926464557648,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "d1fba4afb0a35473abfd57d050f217b04b6f180e7f8d56ab7fb5e99521f88f55",
+    "tau0_graph_input_key": "5a4aa9d5f5471969d2a56575b51976098960550b114a379492e0179b578f6590",
+    "selected_graph_input_key": "19d2714b4703d1cce1e02df5cc31b63e91783ad1f704041e85f9a09010ebb9b4",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/big_box_9e569e6f8bd1e5f3/001/graph_seed2.npz",
+    "graph_sha256": "1757ae43040afad5e3da640090c8b7eaf497b8de6f96a9930121bc96f79dafaa",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "big_screwer:6e074eb250fd8dd4:0",
+    "object_id": "big_screwer",
+    "task_id": "6e074eb250fd8dd4",
+    "seed": 0,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 19.54436381323126,
+    "selected_id": "cma_g7_0",
+    "selected_c": 0.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 3.192781539168209,
+    "optimization_preverification_s": 2.105810299050063,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.0002226000651717186,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "6a21ff27ebb05aaa9fa0c5a1e6701d4e3f0e0b4b3986488af0649f31bb2759d6",
+    "tau0_graph_input_key": "99e7dd533546c71cce4cb1ffb507049ee570db0eefbf86d93b7a3d1056c33f08",
+    "selected_graph_input_key": "b6dea2f441b309644d634141a6ecd28b7c6a1c7005ac6d1a90ffe68af2eaada2",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/big_screwer_6e074eb250fd8dd4/001/graph_seed0.npz",
+    "graph_sha256": "608b05fecd74379edeaea238f0aa6fc9bb4d81671c048ceba81bfd33ba5148a7",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "big_screwer:6e074eb250fd8dd4:1",
+    "object_id": "big_screwer",
+    "task_id": "6e074eb250fd8dd4",
+    "seed": 1,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 19.54436381323126,
+    "selected_id": "cma_g10_4",
+    "selected_c": 0.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 3.1246365681290627,
+    "optimization_preverification_s": 1.9796391078270972,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.00023003900423645973,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "6a21ff27ebb05aaa9fa0c5a1e6701d4e3f0e0b4b3986488af0649f31bb2759d6",
+    "tau0_graph_input_key": "99e7dd533546c71cce4cb1ffb507049ee570db0eefbf86d93b7a3d1056c33f08",
+    "selected_graph_input_key": "0b16ca48826dd203b98008aff8c0eade507fea7fa74190959f6699c16c87ddd4",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/big_screwer_6e074eb250fd8dd4/001/graph_seed1.npz",
+    "graph_sha256": "cf82942e534ca360975f3b27a049914c707e5aaa1e8fbf5b8d59e2e053de2cfd",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "big_screwer:6e074eb250fd8dd4:2",
+    "object_id": "big_screwer",
+    "task_id": "6e074eb250fd8dd4",
+    "seed": 2,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 19.54436381323126,
+    "selected_id": "cma_g10_7",
+    "selected_c": 0.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 3.055595559068024,
+    "optimization_preverification_s": 1.9467456149868667,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.000222058966755867,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "6a21ff27ebb05aaa9fa0c5a1e6701d4e3f0e0b4b3986488af0649f31bb2759d6",
+    "tau0_graph_input_key": "99e7dd533546c71cce4cb1ffb507049ee570db0eefbf86d93b7a3d1056c33f08",
+    "selected_graph_input_key": "55239e3dfd256108e9685e6d09f66e2f62b6af7a704bc50da9da3d992251a158",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/big_screwer_6e074eb250fd8dd4/001/graph_seed2.npz",
+    "graph_sha256": "7e2d2ff8a78e10ebde60cd6458fd0bc42e047ab72edad3eb5e6b2460f56024f2",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "big_screwer:8ca186e65f5cebf7:0",
+    "object_id": "big_screwer",
+    "task_id": "8ca186e65f5cebf7",
+    "seed": 0,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 18.752669682793112,
+    "selected_id": "cma_g8_0",
+    "selected_c": 0.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 3.504416093695909,
+    "optimization_preverification_s": 2.523854822386056,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.00022773165255784988,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "6a21ff27ebb05aaa9fa0c5a1e6701d4e3f0e0b4b3986488af0649f31bb2759d6",
+    "tau0_graph_input_key": "4acc10abdff1119f945d1babffb2436a05517865090c20a1ae2f1a2d2beacf32",
+    "selected_graph_input_key": "80934f47b31e3f9ed3b15ea84bad74fa1bd4e7e6eada8cdfebc9716ee9ed0601",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/big_screwer_8ca186e65f5cebf7/001/graph_seed0.npz",
+    "graph_sha256": "6a4fa2f6f3e0b020ad775630905027df6e35c07213be8662adf7b4e3ecabaf88",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "big_screwer:8ca186e65f5cebf7:1",
+    "object_id": "big_screwer",
+    "task_id": "8ca186e65f5cebf7",
+    "seed": 1,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 18.752669682793112,
+    "selected_id": "cma_g10_3",
+    "selected_c": 0.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 3.0822902424260974,
+    "optimization_preverification_s": 2.1287159183993936,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.00021701306104660034,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "6a21ff27ebb05aaa9fa0c5a1e6701d4e3f0e0b4b3986488af0649f31bb2759d6",
+    "tau0_graph_input_key": "4acc10abdff1119f945d1babffb2436a05517865090c20a1ae2f1a2d2beacf32",
+    "selected_graph_input_key": "edb9a6db3a8479f8b8f897a85bd91df07e6bee995f69f0e13ecf1d3dff1a0fc3",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/big_screwer_8ca186e65f5cebf7/001/graph_seed1.npz",
+    "graph_sha256": "c37141b5dc66f3793e66bbb14a59e3c6415bc1cd55c4df666f45a51ddb86e082",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "big_screwer:8ca186e65f5cebf7:2",
+    "object_id": "big_screwer",
+    "task_id": "8ca186e65f5cebf7",
+    "seed": 2,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 18.752669682793112,
+    "selected_id": "cma_g10_5",
+    "selected_c": 0.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 3.197414802853018,
+    "optimization_preverification_s": 2.251920463051647,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.00022992491722106934,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "6a21ff27ebb05aaa9fa0c5a1e6701d4e3f0e0b4b3986488af0649f31bb2759d6",
+    "tau0_graph_input_key": "4acc10abdff1119f945d1babffb2436a05517865090c20a1ae2f1a2d2beacf32",
+    "selected_graph_input_key": "1caa8e35dec3869d39f10a581ee322f88b180ef9fdff869cbdf55aca395d57ea",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/big_screwer_8ca186e65f5cebf7/001/graph_seed2.npz",
+    "graph_sha256": "2f64f27a73654ede9ea36f4dd247227a0d1cf9abc642f61801130b9e21324bb9",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "big_screwer:b7c9f23fbff10d15:0",
+    "object_id": "big_screwer",
+    "task_id": "b7c9f23fbff10d15",
+    "seed": 0,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 19.07378220872604,
+    "selected_id": "cma_g10_6",
+    "selected_c": 0.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 1.9421657277271152,
+    "optimization_preverification_s": 1.3147693849168718,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.00021818187087774277,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "6a21ff27ebb05aaa9fa0c5a1e6701d4e3f0e0b4b3986488af0649f31bb2759d6",
+    "tau0_graph_input_key": "59c8eb4919f4dddab98763f51d22543ba69fda22d1c7a5918132180f2b3933b0",
+    "selected_graph_input_key": "b4306efeea1ae5f693f9219e0dfd012e4ed7c35497b276f60b9158111ae8cdf0",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/big_screwer_b7c9f23fbff10d15/001/graph_seed0.npz",
+    "graph_sha256": "52129d59378b8a1b8092a9b173576f4bd959b6b4009b4adfa4673cba82d5a3e2",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "big_screwer:b7c9f23fbff10d15:1",
+    "object_id": "big_screwer",
+    "task_id": "b7c9f23fbff10d15",
+    "seed": 1,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 19.07378220872604,
+    "selected_id": "cma_g9_6",
+    "selected_c": 0.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 1.894629243761301,
+    "optimization_preverification_s": 1.2799670151434839,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.00022558867931365967,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "6a21ff27ebb05aaa9fa0c5a1e6701d4e3f0e0b4b3986488af0649f31bb2759d6",
+    "tau0_graph_input_key": "59c8eb4919f4dddab98763f51d22543ba69fda22d1c7a5918132180f2b3933b0",
+    "selected_graph_input_key": "47471d283c5dcc9eee473e4fd55da958a88324ead49cd72f6d9dde320dd6ca88",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/big_screwer_b7c9f23fbff10d15/001/graph_seed1.npz",
+    "graph_sha256": "3154dc1cfd17c633692ea9cd9032f5b3110bf6a0befca2d91914ca035234d282",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "big_screwer:b7c9f23fbff10d15:2",
+    "object_id": "big_screwer",
+    "task_id": "b7c9f23fbff10d15",
+    "seed": 2,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 19.07378220872604,
+    "selected_id": "cma_g10_8",
+    "selected_c": 0.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 1.8358059329912066,
+    "optimization_preverification_s": 1.235113721806556,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.00021991319954395294,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "6a21ff27ebb05aaa9fa0c5a1e6701d4e3f0e0b4b3986488af0649f31bb2759d6",
+    "tau0_graph_input_key": "59c8eb4919f4dddab98763f51d22543ba69fda22d1c7a5918132180f2b3933b0",
+    "selected_graph_input_key": "25bf09391bf24c0255f892e180e82250c28aa4e814c338c4303464066b100a2e",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/big_screwer_b7c9f23fbff10d15/001/graph_seed2.npz",
+    "graph_sha256": "eff7fa17c40c5ae6f700fd34fb6c86342e73be1725025605b463241fadc7bccc",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "bottle:224efd20921fbae7:0",
+    "object_id": "bottle",
+    "task_id": "224efd20921fbae7",
+    "seed": 0,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 18.019611758603038,
+    "selected_id": "cma_g10_7",
+    "selected_c": 0.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 2.801506753079593,
+    "optimization_preverification_s": 1.8185978732071817,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.00021916208788752556,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "45469c6df2eff2d0f8fcee0a4242cb8b6dee8b9fdae388448a39d262318d0746",
+    "tau0_graph_input_key": "1f97e61e9edef6854b228857bb530ec19480250f99e7e3541f5872e515c2619f",
+    "selected_graph_input_key": "24a87cfeb1b8dce54c8d2afc3eb0ee78c588d3f7cf3560efc5948f3cfc7f9220",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/bottle_224efd20921fbae7/001/graph_seed0.npz",
+    "graph_sha256": "521db73adcff8aa3eb02fe482eeb47fb3e54e4409bd1b2f7eefd06ce3453e45a",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "bottle:224efd20921fbae7:1",
+    "object_id": "bottle",
+    "task_id": "224efd20921fbae7",
+    "seed": 1,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 18.019611758603038,
+    "selected_id": "cma_g10_7",
+    "selected_c": 0.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 2.997350085526705,
+    "optimization_preverification_s": 1.9206021782010794,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.00023253029212355614,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "45469c6df2eff2d0f8fcee0a4242cb8b6dee8b9fdae388448a39d262318d0746",
+    "tau0_graph_input_key": "1f97e61e9edef6854b228857bb530ec19480250f99e7e3541f5872e515c2619f",
+    "selected_graph_input_key": "6eaca0a77dced0668ca0bb35ef414569b5f154fb0d468d141c25775f97cfe288",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/bottle_224efd20921fbae7/001/graph_seed1.npz",
+    "graph_sha256": "bff9f5aeff034134ba237c0d6456f1b2defda2d4136056908451cdef25022673",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "bottle:224efd20921fbae7:2",
+    "object_id": "bottle",
+    "task_id": "224efd20921fbae7",
+    "seed": 2,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 18.019611758603038,
+    "selected_id": "cma_g10_8",
+    "selected_c": 0.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 3.096901667304337,
+    "optimization_preverification_s": 1.9810291077010334,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.00022119330242276192,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "45469c6df2eff2d0f8fcee0a4242cb8b6dee8b9fdae388448a39d262318d0746",
+    "tau0_graph_input_key": "1f97e61e9edef6854b228857bb530ec19480250f99e7e3541f5872e515c2619f",
+    "selected_graph_input_key": "5d1d165c78205222052f15f47a28d2a3a9db1fc712168dd44469930627809cff",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/bottle_224efd20921fbae7/001/graph_seed2.npz",
+    "graph_sha256": "97e46512836340cf3808c1c92a446bd5aab79f025a74d373563522da73dfd6e1",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "bottle:3192fc5fa09fc877:0",
+    "object_id": "bottle",
+    "task_id": "3192fc5fa09fc877",
+    "seed": 0,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 19.207967148053363,
+    "selected_id": "cma_g10_4",
+    "selected_c": 2.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 2.5523341950029135,
+    "optimization_preverification_s": 1.7398707731626928,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.00022727204486727715,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "45469c6df2eff2d0f8fcee0a4242cb8b6dee8b9fdae388448a39d262318d0746",
+    "tau0_graph_input_key": "8b36ff2fc2bda5f70432254696571e009b1d9d49fa6ffaef2414de34969c36ac",
+    "selected_graph_input_key": "9ed96d65e73b3bfc23e357710baf0d16c704ac96fcdc11c939f74755d8e714b1",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/bottle_3192fc5fa09fc877/001/graph_seed0.npz",
+    "graph_sha256": "3954a077ccb857e4259c9936ef652a1b3ab521ffeaf1334a27610d3430fca8a2",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "bottle:3192fc5fa09fc877:1",
+    "object_id": "bottle",
+    "task_id": "3192fc5fa09fc877",
+    "seed": 1,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 19.207967148053363,
+    "selected_id": "cma_g9_8",
+    "selected_c": 0.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 2.474159935954958,
+    "optimization_preverification_s": 1.6322149061597884,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.00022102473303675652,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "45469c6df2eff2d0f8fcee0a4242cb8b6dee8b9fdae388448a39d262318d0746",
+    "tau0_graph_input_key": "8b36ff2fc2bda5f70432254696571e009b1d9d49fa6ffaef2414de34969c36ac",
+    "selected_graph_input_key": "b82d86374c87f3e734b5f98aee724d9e1f276c95e846fbe13d2ee78162a361fd",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/bottle_3192fc5fa09fc877/001/graph_seed1.npz",
+    "graph_sha256": "aae8e342c4f908cc7c186244c94fc6551efa42b397c5d59345b9341f4999fe30",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "bottle:3192fc5fa09fc877:2",
+    "object_id": "bottle",
+    "task_id": "3192fc5fa09fc877",
+    "seed": 2,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 19.207967148053363,
+    "selected_id": "cma_g9_7",
+    "selected_c": 0.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 2.6003985619172454,
+    "optimization_preverification_s": 1.6818023291416466,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.0002122148871421814,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "45469c6df2eff2d0f8fcee0a4242cb8b6dee8b9fdae388448a39d262318d0746",
+    "tau0_graph_input_key": "8b36ff2fc2bda5f70432254696571e009b1d9d49fa6ffaef2414de34969c36ac",
+    "selected_graph_input_key": "68d868f73aed87dcfaabcbe014538d6f497fa014d541c9d872e47894474a37c6",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/bottle_3192fc5fa09fc877/001/graph_seed2.npz",
+    "graph_sha256": "9039c5124cb88a65eb9309efcd66386c6c5af80bcd8b42aed1c5f08ddd3d794a",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "bottle:4ed4bdc2c36b63e3:0",
+    "object_id": "bottle",
+    "task_id": "4ed4bdc2c36b63e3",
+    "seed": 0,
+    "ks": 3,
+    "skip": null,
+    "planning_performed": true,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 18.16275605396039,
+    "selected_id": "cma_g10_3",
+    "selected_c": 1.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": true,
+    "tau0": {
+      "n_seq": 40,
+      "draws": [
+        [
+          {
+            "ok": false,
+            "t_seq": 0.8166300496086478,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 0.8116890196688473,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 0.8101135641336441,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ]
+      ]
+    },
+    "winner": {
+      "n_seq": 40,
+      "draws": [
+        [
+          {
+            "ok": false,
+            "t_seq": 0.9017848428338766,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 0.9079597080126405,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 0.9076721328310668,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ]
+      ]
+    },
+    "t_opt": 3.458311286289245,
+    "optimization_preverification_s": 2.4249654705636203,
+    "downstream_verification_s": 0.00029405998066067696,
+    "graph_retention_s": 0.00021673273295164108,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "45469c6df2eff2d0f8fcee0a4242cb8b6dee8b9fdae388448a39d262318d0746",
+    "tau0_graph_input_key": "1dcdb79ae11d255a282a132d08c666410c1fd1099284f13308699cd8344e5944",
+    "selected_graph_input_key": "d356576060a2904f1f3dd5c9eb4aed358d85aabab34eb8b3f4a7a6adf3753654",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/bottle_4ed4bdc2c36b63e3/001/graph_seed0.npz",
+    "graph_sha256": "cb92d278bc5b4eb072f7724727826e87701f5cdf6a8317fe3070365bacc010b1",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "bottle:4ed4bdc2c36b63e3:1",
+    "object_id": "bottle",
+    "task_id": "4ed4bdc2c36b63e3",
+    "seed": 1,
+    "ks": 3,
+    "skip": null,
+    "planning_performed": true,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 18.16275605396039,
+    "selected_id": "cma_g10_5",
+    "selected_c": 1.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": true,
+    "tau0": {
+      "n_seq": 40,
+      "draws": [
+        [
+          {
+            "ok": false,
+            "t_seq": 0.8057016879320145,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 0.8007992384955287,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 0.8022001483477652,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ]
+      ]
+    },
+    "winner": {
+      "n_seq": 40,
+      "draws": [
+        [
+          {
+            "ok": false,
+            "t_seq": 0.9532987303100526,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 0.9504555966705084,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 0.9493613592348993,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ]
+      ]
+    },
+    "t_opt": 3.4504575273022056,
+    "optimization_preverification_s": 2.3696442400105298,
+    "downstream_verification_s": 0.00033096084371209145,
+    "graph_retention_s": 0.0002342420630156994,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "45469c6df2eff2d0f8fcee0a4242cb8b6dee8b9fdae388448a39d262318d0746",
+    "tau0_graph_input_key": "1dcdb79ae11d255a282a132d08c666410c1fd1099284f13308699cd8344e5944",
+    "selected_graph_input_key": "1eea13d4ed3ffcc387f9ee11bfcaa854d37331f66b7a7f3805f7671a90ae7a48",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/bottle_4ed4bdc2c36b63e3/001/graph_seed1.npz",
+    "graph_sha256": "44b2e14e684d5e99c16dc699adf51f80b112ce1dd74d07f8ab378b53d919b20c",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "bottle:4ed4bdc2c36b63e3:2",
+    "object_id": "bottle",
+    "task_id": "4ed4bdc2c36b63e3",
+    "seed": 2,
+    "ks": 3,
+    "skip": null,
+    "planning_performed": true,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 18.16275605396039,
+    "selected_id": "cma_g10_9",
+    "selected_c": 1.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": true,
+    "tau0": {
+      "n_seq": 40,
+      "draws": [
+        [
+          {
+            "ok": false,
+            "t_seq": 0.8039964488707483,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 0.7986246682703495,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 0.7974868910387158,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ]
+      ]
+    },
+    "winner": {
+      "n_seq": 40,
+      "draws": [
+        [
+          {
+            "ok": false,
+            "t_seq": 0.8871687650680542,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 0.8823132780380547,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 0.8867549225687981,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ]
+      ]
+    },
+    "t_opt": 3.455090365372598,
+    "optimization_preverification_s": 2.404170519206673,
+    "downstream_verification_s": 0.0003368896432220936,
+    "graph_retention_s": 0.00023242319002747536,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "45469c6df2eff2d0f8fcee0a4242cb8b6dee8b9fdae388448a39d262318d0746",
+    "tau0_graph_input_key": "1dcdb79ae11d255a282a132d08c666410c1fd1099284f13308699cd8344e5944",
+    "selected_graph_input_key": "5e6b34200cb4672c1e5b153e776e6d0aa9c9d273ec2c037f1987851a8dc79ca9",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/bottle_4ed4bdc2c36b63e3/001/graph_seed2.npz",
+    "graph_sha256": "7ce9aa404aeb6f4c4cfa2c3e013876e62b38634552975917cce2020506adf650",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "bunny:61177ce59fd91b6b:0",
+    "object_id": "bunny",
+    "task_id": "61177ce59fd91b6b",
+    "seed": 0,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 19.314614084412387,
+    "selected_id": "cma_g10_3",
+    "selected_c": 0.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 3.5805789050646126,
+    "optimization_preverification_s": 2.5190409431234,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.0002311980351805687,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "7a43ce18799ae54a027eb13a296a371c0e955f8ef120857a3f170fa128928de9",
+    "tau0_graph_input_key": "e67c2d7f17b24f4981e5e5cf9a6a0751f152d47f212d075fb549a90e966054f3",
+    "selected_graph_input_key": "7990cfde301b594e77b437b77645496f8915696714960d6fff9fa4cb691ed1af",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/bunny_61177ce59fd91b6b/001/graph_seed0.npz",
+    "graph_sha256": "4502e569c60adf4a58595ab943b2a2456f6be36caa6f43fad04e9f399348e461",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "bunny:61177ce59fd91b6b:1",
+    "object_id": "bunny",
+    "task_id": "61177ce59fd91b6b",
+    "seed": 1,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 19.314614084412387,
+    "selected_id": "cma_g10_5",
+    "selected_c": 0.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 3.4740614173933864,
+    "optimization_preverification_s": 2.365166329778731,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.00023576756939291954,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "7a43ce18799ae54a027eb13a296a371c0e955f8ef120857a3f170fa128928de9",
+    "tau0_graph_input_key": "e67c2d7f17b24f4981e5e5cf9a6a0751f152d47f212d075fb549a90e966054f3",
+    "selected_graph_input_key": "138c5ae49d30b6cc9dbab2df18aea4ba3dfa9ae8ade5baff998291450f1f0a90",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/bunny_61177ce59fd91b6b/001/graph_seed1.npz",
+    "graph_sha256": "b916f9487cf911bdd74abbf4d7f94fc3c14d0a6d2f8d43b8902324409e00ea29",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "bunny:61177ce59fd91b6b:2",
+    "object_id": "bunny",
+    "task_id": "61177ce59fd91b6b",
+    "seed": 2,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 19.314614084412387,
+    "selected_id": "cma_g10_2",
+    "selected_c": 0.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 3.4805501755326986,
+    "optimization_preverification_s": 2.456021495629102,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.00022986391559243202,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "7a43ce18799ae54a027eb13a296a371c0e955f8ef120857a3f170fa128928de9",
+    "tau0_graph_input_key": "e67c2d7f17b24f4981e5e5cf9a6a0751f152d47f212d075fb549a90e966054f3",
+    "selected_graph_input_key": "adfa8c637a8b17720d893fcc02bdf4122ad6fffdd5a9abeafac575a2a9029e57",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/bunny_61177ce59fd91b6b/001/graph_seed2.npz",
+    "graph_sha256": "01719e661d1adf5b04eb7dc322a672c34cc6960fcbbd8a7ec4d06f74759159af",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "long_bench:3ea26778bf8a8c54:0",
+    "object_id": "long_bench",
+    "task_id": "3ea26778bf8a8c54",
+    "seed": 0,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 19.287768437416357,
+    "selected_id": "tau0",
+    "selected_c": 2.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 2.734667799435556,
+    "optimization_preverification_s": 1.6732886550016701,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.00021772179752588272,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "16714cb0e44468c24e295c47cd46de064a6faec478dc10db5789d39cd8a0d8c7",
+    "tau0_graph_input_key": "4d6e4d54fa8823d5cb93d6cea4c77317d05b234e1f259937fe75b3ed27124998",
+    "selected_graph_input_key": "4d6e4d54fa8823d5cb93d6cea4c77317d05b234e1f259937fe75b3ed27124998",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/long_bench_3ea26778bf8a8c54/001/graph_seed0.npz",
+    "graph_sha256": "deacb2e45cc7b215f40874dd3174a9099dad40fb41913a7a1c14a15fed787f73",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "long_bench:3ea26778bf8a8c54:1",
+    "object_id": "long_bench",
+    "task_id": "3ea26778bf8a8c54",
+    "seed": 1,
+    "ks": 3,
+    "skip": null,
+    "planning_performed": true,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 19.287768437416357,
+    "selected_id": "cma_g10_9",
+    "selected_c": 1.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": true,
+    "tau0": {
+      "n_seq": 40,
+      "draws": [
+        [
+          {
+            "ok": false,
+            "t_seq": 1.1281484877690673,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 1.1181618999689817,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 1.118892028927803,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ]
+      ]
+    },
+    "winner": {
+      "n_seq": 15,
+      "draws": [
+        [
+          {
+            "ok": false,
+            "t_seq": 0.7818090678192675,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 0.814930313732475,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 0.8169267005287111,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ]
+      ]
+    },
+    "t_opt": 2.183042679913342,
+    "optimization_preverification_s": 1.331878064200282,
+    "downstream_verification_s": 0.00034243427217006683,
+    "graph_retention_s": 0.00020573800429701805,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "16714cb0e44468c24e295c47cd46de064a6faec478dc10db5789d39cd8a0d8c7",
+    "tau0_graph_input_key": "4d6e4d54fa8823d5cb93d6cea4c77317d05b234e1f259937fe75b3ed27124998",
+    "selected_graph_input_key": "340efc939a24685d598e0b15d9882cf21fa5392891a0100537b7a1ab9c928045",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/long_bench_3ea26778bf8a8c54/001/graph_seed1.npz",
+    "graph_sha256": "1ec8e764b196abe9f859e93812812092f1a03395b41606f9e17015480f3a7bf6",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "long_bench:3ea26778bf8a8c54:2",
+    "object_id": "long_bench",
+    "task_id": "3ea26778bf8a8c54",
+    "seed": 2,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 19.287768437416357,
+    "selected_id": "tau0",
+    "selected_c": 2.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 3.001808976754546,
+    "optimization_preverification_s": 1.733051121700555,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.0002158191055059433,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "16714cb0e44468c24e295c47cd46de064a6faec478dc10db5789d39cd8a0d8c7",
+    "tau0_graph_input_key": "4d6e4d54fa8823d5cb93d6cea4c77317d05b234e1f259937fe75b3ed27124998",
+    "selected_graph_input_key": "4d6e4d54fa8823d5cb93d6cea4c77317d05b234e1f259937fe75b3ed27124998",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/long_bench_3ea26778bf8a8c54/001/graph_seed2.npz",
+    "graph_sha256": "deacb2e45cc7b215f40874dd3174a9099dad40fb41913a7a1c14a15fed787f73",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "long_bench:abe12eab3f081ab9:0",
+    "object_id": "long_bench",
+    "task_id": "abe12eab3f081ab9",
+    "seed": 0,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 23.10387714917671,
+    "selected_id": "cma_g10_1",
+    "selected_c": 2.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 3.605614804197103,
+    "optimization_preverification_s": 2.366729618050158,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.0002248510718345642,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "16714cb0e44468c24e295c47cd46de064a6faec478dc10db5789d39cd8a0d8c7",
+    "tau0_graph_input_key": "0a7eb2bf064e892b3cc9c8bcefa6033a1ec7c664ed067cb08659ddfef906e0f6",
+    "selected_graph_input_key": "d97e96cf7c8076ec4f920a02548e7468d27ebb8fed06493e0cea1be6622762d9",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/long_bench_abe12eab3f081ab9/001/graph_seed0.npz",
+    "graph_sha256": "b580835dc2d53c6ed5b49b40b8b520277974164a08247bdf95600528081222c4",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "long_bench:abe12eab3f081ab9:1",
+    "object_id": "long_bench",
+    "task_id": "abe12eab3f081ab9",
+    "seed": 1,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 23.10387714917671,
+    "selected_id": "cma_g7_9",
+    "selected_c": 2.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 3.5481708426959813,
+    "optimization_preverification_s": 2.3392627257853746,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.0002193269319832325,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "16714cb0e44468c24e295c47cd46de064a6faec478dc10db5789d39cd8a0d8c7",
+    "tau0_graph_input_key": "0a7eb2bf064e892b3cc9c8bcefa6033a1ec7c664ed067cb08659ddfef906e0f6",
+    "selected_graph_input_key": "1b101f2138b31c9bf067e772a3277c1bd5df60715d6cd73cae8c0c92543694aa",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/long_bench_abe12eab3f081ab9/001/graph_seed1.npz",
+    "graph_sha256": "3060da706f2421a30d1b203648b55a73651dd6e9dc19af460b6f5f93781ed1b7",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "long_bench:abe12eab3f081ab9:2",
+    "object_id": "long_bench",
+    "task_id": "abe12eab3f081ab9",
+    "seed": 2,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 23.10387714917671,
+    "selected_id": "cma_g9_6",
+    "selected_c": 2.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 3.5565308649092913,
+    "optimization_preverification_s": 2.336177771911025,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.00021674996241927147,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "16714cb0e44468c24e295c47cd46de064a6faec478dc10db5789d39cd8a0d8c7",
+    "tau0_graph_input_key": "0a7eb2bf064e892b3cc9c8bcefa6033a1ec7c664ed067cb08659ddfef906e0f6",
+    "selected_graph_input_key": "35f8cc42bfd71ae5796fb46dc9285a38951ed11e5f1ecb2d579ccf63acedfb52",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/long_bench_abe12eab3f081ab9/001/graph_seed2.npz",
+    "graph_sha256": "8e61a3dfcfdf0c58f9fba018c8ec2c9dd592088252e78f9e063a28bffbd56db5",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "mug:4f050a39b21b3ff9:0",
+    "object_id": "mug",
+    "task_id": "4f050a39b21b3ff9",
+    "seed": 0,
+    "ks": 3,
+    "skip": null,
+    "planning_performed": true,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 18.816505355285113,
+    "selected_id": "cma_g10_7",
+    "selected_c": 1.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": true,
+    "tau0": {
+      "n_seq": 40,
+      "draws": [
+        [
+          {
+            "ok": false,
+            "t_seq": 0.4844361739233136,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 0.46159670501947403,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 0.4747851612046361,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ]
+      ]
+    },
+    "winner": {
+      "n_seq": 10,
+      "draws": [
+        [
+          {
+            "ok": false,
+            "t_seq": 0.7376170195639133,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 0.7335018399171531,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 0.7410939731635153,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ]
+      ]
+    },
+    "t_opt": 1.6824210872873664,
+    "optimization_preverification_s": 1.1296223290264606,
+    "downstream_verification_s": 0.00030864402651786804,
+    "graph_retention_s": 0.0002238512970507145,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "9697666e64e74d3ef5a1ea6ee0610b8fb7a44df5713c5ab6e5d8a0d5b5c6f000",
+    "tau0_graph_input_key": "f23d8eedc89fa57b69909837feb754f1ab678895b7bd34c12fd0aa5b52d01813",
+    "selected_graph_input_key": "535a6d37a8d8b2d05fdf851a6db37b7167e64b37c8697442e9aac570315f8439",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/mug_4f050a39b21b3ff9/001/graph_seed0.npz",
+    "graph_sha256": "dc7aa9077401c52f2c365d70922028320ffa33f55a7e7c4f44b4dfa823dd9142",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "mug:4f050a39b21b3ff9:1",
+    "object_id": "mug",
+    "task_id": "4f050a39b21b3ff9",
+    "seed": 1,
+    "ks": 3,
+    "skip": null,
+    "planning_performed": true,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 18.816505355285113,
+    "selected_id": "cma_g10_9",
+    "selected_c": 1.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": true,
+    "tau0": {
+      "n_seq": 40,
+      "draws": [
+        [
+          {
+            "ok": false,
+            "t_seq": 0.46135504404082894,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 0.4600510620512068,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 0.4577028048224747,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ]
+      ]
+    },
+    "winner": {
+      "n_seq": 12,
+      "draws": [
+        [
+          {
+            "ok": false,
+            "t_seq": 1.7684679753147066,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 1.864754450507462,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 1.8180359019897878,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ]
+      ]
+    },
+    "t_opt": 1.5985464099794626,
+    "optimization_preverification_s": 1.0600813059136271,
+    "downstream_verification_s": 0.0003324849531054497,
+    "graph_retention_s": 0.00022782431915402412,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "9697666e64e74d3ef5a1ea6ee0610b8fb7a44df5713c5ab6e5d8a0d5b5c6f000",
+    "tau0_graph_input_key": "f23d8eedc89fa57b69909837feb754f1ab678895b7bd34c12fd0aa5b52d01813",
+    "selected_graph_input_key": "5aec63aa644968197834228e13f53d622382634821dc404d9ccfe15af59b2188",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/mug_4f050a39b21b3ff9/001/graph_seed1.npz",
+    "graph_sha256": "60b2bbe777f35fb30ce1f32018670bf2902d4eb280f7a1b8559c2a53b2d7c1c6",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "mug:4f050a39b21b3ff9:2",
+    "object_id": "mug",
+    "task_id": "4f050a39b21b3ff9",
+    "seed": 2,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 18.816505355285113,
+    "selected_id": "cma_g10_2",
+    "selected_c": 0.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 2.437063649762422,
+    "optimization_preverification_s": 1.4132171850651503,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.0002407948486506939,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "9697666e64e74d3ef5a1ea6ee0610b8fb7a44df5713c5ab6e5d8a0d5b5c6f000",
+    "tau0_graph_input_key": "f23d8eedc89fa57b69909837feb754f1ab678895b7bd34c12fd0aa5b52d01813",
+    "selected_graph_input_key": "808a7b3b07ee3cb3075ec77c52e5dbb37e238b351a3cb27a6cc16f9abffdc2ba",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/mug_4f050a39b21b3ff9/001/graph_seed2.npz",
+    "graph_sha256": "4782f6758abd10d768c3ee447ca042a3951ba247613f91770bf13b7a6f5d0705",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "mug:50fda7c1bf10f9f0:0",
+    "object_id": "mug",
+    "task_id": "50fda7c1bf10f9f0",
+    "seed": 0,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 21.527050538060433,
+    "selected_id": "tau0",
+    "selected_c": 2.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 2.0932157104834914,
+    "optimization_preverification_s": 1.2125205602496862,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.00021971622481942177,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "9697666e64e74d3ef5a1ea6ee0610b8fb7a44df5713c5ab6e5d8a0d5b5c6f000",
+    "tau0_graph_input_key": "ff48cda802e1d2c90f69886528d925e378a32a4dbb91febcd31f174eb634ccb5",
+    "selected_graph_input_key": "ff48cda802e1d2c90f69886528d925e378a32a4dbb91febcd31f174eb634ccb5",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/mug_50fda7c1bf10f9f0/001/graph_seed0.npz",
+    "graph_sha256": "62f0b6629bc096222bc6f20e363d9b2e6bcb91053c68e403322fdfdaf5c4a773",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "mug:50fda7c1bf10f9f0:1",
+    "object_id": "mug",
+    "task_id": "50fda7c1bf10f9f0",
+    "seed": 1,
+    "ks": 3,
+    "skip": null,
+    "planning_performed": true,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 21.527050538060433,
+    "selected_id": "cma_g9_1",
+    "selected_c": 1.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": true,
+    "tau0": {
+      "n_seq": 40,
+      "draws": [
+        [
+          {
+            "ok": false,
+            "t_seq": 1.7656097505241632,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 1.7680492484942079,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 1.7709694262593985,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ]
+      ]
+    },
+    "winner": {
+      "n_seq": 28,
+      "draws": [
+        [
+          {
+            "ok": false,
+            "t_seq": 2.6801361883990467,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 2.6692054574377835,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 2.690218074247241,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ]
+      ]
+    },
+    "t_opt": 1.726351204328239,
+    "optimization_preverification_s": 1.0943093048408628,
+    "downstream_verification_s": 0.000411441083997488,
+    "graph_retention_s": 0.0002364036627113819,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "9697666e64e74d3ef5a1ea6ee0610b8fb7a44df5713c5ab6e5d8a0d5b5c6f000",
+    "tau0_graph_input_key": "ff48cda802e1d2c90f69886528d925e378a32a4dbb91febcd31f174eb634ccb5",
+    "selected_graph_input_key": "21c2621bb29db52da2eecee38c6e8875966fad8114eb27f07044e0a396819341",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/mug_50fda7c1bf10f9f0/001/graph_seed1.npz",
+    "graph_sha256": "e09927bcc7ff29da7f6af03ad1425a57c8201fd05995ea2ffb920b4a359e5373",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "mug:50fda7c1bf10f9f0:2",
+    "object_id": "mug",
+    "task_id": "50fda7c1bf10f9f0",
+    "seed": 2,
+    "ks": 3,
+    "skip": null,
+    "planning_performed": true,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 21.527050538060433,
+    "selected_id": "cma_g10_1",
+    "selected_c": 1.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": true,
+    "tau0": {
+      "n_seq": 36,
+      "draws": [
+        [
+          {
+            "ok": false,
+            "t_seq": 1.803708156105131,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 1.849237069953233,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 1.8276172704063356,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ]
+      ]
+    },
+    "winner": {
+      "n_seq": 33,
+      "draws": [
+        [
+          {
+            "ok": false,
+            "t_seq": 2.7832676875405014,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 2.756883469875902,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 2.775189167354256,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ]
+      ]
+    },
+    "t_opt": 1.7342127063311636,
+    "optimization_preverification_s": 1.0034777359105647,
+    "downstream_verification_s": 0.00042292196303606033,
+    "graph_retention_s": 0.00023254239931702614,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "9697666e64e74d3ef5a1ea6ee0610b8fb7a44df5713c5ab6e5d8a0d5b5c6f000",
+    "tau0_graph_input_key": "ff48cda802e1d2c90f69886528d925e378a32a4dbb91febcd31f174eb634ccb5",
+    "selected_graph_input_key": "c1db4f626e304ad5bfc3cc5f777ccae048f968f996b8f6f4546cbd7436000237",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/mug_50fda7c1bf10f9f0/001/graph_seed2.npz",
+    "graph_sha256": "f55b18ead6d6aeaabc7eed574588386f8ee0029c66d19f62ae50d034479adbf0",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "mug:5cf5eb1c6cd7b65c:0",
+    "object_id": "mug",
+    "task_id": "5cf5eb1c6cd7b65c",
+    "seed": 0,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 21.6421321811133,
+    "selected_id": "tau0",
+    "selected_c": 2.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 2.1118448907509446,
+    "optimization_preverification_s": 1.214951456990093,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.00022379588335752487,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "9697666e64e74d3ef5a1ea6ee0610b8fb7a44df5713c5ab6e5d8a0d5b5c6f000",
+    "tau0_graph_input_key": "50d36508bef55a2af482f45b1a552b068b39e97d948048d59269f9bec3fc0301",
+    "selected_graph_input_key": "50d36508bef55a2af482f45b1a552b068b39e97d948048d59269f9bec3fc0301",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/mug_5cf5eb1c6cd7b65c/001/graph_seed0.npz",
+    "graph_sha256": "17335c6aa01f0b32dc44e479234a7e02b0c60f295732a551c993aaf01fbe0aa7",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "mug:5cf5eb1c6cd7b65c:1",
+    "object_id": "mug",
+    "task_id": "5cf5eb1c6cd7b65c",
+    "seed": 1,
+    "ks": 3,
+    "skip": null,
+    "planning_performed": true,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 21.6421321811133,
+    "selected_id": "cma_g10_6",
+    "selected_c": 1.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": true,
+    "tau0": {
+      "n_seq": 34,
+      "draws": [
+        [
+          {
+            "ok": false,
+            "t_seq": 1.8291189055889845,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 1.915446841623634,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 1.8093841657973826,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ]
+      ]
+    },
+    "winner": {
+      "n_seq": 29,
+      "draws": [
+        [
+          {
+            "ok": false,
+            "t_seq": 2.693585669156164,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 2.6778758335858583,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 2.667901249602437,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ]
+      ]
+    },
+    "t_opt": 1.8097446914762259,
+    "optimization_preverification_s": 1.0546358451247215,
+    "downstream_verification_s": 0.0003927275538444519,
+    "graph_retention_s": 0.0002446831203997135,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "9697666e64e74d3ef5a1ea6ee0610b8fb7a44df5713c5ab6e5d8a0d5b5c6f000",
+    "tau0_graph_input_key": "50d36508bef55a2af482f45b1a552b068b39e97d948048d59269f9bec3fc0301",
+    "selected_graph_input_key": "bd9db721dba84df59a4ad913e8039424d9cff6d18696de058bb00ab04a4b563d",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/mug_5cf5eb1c6cd7b65c/001/graph_seed1.npz",
+    "graph_sha256": "c822d398d8d8ae8b7992e455f520da1107a959eb207e468652cb3b3bb035be36",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "mug:5cf5eb1c6cd7b65c:2",
+    "object_id": "mug",
+    "task_id": "5cf5eb1c6cd7b65c",
+    "seed": 2,
+    "ks": 3,
+    "skip": null,
+    "planning_performed": true,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 21.6421321811133,
+    "selected_id": "cma_g9_4",
+    "selected_c": 1.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": true,
+    "tau0": {
+      "n_seq": 37,
+      "draws": [
+        [
+          {
+            "ok": false,
+            "t_seq": 1.8556204540655017,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 1.8658678173087537,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 1.833284540567547,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ]
+      ]
+    },
+    "winner": {
+      "n_seq": 29,
+      "draws": [
+        [
+          {
+            "ok": false,
+            "t_seq": 2.699679129756987,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 2.6762553877197206,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 2.685378338675946,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ]
+      ]
+    },
+    "t_opt": 1.4860462951473892,
+    "optimization_preverification_s": 0.9242337071336806,
+    "downstream_verification_s": 0.00041723018512129784,
+    "graph_retention_s": 0.00022429926320910454,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "9697666e64e74d3ef5a1ea6ee0610b8fb7a44df5713c5ab6e5d8a0d5b5c6f000",
+    "tau0_graph_input_key": "50d36508bef55a2af482f45b1a552b068b39e97d948048d59269f9bec3fc0301",
+    "selected_graph_input_key": "f6595cab6273dbf674a7e124d87a2a262fd6662f65c95db4e9d9dad960016407",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/mug_5cf5eb1c6cd7b65c/001/graph_seed2.npz",
+    "graph_sha256": "c72223ee22b8fe032aca9abba789e5a10186d93962940a0ac1551daafce4a11a",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "mug:a70847da2fd2fc32:0",
+    "object_id": "mug",
+    "task_id": "a70847da2fd2fc32",
+    "seed": 0,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 23.553378761757937,
+    "selected_id": "cma_g9_4",
+    "selected_c": 0.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 2.7005987227894366,
+    "optimization_preverification_s": 1.7615314526483417,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.000233400147408247,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "9697666e64e74d3ef5a1ea6ee0610b8fb7a44df5713c5ab6e5d8a0d5b5c6f000",
+    "tau0_graph_input_key": "1420973351ef137c5a08bbd035acca08d9d29dedae03a18f496909614ec6b75c",
+    "selected_graph_input_key": "0107459d4c184b24b411c921e9ded694840aa156ce374d1c380bb0e5ff87c5a2",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/mug_a70847da2fd2fc32/001/graph_seed0.npz",
+    "graph_sha256": "bea74d65b3b8665cf0528fdd01dadee9d8f21607df03b9ae7edf2cd6cb64297a",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "mug:a70847da2fd2fc32:1",
+    "object_id": "mug",
+    "task_id": "a70847da2fd2fc32",
+    "seed": 1,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 23.553378761757937,
+    "selected_id": "cma_g9_1",
+    "selected_c": 0.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 2.5852783070877194,
+    "optimization_preverification_s": 1.703738327138126,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.0002390020526945591,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "9697666e64e74d3ef5a1ea6ee0610b8fb7a44df5713c5ab6e5d8a0d5b5c6f000",
+    "tau0_graph_input_key": "1420973351ef137c5a08bbd035acca08d9d29dedae03a18f496909614ec6b75c",
+    "selected_graph_input_key": "8b1bb5886ba91ac353f653b2e03d6bb7360afe39f34652f2d228c4baff3cd145",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/mug_a70847da2fd2fc32/001/graph_seed1.npz",
+    "graph_sha256": "ab68a3ac52233b68de22eb10f1fea859353613a83dc36b0662983570ff325367",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "mug:a70847da2fd2fc32:2",
+    "object_id": "mug",
+    "task_id": "a70847da2fd2fc32",
+    "seed": 2,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 23.553378761757937,
+    "selected_id": "cma_g9_8",
+    "selected_c": 0.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 2.5748989856801927,
+    "optimization_preverification_s": 1.6875911480747163,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.00024285074323415756,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "9697666e64e74d3ef5a1ea6ee0610b8fb7a44df5713c5ab6e5d8a0d5b5c6f000",
+    "tau0_graph_input_key": "1420973351ef137c5a08bbd035acca08d9d29dedae03a18f496909614ec6b75c",
+    "selected_graph_input_key": "3897a7365292dfad7c14635a5b015950618cd2d90f01b8abe91176ef84bfacb4",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/mug_a70847da2fd2fc32/001/graph_seed2.npz",
+    "graph_sha256": "c6cf0ea416d0b62fa1958ff2676d456597422ebf6abf05dd6f64304f66c81dce",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "mug:e1044d7b47fd1844:0",
+    "object_id": "mug",
+    "task_id": "e1044d7b47fd1844",
+    "seed": 0,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 22.61029143005555,
+    "selected_id": "tau0",
+    "selected_c": 2.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 2.19331874512136,
+    "optimization_preverification_s": 1.3979228748939931,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.00021758396178483963,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "9697666e64e74d3ef5a1ea6ee0610b8fb7a44df5713c5ab6e5d8a0d5b5c6f000",
+    "tau0_graph_input_key": "76516005e0d04eb202760841c52a8ad1cc53ea2e7204f13eec8eb55300ff2049",
+    "selected_graph_input_key": "76516005e0d04eb202760841c52a8ad1cc53ea2e7204f13eec8eb55300ff2049",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/mug_e1044d7b47fd1844/001/graph_seed0.npz",
+    "graph_sha256": "b86f0a5721202b8c1efb0df6443b0c3c77553b5212084ed111c05b27638d645a",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "mug:e1044d7b47fd1844:1",
+    "object_id": "mug",
+    "task_id": "e1044d7b47fd1844",
+    "seed": 1,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 22.61029143005555,
+    "selected_id": "cma_g8_1",
+    "selected_c": 0.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 1.6821024217642844,
+    "optimization_preverification_s": 1.0557416188530624,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.000225903932005167,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "9697666e64e74d3ef5a1ea6ee0610b8fb7a44df5713c5ab6e5d8a0d5b5c6f000",
+    "tau0_graph_input_key": "76516005e0d04eb202760841c52a8ad1cc53ea2e7204f13eec8eb55300ff2049",
+    "selected_graph_input_key": "b7c950af59ee25e63259748ae927652e897609da85c55ef696e74669d4e075a0",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/mug_e1044d7b47fd1844/001/graph_seed1.npz",
+    "graph_sha256": "12d16bb58340bb4b7de06beb7fd50de15df00ad323c9eb7b8d1c5dccf8b90147",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "mug:e1044d7b47fd1844:2",
+    "object_id": "mug",
+    "task_id": "e1044d7b47fd1844",
+    "seed": 2,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 22.61029143005555,
+    "selected_id": "cma_g10_8",
+    "selected_c": 0.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 1.8196268458850682,
+    "optimization_preverification_s": 1.1397651340812445,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.00023569492623209953,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "9697666e64e74d3ef5a1ea6ee0610b8fb7a44df5713c5ab6e5d8a0d5b5c6f000",
+    "tau0_graph_input_key": "76516005e0d04eb202760841c52a8ad1cc53ea2e7204f13eec8eb55300ff2049",
+    "selected_graph_input_key": "2604a68000ec2e7dfc286795b88e7038d4047f74d6408452424535f953e57825",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/mug_e1044d7b47fd1844/001/graph_seed2.npz",
+    "graph_sha256": "09ae384dd2b08dece870bf891cae33455277c8500f846e1e5b1b62d43315cb74",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "pitcher:0d6ea32e598e2979:0",
+    "object_id": "pitcher",
+    "task_id": "0d6ea32e598e2979",
+    "seed": 0,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 19.253474172465484,
+    "selected_id": "cma_g10_4",
+    "selected_c": 0.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 3.7941574016585946,
+    "optimization_preverification_s": 2.32284466503188,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.0002314746379852295,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "7c7fbfb803b34a3922c6b694724256637e54ed3583eff3f7fadb2edda6e52d86",
+    "tau0_graph_input_key": "7d32cebefef22f26b40b9a0c8502e25b3721e02e0c6c9f86daf1d41b936547b0",
+    "selected_graph_input_key": "802fc1cd0172c02d95ebd6f996501481ebf9de04f51c8acd9984793fc8127692",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/pitcher_0d6ea32e598e2979/001/graph_seed0.npz",
+    "graph_sha256": "0fbbc9e03d080f90fc97cb6d9620f681dcf883464dd848f4f6359a174f6f9736",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "pitcher:0d6ea32e598e2979:1",
+    "object_id": "pitcher",
+    "task_id": "0d6ea32e598e2979",
+    "seed": 1,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 19.253474172465484,
+    "selected_id": "cma_g9_0",
+    "selected_c": 0.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 3.5185931930318475,
+    "optimization_preverification_s": 2.0822025509551167,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.00022824713960289955,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "7c7fbfb803b34a3922c6b694724256637e54ed3583eff3f7fadb2edda6e52d86",
+    "tau0_graph_input_key": "7d32cebefef22f26b40b9a0c8502e25b3721e02e0c6c9f86daf1d41b936547b0",
+    "selected_graph_input_key": "5c44be8c346551cd2fcf1aa2860c515cc82b62fd627d3f7a2cc2aee8040e139e",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/pitcher_0d6ea32e598e2979/001/graph_seed1.npz",
+    "graph_sha256": "dfcd32f6b8bd4139f44f4bea16427b3033fdfff78e4420e0f8b651471b9dd878",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "pitcher:0d6ea32e598e2979:2",
+    "object_id": "pitcher",
+    "task_id": "0d6ea32e598e2979",
+    "seed": 2,
+    "ks": 3,
+    "skip": "outside_prespecified_C2_to_C1_timing_stratum",
+    "planning_performed": false,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 19.253474172465484,
+    "selected_id": "cma_g9_8",
+    "selected_c": 0.0,
+    "executed_id": "tau0",
+    "executed_c": 2.0,
+    "fallback": false,
+    "tau0": null,
+    "winner": null,
+    "t_opt": 3.595726772211492,
+    "optimization_preverification_s": 2.2307227617129683,
+    "downstream_verification_s": 0.0,
+    "graph_retention_s": 0.0002451580949127674,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "7c7fbfb803b34a3922c6b694724256637e54ed3583eff3f7fadb2edda6e52d86",
+    "tau0_graph_input_key": "7d32cebefef22f26b40b9a0c8502e25b3721e02e0c6c9f86daf1d41b936547b0",
+    "selected_graph_input_key": "df9805e62af3cd5bfd6c7c005c3665ec1570c36592123c352b38a1e0e5ca6805",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/pitcher_0d6ea32e598e2979/001/graph_seed2.npz",
+    "graph_sha256": "7bd2a77d48b5d8463422460d00596d91f4a95243a42c4b50e4d1ff7f2f1be0a3",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "pitcher:196201b35a48e4fe:0",
+    "object_id": "pitcher",
+    "task_id": "196201b35a48e4fe",
+    "seed": 0,
+    "ks": 3,
+    "skip": null,
+    "planning_performed": true,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 23.93942961640867,
+    "selected_id": "cma_g10_5",
+    "selected_c": 1.0,
+    "executed_id": "cma_g10_5",
+    "executed_c": 1.0,
+    "fallback": false,
+    "tau0": {
+      "n_seq": 6,
+      "draws": [
+        [
+          {
+            "ok": true,
+            "t_seq": 6.006762004923075,
+            "t_arm": 17.85055284052436,
+            "n_tries": 1,
+            "sig": [
+              [
+                0,
+                65
+              ],
+              [
+                11,
+                40
+              ],
+              [
+                20,
+                30
+              ]
+            ]
+          }
+        ],
+        [
+          {
+            "ok": true,
+            "t_seq": 11.348570660222322,
+            "t_arm": 18.698555603670464,
+            "n_tries": 6,
+            "sig": [
+              [
+                0,
+                65
+              ],
+              [
+                11,
+                40
+              ],
+              [
+                20,
+                30
+              ]
+            ]
+          }
+        ],
+        [
+          {
+            "ok": true,
+            "t_seq": 8.551606996450573,
+            "t_arm": 18.010226084552315,
+            "n_tries": 4,
+            "sig": [
+              [
+                0,
+                65
+              ],
+              [
+                11,
+                40
+              ],
+              [
+                20,
+                30
+              ]
+            ]
+          }
+        ]
+      ]
+    },
+    "winner": {
+      "n_seq": 22,
+      "draws": [
+        [
+          {
+            "ok": true,
+            "t_seq": 4.479053117334843,
+            "t_arm": 12.290142365584025,
+            "n_tries": 4,
+            "sig": [
+              [
+                0,
+                24
+              ],
+              [
+                51,
+                30
+              ]
+            ]
+          }
+        ],
+        [
+          {
+            "ok": true,
+            "t_seq": 3.9594196840189397,
+            "t_arm": 12.795818636662585,
+            "n_tries": 1,
+            "sig": [
+              [
+                0,
+                24
+              ],
+              [
+                51,
+                30
+              ]
+            ]
+          }
+        ],
+        [
+          {
+            "ok": true,
+            "t_seq": 4.940560969058424,
+            "t_arm": 15.336767871922685,
+            "n_tries": 3,
+            "sig": [
+              [
+                0,
+                24
+              ],
+              [
+                52,
+                30
+              ]
+            ]
+          }
+        ]
+      ]
+    },
+    "t_opt": 1.975135717075318,
+    "optimization_preverification_s": 1.0038929972797632,
+    "downstream_verification_s": 0.00033446308225393295,
+    "graph_retention_s": 0.00022918405011296272,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "7c7fbfb803b34a3922c6b694724256637e54ed3583eff3f7fadb2edda6e52d86",
+    "tau0_graph_input_key": "630a2c29c2f469a10bb11c816247ddebfd7d8478514eb09e195f6431b1f5beae",
+    "selected_graph_input_key": "c965ec68ad6de63728552362fb673a5c192bdccc82e46ac33cfa1f868063c4f6",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/pitcher_196201b35a48e4fe/001/graph_seed0.npz",
+    "graph_sha256": "6ddd098e1f0f619a673cb198dfae7a1e8898d676a1dc804b8627965a5817b0ec",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "pitcher:196201b35a48e4fe:1",
+    "object_id": "pitcher",
+    "task_id": "196201b35a48e4fe",
+    "seed": 1,
+    "ks": 3,
+    "skip": null,
+    "planning_performed": true,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 23.93942961640867,
+    "selected_id": "cma_g10_9",
+    "selected_c": 1.0,
+    "executed_id": "cma_g10_9",
+    "executed_c": 1.0,
+    "fallback": false,
+    "tau0": {
+      "n_seq": 6,
+      "draws": [
+        [
+          {
+            "ok": true,
+            "t_seq": 6.614807086065412,
+            "t_arm": 17.44406669110363,
+            "n_tries": 4,
+            "sig": [
+              [
+                0,
+                65
+              ],
+              [
+                11,
+                40
+              ],
+              [
+                20,
+                30
+              ]
+            ]
+          }
+        ],
+        [
+          {
+            "ok": true,
+            "t_seq": 5.988173746038228,
+            "t_arm": 17.7696898803734,
+            "n_tries": 1,
+            "sig": [
+              [
+                0,
+                65
+              ],
+              [
+                11,
+                40
+              ],
+              [
+                20,
+                30
+              ]
+            ]
+          }
+        ],
+        [
+          {
+            "ok": true,
+            "t_seq": 9.775973765645176,
+            "t_arm": 18.60833213296309,
+            "n_tries": 5,
+            "sig": [
+              [
+                0,
+                65
+              ],
+              [
+                11,
+                40
+              ],
+              [
+                20,
+                30
+              ]
+            ]
+          }
+        ]
+      ]
+    },
+    "winner": {
+      "n_seq": 10,
+      "draws": [
+        [
+          {
+            "ok": true,
+            "t_seq": 3.6461677639745176,
+            "t_arm": 11.1533201421737,
+            "n_tries": 7,
+            "sig": [
+              [
+                0,
+                24
+              ],
+              [
+                33,
+                25
+              ]
+            ]
+          }
+        ],
+        [
+          {
+            "ok": true,
+            "t_seq": 4.242843557614833,
+            "t_arm": 11.580785365775899,
+            "n_tries": 10,
+            "sig": [
+              [
+                0,
+                24
+              ],
+              [
+                33,
+                25
+              ]
+            ]
+          }
+        ],
+        [
+          {
+            "ok": true,
+            "t_seq": 3.653493375983089,
+            "t_arm": 11.453311397143388,
+            "n_tries": 10,
+            "sig": [
+              [
+                0,
+                24
+              ],
+              [
+                33,
+                25
+              ]
+            ]
+          }
+        ]
+      ]
+    },
+    "t_opt": 1.8494570069015026,
+    "optimization_preverification_s": 0.9240383361466229,
+    "downstream_verification_s": 0.00038269907236099243,
+    "graph_retention_s": 0.0002448461018502712,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "7c7fbfb803b34a3922c6b694724256637e54ed3583eff3f7fadb2edda6e52d86",
+    "tau0_graph_input_key": "630a2c29c2f469a10bb11c816247ddebfd7d8478514eb09e195f6431b1f5beae",
+    "selected_graph_input_key": "5a05950f5119266add94683e6c4f9a1b57c34bca4f1133fc47448c9eca81bad2",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/pitcher_196201b35a48e4fe/001/graph_seed1.npz",
+    "graph_sha256": "a1106db2e0189b05fc1a96e2f42755cb4e7e41b58efb3b01fb595f29a476c140",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "pitcher:196201b35a48e4fe:2",
+    "object_id": "pitcher",
+    "task_id": "196201b35a48e4fe",
+    "seed": 2,
+    "ks": 3,
+    "skip": null,
+    "planning_performed": true,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 23.93942961640867,
+    "selected_id": "cma_g7_4",
+    "selected_c": 1.0,
+    "executed_id": "cma_g7_4",
+    "executed_c": 1.0,
+    "fallback": false,
+    "tau0": {
+      "n_seq": 6,
+      "draws": [
+        [
+          {
+            "ok": true,
+            "t_seq": 10.544232091400772,
+            "t_arm": 19.66574475311403,
+            "n_tries": 6,
+            "sig": [
+              [
+                0,
+                65
+              ],
+              [
+                11,
+                40
+              ],
+              [
+                20,
+                30
+              ]
+            ]
+          }
+        ],
+        [
+          {
+            "ok": true,
+            "t_seq": 9.218706803396344,
+            "t_arm": 19.050237552496238,
+            "n_tries": 4,
+            "sig": [
+              [
+                0,
+                65
+              ],
+              [
+                11,
+                40
+              ],
+              [
+                20,
+                30
+              ]
+            ]
+          }
+        ],
+        [
+          {
+            "ok": true,
+            "t_seq": 9.489726478233933,
+            "t_arm": 21.497422833030498,
+            "n_tries": 3,
+            "sig": [
+              [
+                0,
+                65
+              ],
+              [
+                11,
+                40
+              ],
+              [
+                20,
+                30
+              ]
+            ]
+          }
+        ]
+      ]
+    },
+    "winner": {
+      "n_seq": 25,
+      "draws": [
+        [
+          {
+            "ok": true,
+            "t_seq": 3.5414738757535815,
+            "t_arm": 11.362929114044663,
+            "n_tries": 4,
+            "sig": [
+              [
+                0,
+                31
+              ],
+              [
+                55,
+                30
+              ]
+            ]
+          }
+        ],
+        [
+          {
+            "ok": true,
+            "t_seq": 2.7141036656685174,
+            "t_arm": 12.974070224355035,
+            "n_tries": 2,
+            "sig": [
+              [
+                0,
+                31
+              ],
+              [
+                54,
+                70
+              ]
+            ]
+          }
+        ],
+        [
+          {
+            "ok": true,
+            "t_seq": 3.8887457619421184,
+            "t_arm": 11.753213699084146,
+            "n_tries": 5,
+            "sig": [
+              [
+                0,
+                31
+              ],
+              [
+                53,
+                30
+              ]
+            ]
+          }
+        ]
+      ]
+    },
+    "t_opt": 2.1619991213083267,
+    "optimization_preverification_s": 1.064751808065921,
+    "downstream_verification_s": 0.0003776596859097481,
+    "graph_retention_s": 0.0002255961298942566,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "7c7fbfb803b34a3922c6b694724256637e54ed3583eff3f7fadb2edda6e52d86",
+    "tau0_graph_input_key": "630a2c29c2f469a10bb11c816247ddebfd7d8478514eb09e195f6431b1f5beae",
+    "selected_graph_input_key": "8a61f2440e2f479e8d2d6bb3aa1be995398441dd386568fe660479dbef91d469",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/pitcher_196201b35a48e4fe/001/graph_seed2.npz",
+    "graph_sha256": "b6b90702a0e8ff50a9d1138aba11c9032da5be3bc92f85f7d5266e0fe9cc26a1",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "pitcher:37f6dcdd1918e403:0",
+    "object_id": "pitcher",
+    "task_id": "37f6dcdd1918e403",
+    "seed": 0,
+    "ks": 3,
+    "skip": null,
+    "planning_performed": true,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 22.92244048448325,
+    "selected_id": "cma_g10_3",
+    "selected_c": 1.0,
+    "executed_id": "cma_g10_3",
+    "executed_c": 1.0,
+    "fallback": false,
+    "tau0": {
+      "n_seq": 20,
+      "draws": [
+        [
+          {
+            "ok": false,
+            "t_seq": 0.24447194393724203,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 0.2411635504104197,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 0.24095053132623434,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ]
+      ]
+    },
+    "winner": {
+      "n_seq": 36,
+      "draws": [
+        [
+          {
+            "ok": true,
+            "t_seq": 3.352608517743647,
+            "t_arm": 11.908682023200498,
+            "n_tries": 1,
+            "sig": [
+              [
+                0,
+                40
+              ],
+              [
+                61,
+                30
+              ]
+            ]
+          }
+        ],
+        [
+          {
+            "ok": true,
+            "t_seq": 2.997651705984026,
+            "t_arm": 11.180363248716976,
+            "n_tries": 1,
+            "sig": [
+              [
+                0,
+                40
+              ],
+              [
+                62,
+                30
+              ]
+            ]
+          }
+        ],
+        [
+          {
+            "ok": true,
+            "t_seq": 4.6123600252904,
+            "t_arm": 10.791872635050945,
+            "n_tries": 1,
+            "sig": [
+              [
+                0,
+                47
+              ],
+              [
+                61,
+                25
+              ]
+            ]
+          }
+        ]
+      ]
+    },
+    "t_opt": 1.956784508191049,
+    "optimization_preverification_s": 1.076013008132577,
+    "downstream_verification_s": 0.00030666496604681015,
+    "graph_retention_s": 0.00023973919451236725,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "7c7fbfb803b34a3922c6b694724256637e54ed3583eff3f7fadb2edda6e52d86",
+    "tau0_graph_input_key": "c99a3aeb7041f7c69175cbc1ab6d1d43ac989c3a5aecc1f33f269bedfbef14ee",
+    "selected_graph_input_key": "756f078530812482a4abc6a95e12b7c4bab162ea03785daebf8dca68a440455a",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/pitcher_37f6dcdd1918e403/001/graph_seed0.npz",
+    "graph_sha256": "69ce67ad68a1231263c675d04e2e61372995ee8e20ca6c6e678bfb6695743340",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "pitcher:37f6dcdd1918e403:1",
+    "object_id": "pitcher",
+    "task_id": "37f6dcdd1918e403",
+    "seed": 1,
+    "ks": 3,
+    "skip": null,
+    "planning_performed": true,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 22.92244048448325,
+    "selected_id": "cma_g9_8",
+    "selected_c": 1.0,
+    "executed_id": "cma_g9_8",
+    "executed_c": 1.0,
+    "fallback": false,
+    "tau0": {
+      "n_seq": 20,
+      "draws": [
+        [
+          {
+            "ok": false,
+            "t_seq": 0.23966746404767036,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 0.23572732508182526,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 0.23972844053059816,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ]
+      ]
+    },
+    "winner": {
+      "n_seq": 40,
+      "draws": [
+        [
+          {
+            "ok": true,
+            "t_seq": 3.9239190998487175,
+            "t_arm": 13.986743739607672,
+            "n_tries": 1,
+            "sig": [
+              [
+                0,
+                47
+              ],
+              [
+                54,
+                27
+              ]
+            ]
+          }
+        ],
+        [
+          {
+            "ok": true,
+            "t_seq": 2.9735082336701453,
+            "t_arm": 11.712053638817993,
+            "n_tries": 1,
+            "sig": [
+              [
+                0,
+                47
+              ],
+              [
+                52,
+                27
+              ]
+            ]
+          }
+        ],
+        [
+          {
+            "ok": true,
+            "t_seq": 3.7164988103322685,
+            "t_arm": 12.752141777156965,
+            "n_tries": 4,
+            "sig": [
+              [
+                0,
+                47
+              ],
+              [
+                54,
+                30
+              ]
+            ]
+          }
+        ]
+      ]
+    },
+    "t_opt": 1.894639486912638,
+    "optimization_preverification_s": 0.9579136110842228,
+    "downstream_verification_s": 0.00034930091351270676,
+    "graph_retention_s": 0.00023747095838189125,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "7c7fbfb803b34a3922c6b694724256637e54ed3583eff3f7fadb2edda6e52d86",
+    "tau0_graph_input_key": "c99a3aeb7041f7c69175cbc1ab6d1d43ac989c3a5aecc1f33f269bedfbef14ee",
+    "selected_graph_input_key": "aa0aa37867a9603231ef87572d5eab36108aed8c20e98ee5f57611cb1b70b1d3",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/pitcher_37f6dcdd1918e403/001/graph_seed1.npz",
+    "graph_sha256": "a9f8e6d07b7d39e12f0c3904daf44f6dc59a16be5e6dd1343089e81933642f45",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  },
+  {
+    "key": "pitcher:37f6dcdd1918e403:2",
+    "object_id": "pitcher",
+    "task_id": "37f6dcdd1918e403",
+    "seed": 2,
+    "ks": 3,
+    "skip": null,
+    "planning_performed": true,
+    "timing_admission": "selected_Cstar_1_before_either_plan",
+    "tau0_c": 2.0,
+    "tau0_c_saved": 2.0,
+    "tau0_j": 22.92244048448325,
+    "selected_id": "cma_g10_0",
+    "selected_c": 1.0,
+    "executed_id": "cma_g10_0",
+    "executed_c": 1.0,
+    "fallback": false,
+    "tau0": {
+      "n_seq": 20,
+      "draws": [
+        [
+          {
+            "ok": false,
+            "t_seq": 0.24021743098273873,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 0.24269909970462322,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ],
+        [
+          {
+            "ok": false,
+            "t_seq": 0.2473309854976833,
+            "t_arm": 0.0,
+            "n_tries": 10
+          }
+        ]
+      ]
+    },
+    "winner": {
+      "n_seq": 35,
+      "draws": [
+        [
+          {
+            "ok": true,
+            "t_seq": 3.141281354241073,
+            "t_arm": 13.463317622318014,
+            "n_tries": 1,
+            "sig": [
+              [
+                0,
+                47
+              ],
+              [
+                49,
+                46
+              ]
+            ]
+          }
+        ],
+        [
+          {
+            "ok": true,
+            "t_seq": 4.311500609386712,
+            "t_arm": 9.77879675133105,
+            "n_tries": 2,
+            "sig": [
+              [
+                0,
+                47
+              ],
+              [
+                48,
+                41
+              ]
+            ]
+          }
+        ],
+        [
+          {
+            "ok": true,
+            "t_seq": 4.645606204867363,
+            "t_arm": 10.149441460248626,
+            "n_tries": 1,
+            "sig": [
+              [
+                0,
+                47
+              ],
+              [
+                47,
+                27
+              ]
+            ]
+          }
+        ]
+      ]
+    },
+    "t_opt": 1.7864143117330968,
+    "optimization_preverification_s": 0.9563365522772074,
+    "downstream_verification_s": 0.0003635822795331478,
+    "graph_retention_s": 0.00023792963474988937,
+    "graph_recomputed_downstream": false,
+    "graph_context_sha256": "7c7fbfb803b34a3922c6b694724256637e54ed3583eff3f7fadb2edda6e52d86",
+    "tau0_graph_input_key": "c99a3aeb7041f7c69175cbc1ab6d1d43ac989c3a5aecc1f33f269bedfbef14ee",
+    "selected_graph_input_key": "c0995584e3c258961ecff96f0b74a18d948eb9c6ddcbe523869e679b62d35a3c",
+    "graph_file": "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/attempts/pitcher_37f6dcdd1918e403/001/graph_seed2.npz",
+    "graph_sha256": "c0aaf9418e19a619ed334e16cfcfdb7e99ca2cbe3b4f209092ed64163c3e4b4f",
+    "measurement_hostname": "WRS-A6000",
+    "new_ebm_policy_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+    "cohort_ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7"
+  }
+]

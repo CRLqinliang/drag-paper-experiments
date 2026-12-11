@@ -1,0 +1,30 @@
+{
+  "phase": "awaiting_transfer",
+  "completed": [
+    "equivalence",
+    "fig7_bottle_090",
+    "fig7_big_box_000",
+    "fig7_big_box_015",
+    "fig7_big_box_030",
+    "fig7_big_box_045",
+    "fig7_big_box_060",
+    "fig7_big_box_075",
+    "fig7_big_box_090",
+    "fig7_big_box_105",
+    "fig7_big_box_120",
+    "fig7_big_box_135",
+    "fig7_big_box_150",
+    "fig7_big_box_165",
+    "fig7_big_screwer_000",
+    "fig7_big_screwer_015",
+    "fig7_big_screwer_030",
+    "fig7_big_screwer_045",
+    "fig7_big_screwer_060",
+    "fig7_big_screwer_075",
+    "fig7_big_screwer_090",
+    "fig7_big_screwer_105"
+  ],
+  "total": 85,
+  "current_job": "fig7_big_screwer_105",
+  "updated_at": 1795867696.4898798
+}

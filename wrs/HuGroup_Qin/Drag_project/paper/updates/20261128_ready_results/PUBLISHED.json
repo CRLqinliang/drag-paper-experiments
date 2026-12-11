@@ -1,0 +1,35 @@
+{
+  "published_at": 1795836687.049749,
+  "updated": [
+    "Fig6a-d full-cohort verification-budget success rates",
+    "Fig7a-b full-cohort shortlist success rates",
+    "corresponding captions, K3 rates and stale runtime status wording"
+  ],
+  "still_under_review": [
+    "runtime comparison",
+    "Fig7 task times and full-plan outcomes"
+  ],
+  "main_table_unchanged": true,
+  "fig3_and_fig9_assets_unchanged": true,
+  "full_rate_denominators_unchanged": true,
+  "numerical_computations_modified": false,
+  "fig7_K3_Rdec": 0.6055555555555555,
+  "fig7_K3_R0": 0.5817460317460317,
+  "build_passed": true,
+  "visual_review_passed": true,
+  "reviewed_pages": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "pages": 9,
+  "exports": {
+    "paper/main.tex": "27b526e33f5d7121c76d7053a7ab30cef2ddf4b521bf9f2ffa8feba4c5bb6519",
+    "paper/main.pdf": "6c3b91af30aeebd2cccd4c9bd7c4c90129ea062caaf6f7d3ae860a5db3603db3",
+    "paper/imgs/verification_budget_ready_20261128.pdf": "6397383f7ba20f4ef286c6d51cd08897ba5c6611d24f4150db9eff24cd0142c4",
+    "paper/imgs/shortlist_rates_ready_20261128.pdf": "14c4500853f4ca7be9d58734a22153e2d6ba510e7a13178066d395cf3f27a4da",
+    "paper/updates/20261128_ready_results/figure_data.json": "1a7555181cd742e44a962f764e0ed2c7394e1ba293a1edc947affbfbf89a6496",
+    "paper/imgs_program/plot_ready_results_20261128.py": "9db5532982f3c650f74fc38ea4f1739dd7191a4b7578ef76f0adc116f14a2853"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "object_id": "mug",
+  "complete": true,
+  "protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+  "seed": 404,
+  "stable_placements": 2,
+  "grasp_count": 20,
+  "splits": {
+    "train": {
+      "original_records": 70227,
+      "region_eligible_unique_records": 70193,
+      "reused_poses": 70193,
+      "new_poses_required": 29807,
+      "known_labels": 11230880,
+      "positive_labels": 788629
+    },
+    "val": {
+      "original_records": 9198,
+      "region_eligible_unique_records": 9180,
+      "reused_poses": 9180,
+      "new_poses_required": 820,
+      "known_labels": 1468800,
+      "positive_labels": 99321
+    },
+    "cal": {
+      "original_records": 10568,
+      "region_eligible_unique_records": 10556,
+      "reused_poses": 10000,
+      "new_poses_required": 0,
+      "known_labels": 1600000,
+      "positive_labels": 103567
+    },
+    "test": {
+      "original_records": 10007,
+      "region_eligible_unique_records": 9997,
+      "reused_poses": 9997,
+      "new_poses_required": 10003,
+      "known_labels": 1599520,
+      "positive_labels": 112250
+    }
+  },
+  "new_pose_count": 40630,
+  "inputs_sha256": {
+    "data/mug/datasets/fa/train.npz": "179e69aed0aacc39e2c459889362a4b99d9a91db107551e6b1cac34c0bc3697c",
+    "data/mug/datasets/fa/val.npz": "25068981739082bee2bfaae04647bed94be2d95504aa2b2478f67b1158b01950",
+    "data/mug/datasets/fa/cal.npz": "e82bb09f56893a3644d7d6c25c9f2c4a9d61a9721f3b3edaea790a2f4f4f0da8",
+    "data/mug/datasets/fa/test.npz": "15fd567eaa338a8ca15584173c0ba40913fd34c2047e12d29291c6de74c64ed3"
+  },
+  "exports": {
+    "data/mug/grasps.npy": "5e2b666b64ae89de07b51350fa9dfcd7331661adbee5249efee5b49c586c22b1",
+    "data/mug/topup_poses.npz": "1530b5c03a9a6246acb35244bf5c322f675795af6f662847149c0a288dc9a7fa",
+    "data/mug/base/train.npz": "2033799728a95313456b0dd657986bfaf307a28df9802563331eb76123ff59c2",
+    "data/mug/base/cal.npz": "92df287eb03c659c70806983c98dde889474523ca80b898241e8b4e3321ebfff",
+    "data/mug/base/val.npz": "e3e762c2575b6a7d18391088b2e74f6631190287a5c91b4c5400664b2b7a0ce7",
+    "data/mug/base/test.npz": "3c36c7d673568f7562b1d24426e12d04be015a35c9964d47b98ba84afd44e9f1",
+    "data/mug/models/go/train_template.json": "07453d1c4d6f79572d11b2657d56f821817a3adcbcb18c6c3465952443e5f6c6",
+    "data/mug/models/fa/train_template.json": "5daee2de65f9f00979ab453f6a21de96c61ca71fb1c46da3618f36877c991552"
+  },
+  "config_templates": {
+    "fa": "data/mug/models/fa/train_template.json",
+    "go": "data/mug/models/go/train_template.json"
+  },
+  "prepared_at": 1795663092.4654436
+}

@@ -1,0 +1,9 @@
+{
+  "elapsed_s": 0.29285550117492676,
+  "exports": {
+    "metrics.json": "936a9b92ef24cae65076f788a4851237b6063f3aed6d1952409b3798f62af042",
+    "scores.npz": "ae38d493e1918a5db2c3edf096cf76c4c7b81de3aa1b5f9e7a5124f54a2bfaca",
+    "verification.json": "c27f8fb92216b0173ab1bf265f7213e2262e1547a7bd4d91517eb4b53eba8103"
+  },
+  "fingerprint": "3fde2cfdb0ee9468a4c9207ed7cfd0183bf39521970ea0168e8cf8642a5ca58e"
+}

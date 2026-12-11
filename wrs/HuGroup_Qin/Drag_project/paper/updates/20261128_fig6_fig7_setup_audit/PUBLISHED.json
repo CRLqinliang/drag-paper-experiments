@@ -1,0 +1,25 @@
+{
+  "created_at": "2026-11-28T18:21:56.381014+09:00",
+  "files_sha256": {
+    "paper/main.tex": "1339512c4026495c34910d735106bc47005cbb4f79422945e5a5d81403990b36",
+    "paper/main.pdf": "83a4d354577d927c88c2aa130591874ebbb493cc755c26f56726d972d565c107",
+    "paper/imgs/dev_budget_new_ebm.pdf": "c4e413b3f6bde22ad9f41c2217a93a22ea60712292eab4e50621175ecf8c5d6b",
+    "paper/imgs/b_traj_row_new_ebm.pdf": "9a5e3d6b56827b7e7b3b3f8ad1dea3e08cc8cbc0dd509dd95570cd95d2297a4a",
+    "paper/imgs_program/restore_fig6_top10_20261128.py": "14ca38e9acbf325507ad615b470a37f603232df4b7fe1a9a29270b0f447bc46e",
+    "paper/updates/20261128_fig6_fig7_setup_audit/setup_audit.json": "7f045cc9239c49e1e82bf958ce2d07c8b92960019ee4aa5f238542fe320daf62",
+    "paper/updates/20261128_fig6_fig7_setup_audit/fig6_top10_data.json": "57649f30c34fa435e5e1bfa36937b7d1d7881d0ad55b61d3516fa0380521c68e"
+  },
+  "correction": "Restore original Fig6(e-n) candidate set: initial trajectory plus Top10, replacing the later all110 analysis. Manuscript updated to match.",
+  "all_previous_experimental_raw_outputs_preserved": true,
+  "no_new_experiments_run": true,
+  "table_I_fig6_ad_fig7_fig3_fig9_unchanged": true,
+  "figure_sizes_preserved": true,
+  "visual_review_pages": [
+    6,
+    7,
+    8
+  ],
+  "paper_pages": 9,
+  "figure7_source_crosschecked_observations": 1890,
+  "setup_audit_complete": true
+}

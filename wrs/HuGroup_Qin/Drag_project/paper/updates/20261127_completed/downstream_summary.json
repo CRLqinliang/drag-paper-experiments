@@ -1,0 +1,274 @@
+{
+  "objects": [
+    "bottle",
+    "bunny",
+    "big_screwer",
+    "mug",
+    "pitcher",
+    "long_bench",
+    "big_box"
+  ],
+  "panel_a": {
+    "big_box": {
+      "methods": {
+        "Max-J-C1": {
+          "n_cohort": 30,
+          "n_finite": 30,
+          "success_at_10": 0.1
+        },
+        "Min-J-C1": {
+          "n_cohort": 30,
+          "n_finite": 30,
+          "success_at_10": 0.2
+        },
+        "Random-C1": {
+          "n_cohort": 30,
+          "n_finite": 30,
+          "success_at_10": 0.16666666666666666
+        }
+      },
+      "n_tasks": 30
+    },
+    "big_screwer": {
+      "methods": {
+        "Max-J-C1": {
+          "n_cohort": 30,
+          "n_finite": 30,
+          "success_at_10": 0.6333333333333333
+        },
+        "Min-J-C1": {
+          "n_cohort": 30,
+          "n_finite": 30,
+          "success_at_10": 0.7666666666666667
+        },
+        "Random-C1": {
+          "n_cohort": 30,
+          "n_finite": 30,
+          "success_at_10": 0.7333333333333333
+        }
+      },
+      "n_tasks": 30
+    },
+    "bottle": {
+      "methods": {
+        "Max-J-C1": {
+          "n_cohort": 30,
+          "n_finite": 30,
+          "success_at_10": 0.6333333333333333
+        },
+        "Min-J-C1": {
+          "n_cohort": 30,
+          "n_finite": 30,
+          "success_at_10": 0.9666666666666667
+        },
+        "Random-C1": {
+          "n_cohort": 30,
+          "n_finite": 30,
+          "success_at_10": 0.8
+        }
+      },
+      "n_tasks": 30
+    },
+    "bunny": {
+      "methods": {
+        "Max-J-C1": {
+          "n_cohort": 30,
+          "n_finite": 30,
+          "success_at_10": 0.43333333333333335
+        },
+        "Min-J-C1": {
+          "n_cohort": 30,
+          "n_finite": 30,
+          "success_at_10": 0.6333333333333333
+        },
+        "Random-C1": {
+          "n_cohort": 30,
+          "n_finite": 30,
+          "success_at_10": 0.5
+        }
+      },
+      "n_tasks": 30
+    },
+    "long_bench": {
+      "methods": {
+        "Max-J-C1": {
+          "n_cohort": 30,
+          "n_finite": 30,
+          "success_at_10": 0.36666666666666664
+        },
+        "Min-J-C1": {
+          "n_cohort": 30,
+          "n_finite": 30,
+          "success_at_10": 0.4
+        },
+        "Random-C1": {
+          "n_cohort": 30,
+          "n_finite": 30,
+          "success_at_10": 0.4666666666666667
+        }
+      },
+      "n_tasks": 30
+    },
+    "mug": {
+      "methods": {
+        "Max-J-C1": {
+          "n_cohort": 30,
+          "n_finite": 30,
+          "success_at_10": 0.4666666666666667
+        },
+        "Min-J-C1": {
+          "n_cohort": 30,
+          "n_finite": 30,
+          "success_at_10": 0.5333333333333333
+        },
+        "Random-C1": {
+          "n_cohort": 30,
+          "n_finite": 30,
+          "success_at_10": 0.4666666666666667
+        }
+      },
+      "n_tasks": 30
+    },
+    "pitcher": {
+      "methods": {
+        "Max-J-C1": {
+          "n_cohort": 30,
+          "n_finite": 30,
+          "success_at_10": 0.5
+        },
+        "Min-J-C1": {
+          "n_cohort": 30,
+          "n_finite": 30,
+          "success_at_10": 0.5333333333333333
+        },
+        "Random-C1": {
+          "n_cohort": 30,
+          "n_finite": 30,
+          "success_at_10": 0.5666666666666667
+        }
+      },
+      "n_tasks": 30
+    }
+  },
+  "panel_b": {
+    "big_box": {
+      "n_tasks": 40,
+      "policies": {
+        "ESDP-Both": {
+          "full_plan_success": 0.45,
+          "graph_pass": 0.75
+        },
+        "ESDP-Stay": {
+          "full_plan_success": 0.425,
+          "graph_pass": 0.425
+        },
+        "Fix": {
+          "full_plan_success": 0.075,
+          "graph_pass": 0.5
+        }
+      }
+    },
+    "big_screwer": {
+      "n_tasks": 40,
+      "policies": {
+        "ESDP-Both": {
+          "full_plan_success": 0.925,
+          "graph_pass": 1.0
+        },
+        "ESDP-Stay": {
+          "full_plan_success": 0.5,
+          "graph_pass": 0.5
+        },
+        "Fix": {
+          "full_plan_success": 0.425,
+          "graph_pass": 0.5
+        }
+      }
+    },
+    "bottle": {
+      "n_tasks": 40,
+      "policies": {
+        "ESDP-Both": {
+          "full_plan_success": 0.95,
+          "graph_pass": 0.95
+        },
+        "ESDP-Stay": {
+          "full_plan_success": 0.5,
+          "graph_pass": 0.5
+        },
+        "Fix": {
+          "full_plan_success": 0.375,
+          "graph_pass": 0.5
+        }
+      }
+    },
+    "bunny": {
+      "n_tasks": 40,
+      "policies": {
+        "ESDP-Both": {
+          "full_plan_success": 0.825,
+          "graph_pass": 0.975
+        },
+        "ESDP-Stay": {
+          "full_plan_success": 0.325,
+          "graph_pass": 0.325
+        },
+        "Fix": {
+          "full_plan_success": 0.275,
+          "graph_pass": 0.5
+        }
+      }
+    },
+    "long_bench": {
+      "n_tasks": 40,
+      "policies": {
+        "ESDP-Both": {
+          "full_plan_success": 0.675,
+          "graph_pass": 0.825
+        },
+        "ESDP-Stay": {
+          "full_plan_success": 0.425,
+          "graph_pass": 0.425
+        },
+        "Fix": {
+          "full_plan_success": 0.3,
+          "graph_pass": 0.5
+        }
+      }
+    },
+    "mug": {
+      "n_tasks": 40,
+      "policies": {
+        "ESDP-Both": {
+          "full_plan_success": 0.725,
+          "graph_pass": 0.975
+        },
+        "ESDP-Stay": {
+          "full_plan_success": 0.45,
+          "graph_pass": 0.45
+        },
+        "Fix": {
+          "full_plan_success": 0.275,
+          "graph_pass": 0.5
+        }
+      }
+    },
+    "pitcher": {
+      "n_tasks": 40,
+      "policies": {
+        "ESDP-Both": {
+          "full_plan_success": 0.7,
+          "graph_pass": 0.975
+        },
+        "ESDP-Stay": {
+          "full_plan_success": 0.425,
+          "graph_pass": 0.425
+        },
+        "Fix": {
+          "full_plan_success": 0.175,
+          "graph_pass": 0.5
+        }
+      }
+    }
+  }
+}

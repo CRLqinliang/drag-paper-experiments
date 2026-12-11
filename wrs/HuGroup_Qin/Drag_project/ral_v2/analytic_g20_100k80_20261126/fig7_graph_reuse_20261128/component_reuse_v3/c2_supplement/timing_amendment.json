@@ -1,0 +1,46 @@
+{
+  "ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7",
+  "tasks": {
+    "bottle": 3,
+    "bunny": 1,
+    "big_screwer": 3,
+    "mug": 5,
+    "pitcher": 3,
+    "long_bench": 2,
+    "big_box": 3
+  },
+  "all_admitted_tasks_included": true,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "ks": 3,
+  "soft_proposals": 110,
+  "lambda_total": 0.25,
+  "alpha_e": 32.0,
+  "verification_workers": 10,
+  "host": "WRS-A6000",
+  "exclusive": true,
+  "source_model_policy": "all fourteen bound new models",
+  "initial_class": "fitted initial spline C*=2 before optimization",
+  "timing_stratum": "Only selected C*=1 transitions, fixed before either downstream plan. All other optimization results retained without planning claims.",
+  "timing_stratum_selected_by_success_or_runtime": false,
+  "graph_handoff": "live immutable graph from Top3; no downstream graph recomputation",
+  "initial_graph_preparation": "common to both methods and excluded, matching original Fig7",
+  "sequence_draws": 3,
+  "sequence_attempts_per_draw": 10,
+  "release_rrt_max_time_s": 30.0,
+  "original_experiment_parameters_unchanged": true,
+  "execution_hashes": {
+    "fig7_graph_reuse_20261128/component_reuse_v3/c2_worker.py": "72fdfacae58d1ffa6c57d42e322ebc6395bc85db1c26b765cbbcc28be82d86cd",
+    "fig7_graph_reuse_20261128/component_reuse_v3/c2_driver.py": "2332d592b97f13649043a841811cc7410ee90f988201295f5ccbf85667923137",
+    "fig7_graph_reuse_20261128/component_reuse_v3/c2_orchestrate.py": "34a66cc89da6f88ddc311b339d1288d4886a80081f0682b51611f9e72d734e86",
+    "fig7_graph_reuse_20261128/experiment.py": "b13a9bc9b8b9e4464fdd9abd5136bfe230cba9f182ec7e8b5ba71ae395ab93e0",
+    "resource_recheck_20261128/driver_v3.py": "3859ccc5ade419820e215705970ebdb74443233dc54c564eb37602c2c22a3a13",
+    "model_binding.py": "333163ebcf4b3a629139c48516c6c32651abcef3609c75a18b52bb15a8558fae",
+    "wall_scene.py": "3a6eacd57456b5c898671656b79810eb312a25d696f729f7db52976067da14ad",
+    "../../new_experiment/core/verified_graph.py": "6d5edca3af4338ecfdd302e1d9572db50f0b400f180ad9384682743ffa3757f8"
+  },
+  "created_at": 1795868488.8315206
+}

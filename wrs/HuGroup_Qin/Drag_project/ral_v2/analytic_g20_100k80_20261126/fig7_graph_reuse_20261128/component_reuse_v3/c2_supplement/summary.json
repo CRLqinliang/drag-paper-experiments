@@ -1,0 +1,57 @@
+{
+  "total_frozen_initial_C2_tasks": 20,
+  "total_optimization_trials": 60,
+  "transition_counts": {
+    "2->0": 26,
+    "2->1": 19,
+    "2->2": 15
+  },
+  "C2_to_C1_trials": 19,
+  "C2_to_C1_independent_tasks": 9,
+  "planning_both_success_trials": 3,
+  "planning_both_success_independent_tasks": 1,
+  "planning_original_success_trials": 3,
+  "planning_selected_success_trials": 6,
+  "task_weighted_baseline_total_s": 27.348154222689317,
+  "task_weighted_optimized_total_s": 18.19214228771911,
+  "task_weighted_difference_s": -9.156011934970206,
+  "task_bootstrap_95_ci_difference_s": null,
+  "bootstrap_resamples": 5000,
+  "bootstrap_seed": 20261128,
+  "task_bootstrap_estimand": "Equal weight to independent supplementary tasks with C2->C1 and both plans successful, after averaging eligible seeds per task.",
+  "object_equal_weighted_means": {
+    "pitcher": {
+      "baseline_total_s": 27.348154222689317,
+      "optimized_total_s": 18.19214228771911,
+      "difference_s": -9.156011934970206
+    }
+  },
+  "original_Fig7_object_equal_weighted_difference_s": -9.156011934970206,
+  "inference_limit": "Conditional paired-success timing. Repeated seeds are not independent tasks. A bootstrap interval does not establish generalization to arbitrary objects or tasks.",
+  "all_optimization_rows_retained": true,
+  "no_outcome_or_runtime_based_cohort_selection": true,
+  "old_primary_figure_data_not_mixed_with_new_supplement": true,
+  "all_clean_resource_audits": true,
+  "accepted": [
+    "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/accepted/big_box_2a40836688b098f0.json",
+    "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/accepted/big_box_79ddbc27549be585.json",
+    "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/accepted/big_box_9e569e6f8bd1e5f3.json",
+    "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/accepted/big_screwer_6e074eb250fd8dd4.json",
+    "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/accepted/big_screwer_8ca186e65f5cebf7.json",
+    "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/accepted/big_screwer_b7c9f23fbff10d15.json",
+    "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/accepted/bottle_224efd20921fbae7.json",
+    "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/accepted/bottle_3192fc5fa09fc877.json",
+    "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/accepted/bottle_4ed4bdc2c36b63e3.json",
+    "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/accepted/bunny_61177ce59fd91b6b.json",
+    "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/accepted/long_bench_3ea26778bf8a8c54.json",
+    "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/accepted/long_bench_abe12eab3f081ab9.json",
+    "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/accepted/mug_4f050a39b21b3ff9.json",
+    "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/accepted/mug_50fda7c1bf10f9f0.json",
+    "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/accepted/mug_5cf5eb1c6cd7b65c.json",
+    "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/accepted/mug_a70847da2fd2fc32.json",
+    "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/accepted/mug_e1044d7b47fd1844.json",
+    "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/accepted/pitcher_0d6ea32e598e2979.json",
+    "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/accepted/pitcher_196201b35a48e4fe.json",
+    "fig7_graph_reuse_20261128/component_reuse_v3/c2_supplement/accepted/pitcher_37f6dcdd1918e403.json"
+  ]
+}

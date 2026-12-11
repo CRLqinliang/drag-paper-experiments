@@ -1,0 +1,11 @@
+{
+  "endpoint_mode_counts": [
+    0,
+    35
+  ],
+  "independently_confirmed_endpoint_invalid": true,
+  "kind": "diagnose",
+  "qualified": false,
+  "reason": "endpoint_invalid",
+  "task_id": "6c017013b1c6ca32"
+}

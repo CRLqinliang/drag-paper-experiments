@@ -1,0 +1,32 @@
+[
+  {
+    "object_id": "pitcher",
+    "task_id": "196201b35a48e4fe",
+    "seed": 0,
+    "baseline_total_s": 26.822091396781037,
+    "optimized_total_s": 19.90939106168474,
+    "difference_s": -6.9127003350962966,
+    "baseline_successful_draws": 3,
+    "optimized_successful_draws": 3
+  },
+  {
+    "object_id": "pitcher",
+    "task_id": "196201b35a48e4fe",
+    "seed": 1,
+    "baseline_total_s": 25.400347767396312,
+    "optimized_total_s": 17.093146906862337,
+    "difference_s": -8.307200860533975,
+    "baseline_successful_draws": 3,
+    "optimized_successful_draws": 3
+  },
+  {
+    "object_id": "pitcher",
+    "task_id": "196201b35a48e4fe",
+    "seed": 2,
+    "baseline_total_s": 29.822023503890605,
+    "optimized_total_s": 17.573888894610256,
+    "difference_s": -12.24813460928035,
+    "baseline_successful_draws": 3,
+    "optimized_successful_draws": 3
+  }
+]

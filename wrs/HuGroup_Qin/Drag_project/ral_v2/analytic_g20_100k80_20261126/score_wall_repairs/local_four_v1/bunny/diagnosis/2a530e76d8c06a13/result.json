@@ -1,0 +1,11 @@
+{
+  "endpoint_mode_counts": [
+    2,
+    8
+  ],
+  "independent_C1_candidate_count": 1,
+  "kind": "diagnose",
+  "qualified": false,
+  "reason": "trajectory_C1_contrast_loss",
+  "task_id": "2a530e76d8c06a13"
+}

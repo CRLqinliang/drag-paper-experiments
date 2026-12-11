@@ -1,0 +1,10 @@
+[
+  {
+    "object_id": "pitcher",
+    "task_id": "196201b35a48e4fe",
+    "n_paired_seeds": 3,
+    "baseline_total_s": 27.348154222689317,
+    "optimized_total_s": 18.19214228771911,
+    "difference_s": -9.156011934970206
+  }
+]

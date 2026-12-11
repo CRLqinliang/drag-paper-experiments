@@ -1,0 +1,64 @@
+{
+  "object_id": "big_box",
+  "complete": true,
+  "protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+  "seed": 606,
+  "stable_placements": 6,
+  "grasp_count": 20,
+  "splits": {
+    "train": {
+      "original_records": 157326,
+      "region_eligible_unique_records": 130111,
+      "reused_poses": 100000,
+      "new_poses_required": 0,
+      "known_labels": 16000000,
+      "positive_labels": 1143420
+    },
+    "val": {
+      "original_records": 20533,
+      "region_eligible_unique_records": 11372,
+      "reused_poses": 10000,
+      "new_poses_required": 0,
+      "known_labels": 1600000,
+      "positive_labels": 159901
+    },
+    "cal": {
+      "original_records": 18583,
+      "region_eligible_unique_records": 8836,
+      "reused_poses": 8836,
+      "new_poses_required": 1164,
+      "known_labels": 1413760,
+      "positive_labels": 133390
+    },
+    "test": {
+      "original_records": 8558,
+      "region_eligible_unique_records": 8543,
+      "reused_poses": 8543,
+      "new_poses_required": 11457,
+      "known_labels": 1366880,
+      "positive_labels": 139301
+    }
+  },
+  "new_pose_count": 12621,
+  "inputs_sha256": {
+    "data/big_box/datasets/fa/train.npz": "e8c5943922daefa1daa7aa9c23706dbd13cd4736d9d77b0bd4f725970c99ccb9",
+    "data/big_box/datasets/fa/val.npz": "1792b7b9752cb8c2808ca75298c516f9b693b8266b2af95192b8db692931da46",
+    "data/big_box/datasets/fa/cal.npz": "d4102f5d6f9a74e4f630256a8a2d826f7a5ef4a6dbb247dc505bcb2b72faf257",
+    "data/big_box/datasets/fa/test.npz": "bdcef1756a8f36a9769d876c3cf83d5099dd82fd65fa4b2def31500ab06a3419"
+  },
+  "exports": {
+    "data/big_box/grasps.npy": "2fd1c64906adcd885e5177a5ebbe650c96113dc9a6ba2a202bb36e51c98d11df",
+    "data/big_box/topup_poses.npz": "19b140bfff2fdf0c04afdb92a3fc5ba01b3fdcf6ee421841d659ede229dcb926",
+    "data/big_box/base/train.npz": "0fad66659dbb2bfbc657238b569ca5a9e892434fd768a522bc38a2599041b628",
+    "data/big_box/base/cal.npz": "c3d291875bc2745cbbe4917b30b59a841a4062c268111c13dd317c3fd9dd78fc",
+    "data/big_box/base/val.npz": "3ab636baeb032e1ffac99d1ab995afa1fa400713af1dc1036c6f84dd98f67156",
+    "data/big_box/base/test.npz": "4586fc56d3a989014ff35539123303bf272f7709afd96baa6faa358d0d1bcb02",
+    "data/big_box/models/go/train_template.json": "1b1c3cdd55b1101b67e165e1bc5613753fd871e73106c7220fb3e2ff411de4b6",
+    "data/big_box/models/fa/train_template.json": "23d530ca8059f8dae611d61578b2d3317aeb8bb779578721920cc4692a840d17"
+  },
+  "config_templates": {
+    "fa": "data/big_box/models/fa/train_template.json",
+    "go": "data/big_box/models/go/train_template.json"
+  },
+  "prepared_at": 1795663096.5698986
+}

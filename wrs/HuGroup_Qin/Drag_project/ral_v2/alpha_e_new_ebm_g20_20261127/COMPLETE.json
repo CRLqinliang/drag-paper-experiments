@@ -1,0 +1,19 @@
+{
+  "all_seven_objects_complete": true,
+  "completed_at": 1795761286.3153412,
+  "exports": {
+    "VERIFIED.json": "c23b9de795272b994779f0c7d79cccbe9d5641f37c549623e50aa6482d3719d9",
+    "alpha_e_sensitivity_new_ebm.pdf": "25c10cf520b899b5115524d69f0f617c4427f4b8baffd124eae7726851459643",
+    "alpha_e_sensitivity_new_ebm.png": "10ea8bec8a9d835ea9c56d9eac4af64923580236cac7714b7ea6324205918260",
+    "alpha_e_sensitivity_per_object.pdf": "2e9fa08cd0056db64f2f838bfc5c8678ab0e250f91e07c63bfba99764192c7b1",
+    "alpha_e_sensitivity_per_object.png": "569932274ad912607e51c0c9385ee82e7ef91ff6efae83f57b6616085f41719d",
+    "per_task.json": "f5f99ac362a57c643122ff825a0088e8cda7ec97d5761bea792d6ebc43c03ab5",
+    "protocol.json": "56331827cfdd4f0ebbda8f440467f4459ac1004188a31b1d6c27f160d9f5c7c6",
+    "summary.csv": "369757f9de5ad8c86fe0abb8bb23c62b53f7b52baa14435e1c671c76bdeaa853",
+    "summary.json": "fc8d73045cabcb7f1e8b1378e69b30c01348ad83a227e78c7fc4fbdd9a5ba0c3",
+    "FINAL_AUDIT.json": "2c0332d542a56d613b2abd4cdfe4ac7216612c9183a703d90e2d8aaff98f119b"
+  },
+  "n_scores": 56637,
+  "visual_review_pending": false,
+  "visual_reviewed_at": 1795761354.8073323
+}

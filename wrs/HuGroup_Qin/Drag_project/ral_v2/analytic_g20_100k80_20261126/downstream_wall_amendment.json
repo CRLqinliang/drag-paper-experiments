@@ -1,0 +1,47 @@
+{
+  "enabled": true,
+  "version": "training_wall_scene_all_objects_v1",
+  "created_at": 1795661379.4883697,
+  "authorization": "User explicitly required all downstream planning to use the wall scene used for data collection.",
+  "parent_manifest_hash": "f1d362f2485f64937120d9b59d288f4c692e11b935d2537decd48e70c90f5e4c",
+  "changed_objects": [
+    "bottle",
+    "bunny",
+    "big_screwer",
+    "mug",
+    "pitcher"
+  ],
+  "unchanged_wall_objects": [
+    "big_box",
+    "long_bench"
+  ],
+  "stages": [
+    "fig7",
+    "score_select",
+    "downstream"
+  ],
+  "robot_scene": "wrs.HuGroup_Qin.robot_sim.nova2_wrsv3gripper_drag_env_with_wall",
+  "wall_position_m": [
+    0,
+    0.88,
+    0
+  ],
+  "base_height_m": 0.03,
+  "exact_collection_scene": true,
+  "retained": [
+    "all input data",
+    "trained models",
+    "all numerical optimization and ranking outputs",
+    "candidate pools",
+    "task IDs",
+    "seeds",
+    "home configurations",
+    "budgets",
+    "ten timing workers",
+    "SSH timing exclusivity"
+  ],
+  "cache_policy": "Changed stages use a new scene-specific graph and planning cache namespace. Earlier downstream outputs are archived before requeue.",
+  "adapter_sha256": "3a6eacd57456b5c898671656b79810eb312a25d696f729f7db52976067da14ad",
+  "automatic_stop_enabled": false,
+  "score_mask_policy": "Keep repaired fixed candidate pools and task identities; revalidate all G10 node/edge masks in the wall scene before selection. Stop explicitly if original C1 contrast eligibility fails."
+}

@@ -1,0 +1,10 @@
+{
+  "protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+  "exports": {
+    "data/bunny/dataset/split_manifest.json": "ce144390b767e37740c8416e7f79056b5e35082470e11927f69c9abb3df261ce",
+    "data/bunny/dataset/train.npz": "f427e0fed9258c0169dc3e071093bf95b413f62cee9c72ebda0766213ac4e902",
+    "data/bunny/dataset/cal.npz": "30f5f8e823f3ebfd878520c87eae7ba813c720815da9a7f2dabc95d27d823d2e",
+    "data/bunny/dataset/val.npz": "131771b2f15173bd5f1b8f367a1f759b86b719ac1a46807733b2e930cf26b7e2",
+    "data/bunny/dataset/test.npz": "b2010abd11385eff82fcbcfe3558188a1bf6c26e7dad715b8df7387d0277c505"
+  }
+}

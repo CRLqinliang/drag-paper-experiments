@@ -1,0 +1,9 @@
+{
+  "job": "fig7_big_screwer_090",
+  "protocol_sha256": "6717fc6d16ad67e871ac82791bc9dd473bcda842c06d8d97c68c2d81bb44cf8c",
+  "output": "fig7_graph_reuse_20261128/attempts/fig7_big_screwer_090/001",
+  "study_done_sha256": "d0231ae10e81b1ed49d0c2b5d2feeb3c656c73c42ced26a860c188429be74200",
+  "resource_audit_sha256": "9396ee2b96c7f591442bd4f915eb0b9c03cbdd1c099752547ce651c0b29acf7f",
+  "clean": true,
+  "accepted_at": 1795867427.650576
+}

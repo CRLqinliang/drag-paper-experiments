@@ -1,0 +1,1898 @@
+{
+  "alpha": [
+    0.5,
+    0.75,
+    1.0,
+    1.25,
+    1.5
+  ],
+  "authorization": "User requested independent dense-drag C0 admission and authorized starting on the local machine.",
+  "branch_convention": "nova2_analytic_sew_v1",
+  "branch_policy": "regular_roots_only_v1",
+  "candidates": [
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "9885e0386a289f0fdaea1fcd65d6b49cee556116bc7be2ef2f3b88b4b2e64fcb",
+      "input": "inputs/ed7b55703df42195.npz",
+      "input_sha256": "75690c362afc3efc0177315fcbc8bb0f39896eb02ef5535b7af5d722709b0622",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/ed7b55703df42195.npz",
+      "source_sha256": "baf29405a232793b2c098d9df0170cfe0d3c36a57e78107c297d0f8a554fb721",
+      "task_id": "ed7b55703df42195"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "a6ac564d3d8dc4f4ff31fb7edec029c2aedf05eeca97d5918d3946d2dc34eac5",
+      "input": "inputs/5bd397f7041ffea7.npz",
+      "input_sha256": "f400afc5f32160b1e279de7a4d8185af0687fe12744a3a71fb70441d577c7ddd",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/5bd397f7041ffea7.npz",
+      "source_sha256": "dc87bf6c2040d057f072082f74796826c36c1cc74947e0a8e85afec911e1dc8c",
+      "task_id": "5bd397f7041ffea7"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "2a51a523af225fe7ed4399abfe7f8f42abd828da8e8b65e2c3700a18d263ec05",
+      "input": "inputs/6afabfab80cb65e5.npz",
+      "input_sha256": "f4f9b782815802dcdd6b5a1b018175107b99eaa52d6b9bc5be38e87a86a7d81c",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/6afabfab80cb65e5.npz",
+      "source_sha256": "eff5337a84d0faa97e2c37564fe56c643dec8c1cf74bef9e058f4faf18cfb91b",
+      "task_id": "6afabfab80cb65e5"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "91309b61b94e80eba99026e35532a852e2f0b3c9e7cfc514d3353161e0313b70",
+      "input": "inputs/37c80e555eca1e18.npz",
+      "input_sha256": "17a7b7dede71938a61457420de235df198ccea8f1a72b38df2a910301a850030",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/37c80e555eca1e18.npz",
+      "source_sha256": "9101949c1fc85651743c5b465a13ff921700fcea4bed69b067c07a431be02dae",
+      "task_id": "37c80e555eca1e18"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "2ed125fe577c885bc19f10c26773f83496c5a925c8a5ad08ee7b3f46e2888d45",
+      "input": "inputs/d474210a834896df.npz",
+      "input_sha256": "6e1176d705035bc305e524af47daaf3e7de474e583a5dc5dc3b75bf34d93ccf8",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/d474210a834896df.npz",
+      "source_sha256": "6c962a4b2456887ee9e79df890912792ab9098a1e9c0b640b36072d882c70d74",
+      "task_id": "d474210a834896df"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "bb1485ca7007b1fbcbc981b765223c6d1ee70cd0aeeb0e09011e227b3c475d38",
+      "input": "inputs/e20967e34d54146d.npz",
+      "input_sha256": "40401001a45112feea1fbc03ee4741229180d2654da246ab6434e02bd8103f0b",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/e20967e34d54146d.npz",
+      "source_sha256": "9d934ec9e2e7a48a58ce87e4b95a39d198cb542ec27305f8d150e7f058878e68",
+      "task_id": "e20967e34d54146d"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "f6996cdb36c1af70782f192d0fedc2e2f4a3163247949105c4cdd298358b2e88",
+      "input": "inputs/6373cf508a6d843e.npz",
+      "input_sha256": "299d280c9a74b321583f22293b33b39cde83597b58f63d8efa4c2e0092fb5d14",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/6373cf508a6d843e.npz",
+      "source_sha256": "5ad7a8ffba6981455721fb30ffbd37aa58174eab75b458f835520fe59e95066d",
+      "task_id": "6373cf508a6d843e"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "4f2dc308b96ad77ca73420fe555a69a864088bb1d59d5e90a2e351dc254a09ab",
+      "input": "inputs/434c0bb5dfc320f1.npz",
+      "input_sha256": "8fd558f472313d6f5421057b226beec02b8dd5b1f79c7a6ae03373c0f13c4fed",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/434c0bb5dfc320f1.npz",
+      "source_sha256": "8f4ade7327555dff3e1b5b54ade91c891b9071e6f075955f2e36507cfe4d6b5e",
+      "task_id": "434c0bb5dfc320f1"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "a500106e4dc24cc71f86fdd8ddd90473c75508269f935fea51a343620f2fb10d",
+      "input": "inputs/8ee7cde0998d706b.npz",
+      "input_sha256": "d6b064573947db708f31452b17e120021042f29a30417c24683eaaba0afe1d90",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/8ee7cde0998d706b.npz",
+      "source_sha256": "cd2927957f401a224769366142b6d528919bf60c6a2ac89da3a97c1389e8b600",
+      "task_id": "8ee7cde0998d706b"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "744fe25e8d62bcef8dc11a606d9adcd057d19312f1e20de2472f2da6bad8c8f5",
+      "input": "inputs/dfeb5556883d2db1.npz",
+      "input_sha256": "7c5746c4463c28ed9d80fb6834336be73a1da71ad21daea3f52738c5f59594be",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/dfeb5556883d2db1.npz",
+      "source_sha256": "9dc278c18f1d1f276cd7c914b6746b2ceee941d33a44681d3b3cacd8ffb7c3a7",
+      "task_id": "dfeb5556883d2db1"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "e20eeb0851aceab34e35da63a14157c65e38e49773229b830d0fe846373ec994",
+      "input": "inputs/d166cea7a4f843c8.npz",
+      "input_sha256": "c944157558d19e109d4a39cd4d0c57d51d577d5da0d1dc6f5f03ea658b510db1",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/d166cea7a4f843c8.npz",
+      "source_sha256": "c52c805808507cc2726c4a61e15308e070f231279e39d533eec9e50e72176df1",
+      "task_id": "d166cea7a4f843c8"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "be260b3b6d95a2df29e3fae0eff1ca5e0591902b4aed9c87c4cd7c75abdf0bfa",
+      "input": "inputs/a330ce5f959820c2.npz",
+      "input_sha256": "f16b030f14f52f844ec041c07d2de6506ba2c4f040f2ea45d95d8f672e1c78f3",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/a330ce5f959820c2.npz",
+      "source_sha256": "637c16771263ac3155a645be55c9ab6f28e5ff5794a3e27bbf82752206494c14",
+      "task_id": "a330ce5f959820c2"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "6ee0bd6bcdd50a758ea071347375bf5897b6d23cb22193625de02a1970a73a47",
+      "input": "inputs/4dc2efabea06cdb5.npz",
+      "input_sha256": "bdeaa3f710c168ac4fc3f0433702f72ed4eb6c948b4ada6adcb3a5acb56d2f2a",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/4dc2efabea06cdb5.npz",
+      "source_sha256": "ef0546351105d3057f3db7650f64dde651f69f26695166d2f26e0dad3e22b27b",
+      "task_id": "4dc2efabea06cdb5"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "b3904717d9948122ba6a24a8005d1251087658336be93da4bf452f3b977b16c7",
+      "input": "inputs/83fda2b8000cdd9c.npz",
+      "input_sha256": "c8b7b02274216b8bbceb9f5bb711d46a8499e84d642e76eecaa00cc51200ec70",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/83fda2b8000cdd9c.npz",
+      "source_sha256": "9db9e556b77490c7147202d51b2d03a26630a03bf106a06cab76122ad7b3e8f7",
+      "task_id": "83fda2b8000cdd9c"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "986d720bf14c3676fb0445e7b8e6ff44791d83d564b02b533706c47eea3d8d60",
+      "input": "inputs/ddc7896d74e8a7b8.npz",
+      "input_sha256": "5ed854bf39e4bfaa7f4f93c77a11690661e0ff5f13877a42e17f1f09bc286b24",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/ddc7896d74e8a7b8.npz",
+      "source_sha256": "d50699fe56fca6a513509355cdb755f77294fd6aa703ae48a795c1d596d93669",
+      "task_id": "ddc7896d74e8a7b8"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "e486124fc6893c19a4971853461faad2d1c64c4e725161fc627674e3e557dffe",
+      "input": "inputs/25489184b19bc7e0.npz",
+      "input_sha256": "89b6d2485afc21087bb41dd4b153530c6dd4fa6e6a49450c35bde70a3a6c47a6",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/25489184b19bc7e0.npz",
+      "source_sha256": "3a1bc382aa1414f3eaaf6c4adba765d2637eae197d856551a3b896bb91955437",
+      "task_id": "25489184b19bc7e0"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "08c572a477b01dcb6013ac48ec6abc68315676be3537a234f23b94902b44ca4f",
+      "input": "inputs/0f31cf296ee034b0.npz",
+      "input_sha256": "48d5ff3293ec29887f493590f567d525ff785d4a112b044d4f45d4d07a4248a4",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/0f31cf296ee034b0.npz",
+      "source_sha256": "50725db177733b0d0122acaa9873f8a5b2ce705db2d7d4583f09374681214e94",
+      "task_id": "0f31cf296ee034b0"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "8af46cd585969109dea5325d55fec3f4a90d95e345fd987b8ff1d2f28f3d92ce",
+      "input": "inputs/fcfee9ad7d875401.npz",
+      "input_sha256": "b9bfcf900e030f5a6c4c8f3f352d97f45d0d75fbab3dbb64ae19f268c32c595b",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/fcfee9ad7d875401.npz",
+      "source_sha256": "d00790f76050ea2f357dbf609f80fdbf11d691b7c6ff3fead908001b2342142a",
+      "task_id": "fcfee9ad7d875401"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "9279d980e0890ac97bbcc5ced901152404d0626925b40116e00bebad9219bb51",
+      "input": "inputs/64a4f674111e6f3e.npz",
+      "input_sha256": "5a8b57f73e68a4943416446959c30182bc7ae38b1e7bb824fdae3ff6d13bd5ee",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/64a4f674111e6f3e.npz",
+      "source_sha256": "d03c3b735c104d00205132be035ddc85265755ac12b0981194c0cc1a39d26253",
+      "task_id": "64a4f674111e6f3e"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "c09a00acb9ae2808459dcc97a0cb8db948917a782a63f364f839be8d15d5bc76",
+      "input": "inputs/799d53c0e0af023a.npz",
+      "input_sha256": "ab387c377bdb40d282c6649f35db4dd958ea47cc0411138f1a0e1224c823a359",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/799d53c0e0af023a.npz",
+      "source_sha256": "b302407f9fb0195db334e930fc6928dffe7fd5cc2fa9e38fb0ca7d190500f41b",
+      "task_id": "799d53c0e0af023a"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "3cba75dfaf1047e2c4c233600b6f70b28428f3e1c9513532e32d838b32371426",
+      "input": "inputs/e6d8d964ac741222.npz",
+      "input_sha256": "116686e33ae9f47b06a2781792377437609f1bfe8fa2794c2a960e866d8ee7f9",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/e6d8d964ac741222.npz",
+      "source_sha256": "a7e3ae4ca7dee913d317dcb520ac90bb41364ef97a8da2e73c5357bec14efcb4",
+      "task_id": "e6d8d964ac741222"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "a04a75109fb4ed7d97d90bb888d7ecc01afaaf269a8fcc9d1fa5f83db28894e6",
+      "input": "inputs/d4865fb4f02d726d.npz",
+      "input_sha256": "68592b838d5599c7e0e5108baffd24e16466303db42b1e9f802e476ae089833c",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/d4865fb4f02d726d.npz",
+      "source_sha256": "6d4a4ddbfc6f8e00d0fcf26dbe393b4924205e23c0eef0e013086aab7baf40af",
+      "task_id": "d4865fb4f02d726d"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "c2080a7693419389cd5fae48252a231e1dc643c21898cc691bd813055715158a",
+      "input": "inputs/6b2e3e6fc292b312.npz",
+      "input_sha256": "b3c1addd684465bcc0cfbcae78429e5000d1cd0562f58f8b49a09121e0f68204",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/6b2e3e6fc292b312.npz",
+      "source_sha256": "19f3e563c4b8da316550455d3658ed2c4ad9bcb2bb1179a5b9d36e83bb7ba387",
+      "task_id": "6b2e3e6fc292b312"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "7d9632884b2aa3f63af8432b89d95259637223dd81d4d303bc4b9f912c050c32",
+      "input": "inputs/2430290b0a6e0c72.npz",
+      "input_sha256": "a528622e2a4f8ff1370a7a05385e528885a1ae7a37d6b6e5b05c9298fbcbe954",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/2430290b0a6e0c72.npz",
+      "source_sha256": "e4775beaf80578d5713e2c647f4f1bc89c463f5d7c964985e67253fb2c6ddd7e",
+      "task_id": "2430290b0a6e0c72"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "d65c964b3e9f21feecdf9b867e26f7ac46cd976c2284f05bbed9263b4491aa29",
+      "input": "inputs/d165411f69675317.npz",
+      "input_sha256": "3334a333eadc379e1f7e5c1632d82b45c4fd95fca08bd5fef8cdd9a46bc0a586",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/d165411f69675317.npz",
+      "source_sha256": "e10509e9712c780beda9f429ec57339e5cc0ec15630192cc440d82d9d91cb09f",
+      "task_id": "d165411f69675317"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "5305177c170f4a26f7edd5a79e302f8718889a5f10ddfcac6e93d99662072a86",
+      "input": "inputs/1286a305d5ad335a.npz",
+      "input_sha256": "cc099fcd7a04ec9f4b719039909c35873524ee6d31248e2a164a622f11c3b937",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/1286a305d5ad335a.npz",
+      "source_sha256": "dcae2aa1c93954686700d6b75f1680ddf5a52244fa2f69a30005f5121506d353",
+      "task_id": "1286a305d5ad335a"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "496649dba4c0b466f011bdb706eaa20da419b46ae0af2eae7f8f84952625ac7f",
+      "input": "inputs/851c7df2a716eeb9.npz",
+      "input_sha256": "ee65eb91193b6c82f1b3a299592c565dbb8c32e765571c3cea9db196a431220b",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/851c7df2a716eeb9.npz",
+      "source_sha256": "70357e26e6b30ffd2fc1cdb2221a7bc370022faa65beff7ad50a6076323c2a13",
+      "task_id": "851c7df2a716eeb9"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "b02fd660f00dd5b69e11f3368777f7f28319b04ae70a06c7782c3d947358ffa4",
+      "input": "inputs/96eac7faea968ab9.npz",
+      "input_sha256": "5e177be6b0f4edf76db24767b7c22b89bd5168677f84d154cbf56012c9610b3c",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/96eac7faea968ab9.npz",
+      "source_sha256": "949283c0d2d7eab7b145ffce2f4d10baee1b497ee564755c3ef6207ee2ea56ea",
+      "task_id": "96eac7faea968ab9"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "722997436c67b897d839cb41fa45089f51b9b33024e1d4a4b12a0738accc32e7",
+      "input": "inputs/355f2fc6198f97db.npz",
+      "input_sha256": "dc337aaadf1940f479efecb0105aced71e0ce98f5e2193f35cbb0d9e3f839aad",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/355f2fc6198f97db.npz",
+      "source_sha256": "0502c45123666e790cea5af04001aae3bcac9b09bdcd2d343ac97c8268ca3b89",
+      "task_id": "355f2fc6198f97db"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "8d8f70d9ac72866cbfb238dcffd90a55de400e33fabaf19438ec8e09ee44e640",
+      "input": "inputs/8ca0b5dbb169beca.npz",
+      "input_sha256": "0d3e4b8f95286e67c757a3e36aae105aad2fc1e06efaea32f924901031745c41",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/8ca0b5dbb169beca.npz",
+      "source_sha256": "2e8153cd9b78a33537af25e62b2ac4a98f3f2668fb04b19562d0e66a320b476c",
+      "task_id": "8ca0b5dbb169beca"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "ae3d86f5623fede849ab1dfb268a0913d138b5ff80d720c8340b034edbe91a31",
+      "input": "inputs/f47420b67387f027.npz",
+      "input_sha256": "96dedb1a4f5247a6da985a854b32267e9eaa44025192152daf2199bea760b0fd",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/f47420b67387f027.npz",
+      "source_sha256": "818b7918b6cc17140003a8b635ae637d16eed1d90cb1712b0574cf2dd14e9e22",
+      "task_id": "f47420b67387f027"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "f8e8326cfeaa093fa97aec1c26e7edb0fcd642dc55a5beca4a5f9bbe2090b88a",
+      "input": "inputs/dcd75938b295ad43.npz",
+      "input_sha256": "3e891b1bb59229a7b7d490de0ad9f1a78133ba6e8ebff3fb9f0ad8b3f4164aed",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/dcd75938b295ad43.npz",
+      "source_sha256": "b21ed31de2b0033d2370b809063dcaace6e0ce3b1abd3fea3347e956bce143c4",
+      "task_id": "dcd75938b295ad43"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "7c8d94c0ff1640ab41a0c002a885ee38aa1e661a6f1dfe39b40dcb42f187f9fc",
+      "input": "inputs/29bfeff368fbe445.npz",
+      "input_sha256": "f8b7f2008a65afa337a77698da575b0f7542d0efd2a2aad825dc45ca0a2d6929",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/29bfeff368fbe445.npz",
+      "source_sha256": "805d32d6965bd94cb23051591a1bc61950b81a3edc0d4c547c0d50dcc30a6800",
+      "task_id": "29bfeff368fbe445"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "0b4392f064cc829eb4d9a850851c2a8d807e057da70ae0f1567fc9aeb7aa2071",
+      "input": "inputs/63dde46c0f158d85.npz",
+      "input_sha256": "1987233d701754d0ffce31372cf64a04cb16531c95400039ae79495888f281e7",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/63dde46c0f158d85.npz",
+      "source_sha256": "40a817c7275e8e9bd5c766916a2b6575c5019782b7b0702ebb68c1c3e6ab518e",
+      "task_id": "63dde46c0f158d85"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "c226b75627b34d702e5095e00c5a3bf1caa094288460402dc6e37f9c29646539",
+      "input": "inputs/e5a5b2b0e6e18fe1.npz",
+      "input_sha256": "03356112b892c54340afb3a4f7659a18b7af72fc01c410d2f50c9ebc6100222c",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/e5a5b2b0e6e18fe1.npz",
+      "source_sha256": "fd835999124d34115b525c305c44c3d636d0a504b88cadadbf7808c1d5160469",
+      "task_id": "e5a5b2b0e6e18fe1"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "8f9951014d432230055d1ce115eb15a566fe0d3eea89ddf44af6186c7e5c253f",
+      "input": "inputs/ecc313f8a7e3db84.npz",
+      "input_sha256": "93c55cdab9de0835075e01ab2fef5ee231fc7a774eeef12dbfb2a09553623528",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/ecc313f8a7e3db84.npz",
+      "source_sha256": "be9f8ebbc3823dda35128618885a0d7fc309cfd4bcf54d6dd93b5346d9abb991",
+      "task_id": "ecc313f8a7e3db84"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "1193ee11458296b641e2f4aae2c619d4ab84efd90aecf2a3e3e27b5b3f55e5c7",
+      "input": "inputs/55846eafb162bea0.npz",
+      "input_sha256": "9d080c1d3a499d9665a1adbc6db2cdbba0223fa3ccf82577f5596e5f8ec2fb12",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/55846eafb162bea0.npz",
+      "source_sha256": "a84ec8891232b0400e615607d8bd722bd995730ae5b5a5f52088d673a38700c8",
+      "task_id": "55846eafb162bea0"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "7c975392eef9735cd210dea17591428f85a1322b422f927b3297ab10849e18de",
+      "input": "inputs/60f8e9da6b427a1f.npz",
+      "input_sha256": "192a56f519c3512c8db45944bf0701a4a790aa9d41206a41579118574cdba3ba",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/60f8e9da6b427a1f.npz",
+      "source_sha256": "a67654d1e676884fdab74755bb2c215cd606e149daf04eebd173bb57a45024a6",
+      "task_id": "60f8e9da6b427a1f"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "0fcdeccfb191a1900462f7e656a4f90014a319df2d735ed2b26abe9ab75383a4",
+      "input": "inputs/ded553eb56681817.npz",
+      "input_sha256": "078c1d2ee710c9249f40e0799e7256dd1f86122fb5cca39acd519e97395928e8",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/ded553eb56681817.npz",
+      "source_sha256": "b053f6acd50d9c3108b44b10101deaacef1ef4d4003fca7261ee0552fc89ff2f",
+      "task_id": "ded553eb56681817"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "0911e81e285f26017c5e9eca7fb18d76d693fc2d23e98de9ac8397096d1f66ea",
+      "input": "inputs/e1ba50d310283078.npz",
+      "input_sha256": "dba6d699d1fbcadb7ab3054e970bb722a63a6ffaf994bfef1dd526372c2105f4",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/e1ba50d310283078.npz",
+      "source_sha256": "902e5adbcfed1ce60c663ddfb1216b9e060febefcb48ac9d651c8fbcead87c21",
+      "task_id": "e1ba50d310283078"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "2e973df7e8b9fcfe799a681f9b375cb8d9f9e041a85b47fdc693be7f27be48b0",
+      "input": "inputs/5f24eb83ee7f80ae.npz",
+      "input_sha256": "b09593ba5b531870d1a4dbad8fa419034e704ee6fd966926ff1feeeba8032bee",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/5f24eb83ee7f80ae.npz",
+      "source_sha256": "efdb983961c6d07d0cabfac3b5080c1a1288cc7b17ca2c4d9bd2f395705fb4cc",
+      "task_id": "5f24eb83ee7f80ae"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "9cbb5ae987edc871385ea23d42657e11e23ae30d96bece67f7f19dcea31e9170",
+      "input": "inputs/cfeb08ada841a2ba.npz",
+      "input_sha256": "fd9add4430fe827f6569976455014dcb6e8f34b530b086b0c181d5fa2454543b",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/cfeb08ada841a2ba.npz",
+      "source_sha256": "1f76061424afcc3a8cb0e605ae71eef8bbcc9ae97dceabc4a338a0f8c332b87c",
+      "task_id": "cfeb08ada841a2ba"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "50a2882061303bafd9ebd94a991f8f07d4783f4e093edc0bcf7f638354acfbbd",
+      "input": "inputs/7653032667845916.npz",
+      "input_sha256": "811664f6ce7222de80a63d81344c4c6515bbc44f0ff7529bb622a49c7a02234f",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/7653032667845916.npz",
+      "source_sha256": "f1a485c5262963dfa24ca07e70649c697a2aa3fe5dd2d09ab09967858a7c30fd",
+      "task_id": "7653032667845916"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "b98193d7e5d0ac14bb9fe217a422e58bd29dd68ba49301e117e2671bc1070499",
+      "input": "inputs/8355a87df8ea014d.npz",
+      "input_sha256": "80c7eeb3b843b69ccb85b28041c1bc1e3cd1df45135e1bd4968a11b8ae9b8219",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/8355a87df8ea014d.npz",
+      "source_sha256": "91c1ce49fd794bae3b7ad37bf885cd048b2173b84c90fc3c64ed5bcd79ee243f",
+      "task_id": "8355a87df8ea014d"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "01ac6c4dc5e7acd901b0b0cf0d123ed808133944e2f01f78f0a1b917ef66edaa",
+      "input": "inputs/3373b850236eaad5.npz",
+      "input_sha256": "382d7a4973a01f99f51326c78bce6056b8893bf6e15b4b9895861726507c0a47",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/3373b850236eaad5.npz",
+      "source_sha256": "4f329a268b237eeb675fba0be8ce97debfa03f4ff0f2eb0984c43f8f204b2792",
+      "task_id": "3373b850236eaad5"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "aa7cac8a22252dd538518b7a47897fcf34b86a4093e3fce5914f09ecb920dd32",
+      "input": "inputs/99e59f0e3c9dab83.npz",
+      "input_sha256": "5c45c84e2885fd4ce8ca3e3eaeabacf1a2c74dfd1fdb2feef701fd7f89f57f13",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/99e59f0e3c9dab83.npz",
+      "source_sha256": "84b7701b86a797d8020327f92e5b38945e30d03a73a4f70d2776074d383cd18e",
+      "task_id": "99e59f0e3c9dab83"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "0e900dca2c6f0932f626808dfecc6d93925bff6d599791d431c4e8ff7c3e32bd",
+      "input": "inputs/298e435b720b1b47.npz",
+      "input_sha256": "8c649dbc725ea238a7ff8f3c4b375a08ec4a4849e9f19adabf39048c567fd37f",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/298e435b720b1b47.npz",
+      "source_sha256": "c37b832f9b6254f0796c5902c97dcd2725ae9ff31696280c2aefa7c66302b163",
+      "task_id": "298e435b720b1b47"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "4ce8cbdd1c9a3959151b4793626fe78fca875a8f102555b57190eb0a7da316f5",
+      "input": "inputs/36e35bb9c0a80a6a.npz",
+      "input_sha256": "53130dfae8cbad21b51e8cb17d4950319a483995aeb785a6289e0edde0dc6ec8",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/36e35bb9c0a80a6a.npz",
+      "source_sha256": "cf71d974f7b82e59be7815d71c09b60ad2c4c284d1b50e7ccdc5ead7820bfde0",
+      "task_id": "36e35bb9c0a80a6a"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "9769994b3b3d68e6fc6e8f18bccabfd1a286dbe1f889e2f7a833ddbdce520c25",
+      "input": "inputs/99e8d0eade9735f4.npz",
+      "input_sha256": "534559526accd4d991b5e54af142198cb218b2214927a492c8b9673bf1ba824b",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/99e8d0eade9735f4.npz",
+      "source_sha256": "7c042a3abf8ee5fa7349326e3f401da2e2e71da2bf51e4665f7403252282926c",
+      "task_id": "99e8d0eade9735f4"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "dd0a0d3581b7eba73a7f0cfd9a18c6034400e414d38655db1c6ac5b797cae5be",
+      "input": "inputs/5af0eb4d32f177c2.npz",
+      "input_sha256": "73badf3a844f85487a70a6c6b5349792b55d92ff6f35f66d30a9d20867252f79",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/5af0eb4d32f177c2.npz",
+      "source_sha256": "400b83d6b4cf053a8b39569b6969650f2cbb373bb1df6d1402bcf9956f09d15b",
+      "task_id": "5af0eb4d32f177c2"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "2bc1971b43587c882dc3cdcd3b433f61d341ca7a79a3cae819b25773882f8493",
+      "input": "inputs/bad2d2af193fe343.npz",
+      "input_sha256": "0b9cae071e910d673ce1bee54333f8cc3260a306d7b3ee264e8e1f888b20b2d0",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/bad2d2af193fe343.npz",
+      "source_sha256": "e345036759e18d316298568de11ec04c0f305f5b3186e1d7e9cfdb9df6fa8d8d",
+      "task_id": "bad2d2af193fe343"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "27e3ae7f8d792b308111f7d7696bda392da767f6113b42455ef6eb07fa53fa05",
+      "input": "inputs/71270627a0405f00.npz",
+      "input_sha256": "37d93f219000008d43755a9c443a5a2050e4fddd5cedb45e664c63b66777fde5",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/71270627a0405f00.npz",
+      "source_sha256": "01989af13dae7a949170ea921350c732be7ec934e6e4f192118f86cb865075e5",
+      "task_id": "71270627a0405f00"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "7300ea226addec222f037ba2a8797679136c9c1b1fcb549e45fc3f4c05e81ec6",
+      "input": "inputs/d55e2f24c94c6169.npz",
+      "input_sha256": "97c7bcbc56feb03ce147698c5d12410774c0f66c6d7261a01c76310a1cc04613",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/d55e2f24c94c6169.npz",
+      "source_sha256": "99cce169817737c00b0bab173a68b09629069d6748a54ea59f96e6f3a928802b",
+      "task_id": "d55e2f24c94c6169"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "4697778c419dc3aef3a13c61dedd0bac74c5e9e8e43b4ae11c5c947d2e02ffd3",
+      "input": "inputs/ed85e3137a19cc07.npz",
+      "input_sha256": "5dfb073850a76ae6159276c3a6e3c9ec4f53f4a08630016facf6e472dff911c3",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/ed85e3137a19cc07.npz",
+      "source_sha256": "c06a25f6d84cb73c8ff733cc4efb784f443d9d8701044d7fb153156d57a32325",
+      "task_id": "ed85e3137a19cc07"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "94353e4cfaab3e7108bb746f20a8ba82c9d7e23e9b8b80ee5f663fbbfda0ba6c",
+      "input": "inputs/a1da136d72301e65.npz",
+      "input_sha256": "05a43875d7153db7a6e3abfe9e6f1bfb70fb1a9ac8937669f72c486b8ee8013d",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/a1da136d72301e65.npz",
+      "source_sha256": "e0f4e615fbe18986c6f3efe025344b10ec15ea2689964ac120e6ddb6e93cf4a2",
+      "task_id": "a1da136d72301e65"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "7b7a92e192f88f1183ed47f35c43304bb25003a8b377e7c4e3642d2427fbc476",
+      "input": "inputs/e903126d9b2d469b.npz",
+      "input_sha256": "b4569ebe55563ef1b3cf73436c06b3be4e2da9c1a4cd76d463cd737bccac2bcd",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/e903126d9b2d469b.npz",
+      "source_sha256": "8d87b4b13fd37638d3c4fec57db61286f55d0128fcf541272de3b0c1967caac8",
+      "task_id": "e903126d9b2d469b"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "b9acf4b0d46fb9edc4ce587752e742bd59816d1870473f7886495c31c42a2ada",
+      "input": "inputs/624079cce825bfa0.npz",
+      "input_sha256": "856203f9e75db4155571e437bdcc4bf3a3f8a60eb4a7aba2a5d6fa9eec747178",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/624079cce825bfa0.npz",
+      "source_sha256": "7293499ba90496448900dbe97e62ce6d982070d06875b4a24c9ecf03b09dd36c",
+      "task_id": "624079cce825bfa0"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "3807d9cf4b7f610759c5bee51ce809c040678bdbf9809f76ab09740e15305b79",
+      "input": "inputs/ddf2cf285c72a84f.npz",
+      "input_sha256": "75c3f9688678cc35c24fb566c3763856337843532ac30516046d2fcae243b08f",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/ddf2cf285c72a84f.npz",
+      "source_sha256": "25a15ef1e72776933ee809ad129d9c37c07b933e37462207401eebd91831fb0a",
+      "task_id": "ddf2cf285c72a84f"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "28a3f087fdd076f3d867fce0a64ac913c52c26f64571475b1ac9e87a02f1c471",
+      "input": "inputs/e48b4ac00444211d.npz",
+      "input_sha256": "f8fe4d037648f05daddacb973259aaa023ba3bc36f0d9882587da4d36fda24c0",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/e48b4ac00444211d.npz",
+      "source_sha256": "c1b3d1a374dd9a82ab824bb4beff114e4fc8669d449b5d528e30cdf1713d951b",
+      "task_id": "e48b4ac00444211d"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "5eaeac56b7d79d7419730ba1012fe577d32711091d2c49d90fcf50f5a6d9862b",
+      "input": "inputs/0e70b9851be1069f.npz",
+      "input_sha256": "e9ec155bcb2b4268e7c57517cb10cc50bd332a8403b5ed889ae5c3d6d207ef0c",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/0e70b9851be1069f.npz",
+      "source_sha256": "4b7466dcf99bf28d51e3a286fa324064577a2aa512b0ebd0e5c3dec544b6e4dd",
+      "task_id": "0e70b9851be1069f"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "e914791e3b05f1aa2112599fef8e9e1161ea52149dc9bafcd4c380308dfebefd",
+      "input": "inputs/3a0b65fcf6e48a05.npz",
+      "input_sha256": "0cf7ff4830d7f5056986d6584bfc6a2e6edea4823395a22724374e77b0266117",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/3a0b65fcf6e48a05.npz",
+      "source_sha256": "279b4dc2bb57ab5e71f876fa129739948bbaaecb1d726fe1ac0f947947e35bef",
+      "task_id": "3a0b65fcf6e48a05"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "43ce61a4591dc04433d1755a00a004b12f4ab469ca898fd9be458d7948a0b0a6",
+      "input": "inputs/69413b049f342473.npz",
+      "input_sha256": "0a49d643002277b67b005930cb5e702c463bbb7c4f9e42634f6d797c3e95faaa",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/69413b049f342473.npz",
+      "source_sha256": "8187b4b0f5f82e1d3f3b558858faca72fffc47dcf2d1c0e0a41ad71d3ef2c02b",
+      "task_id": "69413b049f342473"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "08f0a18852c8a6b8a79666e5cdc9732aad7ca33d345d8ab4a9f00e6500768802",
+      "input": "inputs/5032449b95293f2e.npz",
+      "input_sha256": "efa3d851d72cb884752990837228ee8d453bd387ae68f4f0f547105225ec5df9",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/5032449b95293f2e.npz",
+      "source_sha256": "ba92a1dd5b8d257441519db17aff81c33cd518768ec8c6dc98f2f12c3f10450f",
+      "task_id": "5032449b95293f2e"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "d3ede0a2c63c0f2b52d6c2dcfd0fc7178c1ce0eb9e18dffde3b5d14ec7b6d8fa",
+      "input": "inputs/e31fd6e8ceefb735.npz",
+      "input_sha256": "d17481ce10476515dc7e8239febd369ffa9be5bab8513a26d3f6bf0f8a2d7181",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/e31fd6e8ceefb735.npz",
+      "source_sha256": "f77e73f1f054dbb6758fdaafdfed203d3ebfc36a6878935603b835dd98bb9016",
+      "task_id": "e31fd6e8ceefb735"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "629595b42f0d574bf1107e23a28f8dcb9088024beef56716fbca84bf6d9766fa",
+      "input": "inputs/8a64f622a4d560e3.npz",
+      "input_sha256": "b85026e0b5555a3171c70e8b983a9724539262ac8ac01724adea51b848fc94fe",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/8a64f622a4d560e3.npz",
+      "source_sha256": "877208bd2ea469642f19a1ce2c0a4468e882b2375bd3b530828971fc50c0ca93",
+      "task_id": "8a64f622a4d560e3"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "1afa9295b2ae5e692f3430ebbd60ef8f8f3ea5a22a8dc5ac78a3987f9d0c379b",
+      "input": "inputs/59aa49c30c710ede.npz",
+      "input_sha256": "96f9525154e14ec3120609ec92cf8174a34cee82a76a886cb6c682ce669268da",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/59aa49c30c710ede.npz",
+      "source_sha256": "a979c5ec595712ae54761ee8c0d9af4e5c7adf1c8228e0844c5017d8948c5efc",
+      "task_id": "59aa49c30c710ede"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "93ae7afaf3c9f2b7aacb9e4fdcd7df856dd4f94bd37c2d6f04982a8af1680dc6",
+      "input": "inputs/ae9545015fce60a1.npz",
+      "input_sha256": "a265114955159abbacb4998381915cb5e03872451a1e9c1d14ce8c39b6420d6d",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/ae9545015fce60a1.npz",
+      "source_sha256": "44dff4710ff7c7aad7d7d9d5cb04fd6c22c406048ba5320b4a795829ca6e8875",
+      "task_id": "ae9545015fce60a1"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "77c2f4fc014cb350aaad42b407530911298efbcecbeb48971d31ed5f4bc6886d",
+      "input": "inputs/9c579989cdf6ed07.npz",
+      "input_sha256": "0685b00c018bc02205d5d2825d0a58bc9e5f8fa4a1578010e7a0129c6abb7b36",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/9c579989cdf6ed07.npz",
+      "source_sha256": "3676d5af0f68cd78d0619bb78f94c6bdea34ace678880c79a4bfaa1a4988a81e",
+      "task_id": "9c579989cdf6ed07"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "1099583f52245b3bb0755aab71375cfa718d77a008562fd2cd74249a7e3f9203",
+      "input": "inputs/f94fd7665f97c03d.npz",
+      "input_sha256": "2119c52981b921ab1c8889c20a5cd77108d05fe165cd2289de413c62ad4d7b80",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/f94fd7665f97c03d.npz",
+      "source_sha256": "94f5f01e13cc176c605e06fc0234ec0feee632d2c1a3a13e1bd1535e8545df87",
+      "task_id": "f94fd7665f97c03d"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "8786142d0dd31b28a244e8eb896f8e47322c5fb12f3ef2ceba6d65f6306439df",
+      "input": "inputs/5d0272a538efea0a.npz",
+      "input_sha256": "e186f555a87df23c8779e778e054fae6c78226a6da8147fcfd05b564204d45b1",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/5d0272a538efea0a.npz",
+      "source_sha256": "1326d43f48e4c93f7536b9460a8187508dcf81c8c5d186b68cb46e99334372fc",
+      "task_id": "5d0272a538efea0a"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "ffa0ef422c2d9898e7399ae4c8f8cb082abb44b551c89ae7bb42f7279cff3a21",
+      "input": "inputs/3332de3e826c1cd1.npz",
+      "input_sha256": "0298969c4696b8076bc2304dbafa48efd231d2298411ede140f0af3e4f7ef19c",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/3332de3e826c1cd1.npz",
+      "source_sha256": "33d26f93a827a2d227174d867205eb0cad3e2dddb1f2cc3c525a151e280d32eb",
+      "task_id": "3332de3e826c1cd1"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "691ee7a9bcc78112d43136588ddf9783c2320dfc33f1e48a92e7f44182acbb5e",
+      "input": "inputs/86f67f9fbc5bc161.npz",
+      "input_sha256": "54acec298c88c1af1666ede7dde202b30138a12bb2daf4932511b850a3cb881a",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/86f67f9fbc5bc161.npz",
+      "source_sha256": "77c010905506d84112caaf12dab55d01473798ed2a427f83d83f838dd047e970",
+      "task_id": "86f67f9fbc5bc161"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "8aecac657569e4e2bbd09b9bf2b2f83a2b75fdf7c49e37e519417dbdbc279555",
+      "input": "inputs/49d307dbe0d0d37c.npz",
+      "input_sha256": "45b90645213197a44067346dc8f9e8c012c870b68208761c600154f8032980bc",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/49d307dbe0d0d37c.npz",
+      "source_sha256": "17072242c31a40a9eb3dedc40c0c6a9bc533e1d9e99b0e8ee63e90acbaee876d",
+      "task_id": "49d307dbe0d0d37c"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "7fd9383a94e2c8c91e6fdf72b4d91b471b2d3660cd6ce7143b36af681f9edf32",
+      "input": "inputs/a1e56a90d36db15c.npz",
+      "input_sha256": "a458dfaad4764468de1e153b165b36d687e714197dd1d9cc35cfc507fcff13f0",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/a1e56a90d36db15c.npz",
+      "source_sha256": "76a26d59d4d572389283370de4d501f33d5c4f2afa04839b298e9eba039098ee",
+      "task_id": "a1e56a90d36db15c"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "5d5c6f2e7695701b2443a9b5f28d43a2c0a3838f2549f1b4fae6aafa42b983ae",
+      "input": "inputs/f3652af632d5c92a.npz",
+      "input_sha256": "360ae5b0b260633b5274902109de7d4cce83379f2c1117bb3770bd9d8ee3132c",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/f3652af632d5c92a.npz",
+      "source_sha256": "5099e38dc77da807613bbf2b1e5aa5655e074508eebcb3c6fb0ab1579e8f07a0",
+      "task_id": "f3652af632d5c92a"
+    },
+    {
+      "cached_witness_c_star": 0.0,
+      "geometry_hash": "681e234cb6db9c931d1be4787de3b744216996bd166f9c8783e8c7c7af044c06",
+      "input": "inputs/714c13f9da09b651.npz",
+      "input_sha256": "8a60cea2a50240cc230411d773ec01f1149ebcc46126ca675c1bd695488e53c3",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/714c13f9da09b651.npz",
+      "source_sha256": "47f6d74127f941fd7928a78d5c24b8bb008bad33127f7b494a3fe8ff2b043b5a",
+      "task_id": "714c13f9da09b651"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "d0ee464c1a0831a6d082a2ef6ef80a65dcbd83b6ac245ab39d26777dcbc1032e",
+      "input": "inputs/040dad17dca557e5.npz",
+      "input_sha256": "93f8314234c2c55f833874f4ed5f9b3215d91d5d604a03ccb218596884686731",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/040dad17dca557e5.npz",
+      "source_sha256": "de3b73277f583f928bbbe1b6d0d2cd71e90bb2541c735fd5dec28d132377d28f",
+      "task_id": "040dad17dca557e5"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "2d8f5dfc7cc17d60b178524e2f9911f594952d86a6fc61e8ac16fb50787f213a",
+      "input": "inputs/63acb60968a116db.npz",
+      "input_sha256": "a42bf7537288ca3d43809bbd333556b77bb7b38fc5be9d50d623c151b2b776e1",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/63acb60968a116db.npz",
+      "source_sha256": "e9945e4fcbfd4b853deb5f7c70fa5a694e537c2fd45e28c85cf603e8c116fdd2",
+      "task_id": "63acb60968a116db"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "0b6ef68b7f1bde69e2cf1c021c4f2ea7584641c9d59f21d996925aa00c73aa60",
+      "input": "inputs/cc411eba9aaf928f.npz",
+      "input_sha256": "1a56a5fc3893e22f51e4faf8e795aaa1c513d749c5ca2d5194aec37214abdf14",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/cc411eba9aaf928f.npz",
+      "source_sha256": "392c5cd025844e62fbb093301aa56b71a641ee01c56bc7e5cdfa080d4688d05e",
+      "task_id": "cc411eba9aaf928f"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "a5b601f28256e0b32161dd1cb3a28bb3fd4f71c1152ff2db097dd7314a3cb509",
+      "input": "inputs/ca2a8f301c51347f.npz",
+      "input_sha256": "45abdd54a1e16b94c16a8fde7696eab9daf931f557780b27067c6471c24b3450",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/ca2a8f301c51347f.npz",
+      "source_sha256": "d93bfc13a8a077ff1e588968788dd69407d781c97dfe320ba0c576c630bf0bb3",
+      "task_id": "ca2a8f301c51347f"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "1e8ce5d6bfa6b82cf0066831659b4418cf3022d6e6f9760ec560ca755a7ab4b7",
+      "input": "inputs/c8e54f42fa0a9c3f.npz",
+      "input_sha256": "05183932dd2c831afeac9e24527b1726b4fa9211287b083e4ef2c91e844ef4b2",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/c8e54f42fa0a9c3f.npz",
+      "source_sha256": "26aa67bebc8920d88130874eae2f3a4e23c34df30609e952ee41f34dc4f6cb3b",
+      "task_id": "c8e54f42fa0a9c3f"
+    },
+    {
+      "cached_witness_c_star": 2.0,
+      "geometry_hash": "a4ab9c441caa166334655f90bcfeae028c02ac428e46e3e598525f1f74068bc3",
+      "input": "inputs/fa2998734637b7c0.npz",
+      "input_sha256": "d81279ffed443d65722fc60c77aa4bd3e5ca273e595f6baba13b9ec2966fac31",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/fa2998734637b7c0.npz",
+      "source_sha256": "03ad624c09a18aa4c1d241a3b1df088ad4ea13749588f6b0a54df04bca70b804",
+      "task_id": "fa2998734637b7c0"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "13588a26ac9fdfb32dcf58a3514bfa4ebfa68f445da03314ead56475db2ca5a1",
+      "input": "inputs/a79492b946df03dc.npz",
+      "input_sha256": "50579d0201be9ec00327222bcdc19ff1db5848aa3e6bcf171d269fea017dd93c",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/a79492b946df03dc.npz",
+      "source_sha256": "2cf0ac06d6fd6f58f1c6f043e5fb297852328da2715092dc4334f832a1a34e1d",
+      "task_id": "a79492b946df03dc"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "b695a7c9e5a8669430aece644bdffd8ff53a3f3f5f158cc0a01f53f73bbd45ba",
+      "input": "inputs/b4e973a69c9d20ff.npz",
+      "input_sha256": "6f2e3f13ab92a72ebceab4ac2aa6e8d7171b84699aecb157e37559a290b39433",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/b4e973a69c9d20ff.npz",
+      "source_sha256": "e7ca0e2207a54db67b2b55fed9572ccb26e77ebd5c18fe04f58e87dfa7758beb",
+      "task_id": "b4e973a69c9d20ff"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "143b0e01a0818b2c278453f7e20a9943fdf19624b81a8732e29c036cba26bd93",
+      "input": "inputs/76fd806fdd3c85df.npz",
+      "input_sha256": "4faf487b7ad5e52229b16391d16ec2754cff487202d4f242a08633e0b7025dcd",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/76fd806fdd3c85df.npz",
+      "source_sha256": "4995cea5531e29b804a3f1b4c3ee4206beab2ce736a3f393adb6e86110e88c84",
+      "task_id": "76fd806fdd3c85df"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "da6b1b0c92bad97eb67462ed49f2df9512b97d4caf331b6a949aba3852c02f89",
+      "input": "inputs/ac2fa28838a7c4c2.npz",
+      "input_sha256": "b6e7ed87335fbc67930441e16180c7ec50000b67515cbf21d22ea359fc11ab51",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/ac2fa28838a7c4c2.npz",
+      "source_sha256": "f52241b31da3b6d7ab4eea05ca73ec8a31c2e4d62be888cd9dc61234f8804e20",
+      "task_id": "ac2fa28838a7c4c2"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "ab66e05728fabef714b7b6eaf0a8c2e42d367fb77939c44bd2faa0a7d91cb7ad",
+      "input": "inputs/35a05401de75abf2.npz",
+      "input_sha256": "acbeab1c326c6f25a87118184e863a15b459397b184882bd9cb26ef5f49779c8",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/35a05401de75abf2.npz",
+      "source_sha256": "89837fd3fd3e58678a29133c2625f99715dc1a73c144e40d90061f54dec3477f",
+      "task_id": "35a05401de75abf2"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "c299ad0fcaaf01ff9fe2a3db62a36c35c45861b9e4b8cc2bcccf7a0018f8e442",
+      "input": "inputs/f0a1fb0ed7df06f9.npz",
+      "input_sha256": "efeb83f71bd37879ba831ee7d57348d0a95229141739ec957a56e4f3cabc4582",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/f0a1fb0ed7df06f9.npz",
+      "source_sha256": "392c00adce5419dc2ab1ff3b76e539409ae0861daedaeb92baca86e38df5b935",
+      "task_id": "f0a1fb0ed7df06f9"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "b4fafb54cda63ab94c25477b50c04c17c94d4c8046a062ccdc3614daef673d12",
+      "input": "inputs/50fc26d08aa4ecb3.npz",
+      "input_sha256": "2991e57317161ddd6b2e6710860d5af740a6fbcbd27ebec4007732b457fbd311",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/50fc26d08aa4ecb3.npz",
+      "source_sha256": "5eb4c1199286e4cf0c2b7c745d3f9357c2b195be6ead83000c96c9d333e6ca54",
+      "task_id": "50fc26d08aa4ecb3"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "a16a4bbd1db9d296c65237f5740f36cf84787f1c87fd0ed067f11b31c3351bc5",
+      "input": "inputs/413e911e3d939ab3.npz",
+      "input_sha256": "ca4065a3906c8b26415047ef6ae8fdc78f41a7a74cfdae48ed0d43461fcc864c",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/413e911e3d939ab3.npz",
+      "source_sha256": "fd2dac543bc19d1c3092b26bac6f26ae2263c481069fccdc3d3c8fac5493753f",
+      "task_id": "413e911e3d939ab3"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "b07157235f8ce4ce08b26089dc94deef4985e50ca7c00a098a114e1dddc74182",
+      "input": "inputs/aafd06e2e5766e0f.npz",
+      "input_sha256": "e86d6908fa7ef7add6ecd2b90ba715d4c615fddf1cfaa2fb07f2337110967d43",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/aafd06e2e5766e0f.npz",
+      "source_sha256": "b694594b87a9726c6a09abee704cb3c3b530e5f6eb92475d31939e78eb2b8f12",
+      "task_id": "aafd06e2e5766e0f"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "8b7199ea2ff57165652e26a8f5195ff873e9b0f7bd84dba87564b45f46102cd1",
+      "input": "inputs/5f1d8e0155f4ff81.npz",
+      "input_sha256": "a29dca9da6f24cbb852fa61ddbc70fff9e9a363a4be9989daafa818f1feb448a",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/5f1d8e0155f4ff81.npz",
+      "source_sha256": "9512e78b42225e1ce0610b4112d8adaa66e9f80ad1d6803114e1dd4c98febb47",
+      "task_id": "5f1d8e0155f4ff81"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "0faaa898b642b395780caea9403e404a37306585757b2fd55bce1236a8584681",
+      "input": "inputs/dfef823e8862a96b.npz",
+      "input_sha256": "7a9019ed51ae25c65e7789768d0b6e05f15b342b82412e876976d64ed94aa98a",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/dfef823e8862a96b.npz",
+      "source_sha256": "ec89aac57bfad5a5b11c8071d5c997714ee4807603b8b2f429a5a668b66eb9f5",
+      "task_id": "dfef823e8862a96b"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "f81fe854ce12a373bf6cfc86df9b1033d15f6fc7ff0c1f984f72ad58d73792ac",
+      "input": "inputs/0096ae2fba71b63d.npz",
+      "input_sha256": "7e8f1e11f27e72ad7221684cfc81a9d666dcffa69f3b609938bd9d0bf309f149",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/0096ae2fba71b63d.npz",
+      "source_sha256": "cf269684bcd8557f7ac16bbe0367179601f9dae589cb4cbb1faf10d9679357a6",
+      "task_id": "0096ae2fba71b63d"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "20c781494f0b6ae604c06c7ec89ad07523750faff7318a5cd36ed8c29bef4a25",
+      "input": "inputs/1e909e9b9f0d20b0.npz",
+      "input_sha256": "5dc423671de47481c10136effb9d3a4a80f94bfad5dff804ffc561ebc6b6e1cc",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/1e909e9b9f0d20b0.npz",
+      "source_sha256": "d9f0817c4d741fc6760f6dbea88b69a16196a0f1d11dae8a7c1f7b0f63b8cf47",
+      "task_id": "1e909e9b9f0d20b0"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "e0d36c5a358cf36c53f1ce6f9259f25e8791dd38c46623e1a9513af1b987bae7",
+      "input": "inputs/846f22e308e33729.npz",
+      "input_sha256": "676f13015323d7831e9f96899b860b2bc4eb82caca8416a5bfcc00a53136d8bb",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/846f22e308e33729.npz",
+      "source_sha256": "f4a0ffa20c04aa594641fb826ed14fe90e1366c1f91a5f14454a334d34574e64",
+      "task_id": "846f22e308e33729"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "abc9bfde733a7355e8d1e70bb7cff902e94a78f6c15a9a75f7b4c6c583dac19a",
+      "input": "inputs/0dc09f72b844a585.npz",
+      "input_sha256": "8892a1de802c1e62170f0e6faa0c3173182542888c3274fd72e0c00b87bd8edc",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/0dc09f72b844a585.npz",
+      "source_sha256": "78d15bdcd414e2aa6d56f74009ae0851d2811c1c0d89213e74a8e4609e459047",
+      "task_id": "0dc09f72b844a585"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "ae4a56999bcc111649a694e95240e008d58ed267dafea70a3d54ff59c7f9c3bf",
+      "input": "inputs/ac37c97f3bbd4ab6.npz",
+      "input_sha256": "981bd7d96fa32f5c47ca910ce7b351acd4fb0c4fe9e5cb75251712cf1da2a3e7",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/ac37c97f3bbd4ab6.npz",
+      "source_sha256": "3dde954c8275918355204d4e30de4c2f10a362405563ae1bbecefc31f98b7aed",
+      "task_id": "ac37c97f3bbd4ab6"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "709dc8aafc7d5341f1e416cd5a59f2dcc63d27adbae9bd761fbc54d43fae082e",
+      "input": "inputs/075977fcb967a46d.npz",
+      "input_sha256": "a619125116331b327891661decf5cc2315f6e3655196826ce8b4cf90fe0c5873",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/075977fcb967a46d.npz",
+      "source_sha256": "a6e1d9dbd51a9d1da871cfcf93a4eb32d7037e0beb5e4f35f7963a33c9d1c537",
+      "task_id": "075977fcb967a46d"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "6240c305b79d6d4a6c0b23fe91df603a311f9048de7b9b66c57b4e569c6166f7",
+      "input": "inputs/45a4041632d34e0a.npz",
+      "input_sha256": "8baa47cd0af64d08cb417da347ab68a308029822166048ce6ce9dc547786d314",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/45a4041632d34e0a.npz",
+      "source_sha256": "0c4e3a0bcf3b8e82075d47a8d898fd37275e4fce782fdb711302de0a87fe64b9",
+      "task_id": "45a4041632d34e0a"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "d7d2067648caf7aab483a45382017538834f6c359bcbd0e16e338008360dd4bf",
+      "input": "inputs/8586aec14d14d90c.npz",
+      "input_sha256": "816a0a16349d93a9d47d4efe3bf76fabe0747d7cf599671012389bbee2b840a1",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/8586aec14d14d90c.npz",
+      "source_sha256": "7edd0a48b332cf5025b3f6aeb98c9d8198a8388b8bd5f6f7258bc3f4d7c0c7f5",
+      "task_id": "8586aec14d14d90c"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "5cb08f9a640f880a5e48c3922a580529e90cde012cbde2e47e0b80d231e35429",
+      "input": "inputs/c64f9569fd6775e0.npz",
+      "input_sha256": "6e56bdc9f6f9fc1478b56e657ec814a3b78323485abe4528e0c8c10da4df49da",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/c64f9569fd6775e0.npz",
+      "source_sha256": "f53d1488c928ee63ece42d16dc9cc9577671012bb0e72c5d3ffb94ec4c60ccea",
+      "task_id": "c64f9569fd6775e0"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "f164016f75895e927ce67ed91d24362634f6f50af158500309bca598e69aea8a",
+      "input": "inputs/1510c3c008116814.npz",
+      "input_sha256": "8ee70f394b029f10874c40e656d379262f65df05abc70f678a16759e33b74f8d",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/1510c3c008116814.npz",
+      "source_sha256": "4c559523590e5d0f630eeec3351dbe74f80e00a84640cbba4dfc9c62a6789289",
+      "task_id": "1510c3c008116814"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "3d40097707a7e2a9f203874d097fa156030b580203cabd5d64fd9477ada6c8c8",
+      "input": "inputs/6e2ed49c968962f0.npz",
+      "input_sha256": "bb0b24db1552359ce54017427419f50e574f55ebbc95643d01fa2b134cb00025",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/6e2ed49c968962f0.npz",
+      "source_sha256": "b68106741d55c6fcead3da05964da5b575f751c3e92219dd9dd6e807da0d3120",
+      "task_id": "6e2ed49c968962f0"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "0bf2a90a73b87b1748a2b42fb539e48fce8e06ae7d1a63059c4d2d5f3b13de15",
+      "input": "inputs/332c3a3dbaaf21b8.npz",
+      "input_sha256": "646bb98eb571b303f944cea99b30f807f46bf16d733e10f209f6963aadac342e",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/332c3a3dbaaf21b8.npz",
+      "source_sha256": "667fe416a5a65feea6cc5eb0543da8a084c56d641346f5de62738b13cdf2763f",
+      "task_id": "332c3a3dbaaf21b8"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "d91dace66ec99ed8f0f2f3a2941a953923198973698ec280e8c80a1425602a5e",
+      "input": "inputs/a1e94a8d9f22ba76.npz",
+      "input_sha256": "6598c913b4e62dda3b00e4a4dfbca2e333912087060e24b8395533f9caaac131",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/a1e94a8d9f22ba76.npz",
+      "source_sha256": "e4e4793ff711ed3fe4fac411271db5e1b8e3ca19bfa9d09b90bbd89f860f3b13",
+      "task_id": "a1e94a8d9f22ba76"
+    },
+    {
+      "cached_witness_c_star": 2.0,
+      "geometry_hash": "fe32d945ce81ee3c2688eb7f5306ed32665416320f53e85d32179061fbacd047",
+      "input": "inputs/f592ad33b5e004b7.npz",
+      "input_sha256": "0acd28c9577abcb1be445f3d81b76531eac034e59170c5a453e11763a35d26b9",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/f592ad33b5e004b7.npz",
+      "source_sha256": "72ffd55d3d35f0761c0457d83dd8030441776ffaa0bb5f7edc05301afd47221c",
+      "task_id": "f592ad33b5e004b7"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "925e3e615a0d39c423c496b3b95706f332375033e3c9bca3f6b4bc009797ac6d",
+      "input": "inputs/24dac57a21d10ff2.npz",
+      "input_sha256": "325edc3ba19eab7aa55f91ce4136b0ec0d057eda19256f15255c07993ad7df96",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/24dac57a21d10ff2.npz",
+      "source_sha256": "282c3fe72d998129795d9df13543879d16a656d5551ec8ca3a34cd62c4a050ad",
+      "task_id": "24dac57a21d10ff2"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "79f8b0edb0b4e399700c51884d7f378fbe289abba92761d5155502bdb9a9d080",
+      "input": "inputs/b64c65d96b57b547.npz",
+      "input_sha256": "a49b3c5da71dcc05036798359bca5fd1823df5321fa11e0d5a2073d4cd6b5762",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/b64c65d96b57b547.npz",
+      "source_sha256": "ffb6c582fb47aa68ddf56bdc8627422be5bb62e7c1c38e0f988e03d1e8a77a01",
+      "task_id": "b64c65d96b57b547"
+    },
+    {
+      "cached_witness_c_star": 2.0,
+      "geometry_hash": "d2e96aabcb8c5d9b7432916c46e0abf7e6f8f45ffb06803df0403ac7d8260e04",
+      "input": "inputs/6f7bfa663df58dd4.npz",
+      "input_sha256": "1f716c82e5dfbab541dbb2026b1c943ef463a46552b1b0002e360d921245e194",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/6f7bfa663df58dd4.npz",
+      "source_sha256": "7af3a1cf6cf9416fe632ee0e42e72bd1fc65e1398e01ee17f04a74cbae8372e4",
+      "task_id": "6f7bfa663df58dd4"
+    },
+    {
+      "cached_witness_c_star": 2.0,
+      "geometry_hash": "d2fbdcc358ab0f73f1a2a3ca2a3a3844c79e619e7b7045f94685712d1ef87234",
+      "input": "inputs/440ec90f1dab32d4.npz",
+      "input_sha256": "6969c143a56f586c4cb0150771de94055eef11c668cf325773bd0fd7e05dffd1",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/440ec90f1dab32d4.npz",
+      "source_sha256": "8533324d642c097390c5f59c2d05e218db0b9b53e646eaeed04f03b9ee2efdd7",
+      "task_id": "440ec90f1dab32d4"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "2b49ca98092a7ebb74ef59f8b27b6c42bcb5b8cfbbc0de9ef540a7badc5ca0d0",
+      "input": "inputs/1c6e11d4d754008f.npz",
+      "input_sha256": "35e43f44c74767882ffe8900474cf7311cefaae5a251bb54c94a183f1726790e",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/1c6e11d4d754008f.npz",
+      "source_sha256": "b0612d8555c2679629c77ff3b9d5c394779633577ff1b83d37b98c7810fd5e29",
+      "task_id": "1c6e11d4d754008f"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "cdc5eb05f828eff8d13d21ae529b2f98a56e759050aea9362109351ce85f9cae",
+      "input": "inputs/f7cfc7a908ede7ff.npz",
+      "input_sha256": "cd1b6fb4a8308f21a219f4410e977daceb2766aa6f45fd490383c7b1a68e805f",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/f7cfc7a908ede7ff.npz",
+      "source_sha256": "de2f1abfeb0863b30743f1561fe8854ea872a68ea9dc9cb75885f20144cf316b",
+      "task_id": "f7cfc7a908ede7ff"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "fb588c15f9a04faea825cf8fe0d4da1d1b9b6b2f43aba53495e082cf2243bdf6",
+      "input": "inputs/a6115a9e150dd065.npz",
+      "input_sha256": "7c2ba75d1f124239d997e6c1002ac51ab5446a7a79e542e3261ef4267bf09259",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/a6115a9e150dd065.npz",
+      "source_sha256": "dbd017b10380eb520f8eb2465af1cbabfe450588ac0054c1ca8fbf88feb4e475",
+      "task_id": "a6115a9e150dd065"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "2f18ec1b677e3d255eb748a5bef6d508fe1e37a339d0752f17f1cd41e1bc3234",
+      "input": "inputs/f077504253fe1d03.npz",
+      "input_sha256": "166c85e34801bf81afba31014aeb6d5c55f51b9bb55af479eebc361d00dad179",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/f077504253fe1d03.npz",
+      "source_sha256": "22f414918b750306c09ef8efedc6a05fbd05e99cc41f6517ae141b9b91a51a71",
+      "task_id": "f077504253fe1d03"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "85b294adbb9abf07694db9fad840c4f8c02cb09a9c0cf4f6403ba48484d70234",
+      "input": "inputs/bbba652fae89659d.npz",
+      "input_sha256": "7b23f87128adcc7782caf6437fc40b8a2e1b08568365431a071e1910b287f078",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/bbba652fae89659d.npz",
+      "source_sha256": "9f9713cf96f727a115ed5d10ba8d415adaa7135fadd6106ab947322afe9017e2",
+      "task_id": "bbba652fae89659d"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "d0954471c84f85319c42858cab4bbb40959d4a18892b280294a8ebe114c6bf6d",
+      "input": "inputs/af994bf4851d7ee7.npz",
+      "input_sha256": "52cdb4999f200f6e312b19f08321e43a902b227e9167d634d104159a747689b2",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/af994bf4851d7ee7.npz",
+      "source_sha256": "3eb07e7984d8a20ad3048fbd757afd7d3fb7b877fda863eacdc87aea8f888174",
+      "task_id": "af994bf4851d7ee7"
+    },
+    {
+      "cached_witness_c_star": 2.0,
+      "geometry_hash": "91668c8a4dcbc1b3a79b2866497d9b19b492fec06ae22d6dc71b511f090de808",
+      "input": "inputs/bcafa2484242389b.npz",
+      "input_sha256": "3ced8cf3306676acc3210638399b1ac594d7c791aa0a3eee3370116fdcb8b3cc",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/bcafa2484242389b.npz",
+      "source_sha256": "46d72a364696bafc9f3f986bb1d8103231e8404a6cd52c1b87f3986f433d4cd2",
+      "task_id": "bcafa2484242389b"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "2ba6d5fa1b6c2b0b8d8fb108cae89dad1b5ed228a66544fae2b830e53e758833",
+      "input": "inputs/ebe4562774c9b386.npz",
+      "input_sha256": "b33ac35e64a8928190873b6f0846a5ad0e9bf944e0335a637b457ca732c55ba3",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/ebe4562774c9b386.npz",
+      "source_sha256": "d90a05902d6a7831b2def1d98b821fb6eee3e07dcd8e3d46912b863e551a818c",
+      "task_id": "ebe4562774c9b386"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "3ed8f46ec0876845b4d235a273d39cf9b59d8255919152a7bb750991a6e3bd42",
+      "input": "inputs/92b57f9befbbbc5a.npz",
+      "input_sha256": "565d90211468091cae6b092588302111c80a578f448cb6a0cb9787ff505c336a",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/92b57f9befbbbc5a.npz",
+      "source_sha256": "829782829b1e29cb6fc49b21e75b9f74f33e181db0a010e340fc3352224c0e4f",
+      "task_id": "92b57f9befbbbc5a"
+    },
+    {
+      "cached_witness_c_star": 2.0,
+      "geometry_hash": "1a71966aa7b657af9b72b7dfe1f5b6a9554a8f85dfca2caaba1c2509bef7a7b6",
+      "input": "inputs/bf652420aebe0ed1.npz",
+      "input_sha256": "8d2670de971bdb62662da69355b9e6784cebef9936edc0232ae2c1ceff7179bb",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/bf652420aebe0ed1.npz",
+      "source_sha256": "cccd25e664a4c5c4f1fa5261daba270a3704a8ce01a21ce2584b588367ef3212",
+      "task_id": "bf652420aebe0ed1"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "9df7877165a5bdb1698215ef4639fdeb4acac4294a8bd5b635b08d46c46877e1",
+      "input": "inputs/1521a3d37207a327.npz",
+      "input_sha256": "6e0c4ec154a64d0731ededa7ebfa41133896b703b0e5c4bb6a6739f8f6999cb4",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/1521a3d37207a327.npz",
+      "source_sha256": "0c58040105b4bccf2ab55575bbba2e17419d38f65f3cb205278ad051ff6ec7c6",
+      "task_id": "1521a3d37207a327"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "0eb6ce78de8ad46afdddd2ce67b7382ba959e754e70793ce40e2d2fbd2bfc92b",
+      "input": "inputs/186d838371a65d7f.npz",
+      "input_sha256": "2c9d1fcb8ef2fb676b0b409ef6c84c92cb83f341f1c2c116fab1b50f7f5d30c0",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/186d838371a65d7f.npz",
+      "source_sha256": "8f81ccfe56cd8fce8a149a5c3ff1103cf5088b5ec568dfaa33c6a038a2f96fd8",
+      "task_id": "186d838371a65d7f"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "c4eb73e72714b2e58099cbef26ae3efd68e50525aafe59c849261b832d3610c7",
+      "input": "inputs/e6d715981df893fc.npz",
+      "input_sha256": "1fa5d697fd6c31562b13059e1217889ab79d53e6a2bd850d925cd5918e0ab339",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/e6d715981df893fc.npz",
+      "source_sha256": "08bce087e6166ccf55bac02f4bf20d58a8206b56e30dd351e6b5015c33c1dad1",
+      "task_id": "e6d715981df893fc"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "51a5d2f40eecfc46e3a1505d62d3d308b44b1f29bf459974a66ecb54707e7533",
+      "input": "inputs/1b8dcc902769f655.npz",
+      "input_sha256": "bbaad2bcc614adb5433dd6b9d2d8ada27b95f8efcb443486a0785df613895c8c",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/1b8dcc902769f655.npz",
+      "source_sha256": "a120209633878cd05af37bc1c593f135e98ef7d1ee1399197bf82732b38e3a17",
+      "task_id": "1b8dcc902769f655"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "d3e0aef474cd670c0de06e67bb80e4e829e40c8659ed8e09635801260fcd2f60",
+      "input": "inputs/ed30c83078d90b52.npz",
+      "input_sha256": "cc0eb0b282a0a14ae7a4e8c925da97a322acb7386fec59ffe99b6c8bf87a8e6d",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/ed30c83078d90b52.npz",
+      "source_sha256": "a1ca7d51bd92012a6003c525f701fecad4b6479354aa85630a20d3d41aaf8d05",
+      "task_id": "ed30c83078d90b52"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "2f422dd3e4c03bd6228bf9105fb0cf10b2604f911014c14a822e1ba94f2f0eaa",
+      "input": "inputs/642aec4a4e5f6ea9.npz",
+      "input_sha256": "f5e997f7b33da0468693fb8d152e5cb87b81f3f9aa62efa12c8c43aa96a2c4ba",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/642aec4a4e5f6ea9.npz",
+      "source_sha256": "d7069896fee5af1890b894cffc56a101ca5b83997637715a90347381528bfc09",
+      "task_id": "642aec4a4e5f6ea9"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "784a66decf59f64e432f667526ab5cadc327a9e7c8ee81fa35d6bd56f63da553",
+      "input": "inputs/f71a3a8996769301.npz",
+      "input_sha256": "ab501e8a371ee5e1ab7feb9da75b330686c28ec744569467397df78b6a2b2b5e",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/f71a3a8996769301.npz",
+      "source_sha256": "b65fd6ad424c907dbc6f93f5f90dc8c383678dc3d18b195a832fa45719986c41",
+      "task_id": "f71a3a8996769301"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "393ef3328bf3cc5a6f15bbd93873ec7a3e042a56c3065793dade51b3e1c854af",
+      "input": "inputs/82253c2096952b11.npz",
+      "input_sha256": "ca70f8e7a6464ef0843ced9d778857e0cda43c8594f7e35f199c718e617db283",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/82253c2096952b11.npz",
+      "source_sha256": "b4b92bc49a76079eac30ef7f2f529c8472b68ca847115d38e5cfcbd3e2998eb3",
+      "task_id": "82253c2096952b11"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "f5b14df3213701e2efcb179bf29fc1691db95614dc8139f2b620783f6c8a1630",
+      "input": "inputs/607a6b7d4be2fe43.npz",
+      "input_sha256": "8a14d0ae4eaf62ebf4a91715a7b542cd0c964302741424aa1c5ede67e75ea1f1",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/607a6b7d4be2fe43.npz",
+      "source_sha256": "da2a5f4909ec44757a404c466fc918fa6dd404d44f65ae40e189136a13523396",
+      "task_id": "607a6b7d4be2fe43"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "9a968eb7472d8301e0efc45b1dcb08cbc37ecb2e555227cc13cab8dcd65f51d6",
+      "input": "inputs/f93883b49ee40def.npz",
+      "input_sha256": "ef6ed857bddcc16bae34a87b534631443e7b46edf3b5b68a602680e1b3ab4172",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/f93883b49ee40def.npz",
+      "source_sha256": "503ba88e76844ec00e835388a0817a5bdf000bc041b9ea0aec68151a78d3e811",
+      "task_id": "f93883b49ee40def"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "609408a14bff9310e40e87adeba8df96351f8b8cbc85d4f5cb12189950b47e33",
+      "input": "inputs/dc55a989881499e1.npz",
+      "input_sha256": "33a1d3e0a48db7b5b0d4d8aba06e1ef305369481d560a72e02f3a7b2602f8943",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/dc55a989881499e1.npz",
+      "source_sha256": "6ad214b3863e00c54734fd1c61d9152731c3caf56c8ecfe901a42fcf76598ebf",
+      "task_id": "dc55a989881499e1"
+    },
+    {
+      "cached_witness_c_star": 2.0,
+      "geometry_hash": "08eae7a88699f84dea740c34abde164b3a69907665aa173ca31ae73c3a4ceabb",
+      "input": "inputs/7e7a66ce8d717876.npz",
+      "input_sha256": "a46287db5bcb49cedf4ac7b3235912ff238a7819a690303d218a91f4d3e7b683",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/7e7a66ce8d717876.npz",
+      "source_sha256": "ddfe37eecc323be4d1a6cf4853f2183ad0e7f54aab9d951957a33d2069800b59",
+      "task_id": "7e7a66ce8d717876"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "3933f65b33dcc02a5f94418d0c7c13aa173bc6f83ce7987b2bab0b4b0cf1d1b6",
+      "input": "inputs/4a5869108fb7a1e9.npz",
+      "input_sha256": "6f62128c44bd723cc627bc9054f63e035b0514034dbb3c77821831ddda62a005",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/4a5869108fb7a1e9.npz",
+      "source_sha256": "9663ef9649eda7010b2010bde1aee5644f4922b20c841d0d8348125aae7e0408",
+      "task_id": "4a5869108fb7a1e9"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "71eded94f432f7e776084c3e2cb6e19d7fca8361e0fcd10681590ef477024efb",
+      "input": "inputs/cddf7d70073d7a48.npz",
+      "input_sha256": "9b049b839c157420cda0437d104358cd6c644e363aabcd40a52320469bb7edef",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/cddf7d70073d7a48.npz",
+      "source_sha256": "a2f628bc6b9c48f0ca63fbbe6ca95de1a267d392b3fe6bdfecdd5fbe8371dcf5",
+      "task_id": "cddf7d70073d7a48"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "fe1dd86ac454aebeaa1a9c02264f1a8044890e894bf6f7fc6badcde299967b11",
+      "input": "inputs/be389892e55f5e20.npz",
+      "input_sha256": "7b8e52d0f9da3ed62c7e0c2fafd50d4046616d49d48646abc505fca5dfcf726f",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/be389892e55f5e20.npz",
+      "source_sha256": "2d37a875b8f3d30fc454eaa3c50e27f6361aaf7d4ab64596c2bdf201dd1c2ebb",
+      "task_id": "be389892e55f5e20"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "bddff8bc0485001080d0d50c467346e810e4a9645fbaf891238a84d247c22989",
+      "input": "inputs/13bcb742aa7b4094.npz",
+      "input_sha256": "4ada8a5d3f77cc315347f7118bdbafa0984c1b82f998714b3b1d6e5afdbe918b",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/13bcb742aa7b4094.npz",
+      "source_sha256": "b17a0fd0ce2377f066539cc3dc2663f20e120293faba4db0972e42ca267aa137",
+      "task_id": "13bcb742aa7b4094"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "242f537a51d3162da607d1a9b88e38951c5e0310e8f095026bd6cc5b90dc9444",
+      "input": "inputs/02283d1c26352790.npz",
+      "input_sha256": "2cf433daf412222d824d277d81c5acf3c8e63170e26c467ea6502f988ae9ece8",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/02283d1c26352790.npz",
+      "source_sha256": "c2aa927a436ca95777e1bcf9b597446694baccf786255cf8f259475fe13dcd13",
+      "task_id": "02283d1c26352790"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "be6dbdc7fc4016eb1e7cc820a4078859ddcec1d569d54927e6cb1c79cca5bf4f",
+      "input": "inputs/1d6f5d7800199b05.npz",
+      "input_sha256": "606de756b5ab81b2d044ae4ddec8c59de8e314744299b4b389f5dac8b49e629a",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/1d6f5d7800199b05.npz",
+      "source_sha256": "0249e1a432fbe74ef3fb835f71a902b82ddc50a6f8b52752d1f47573aaef9297",
+      "task_id": "1d6f5d7800199b05"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "e5627ed58c282c7e8c14d7eedc946322b43ff6a91b3b8e34e1571a235f10bafb",
+      "input": "inputs/6c9de4220962726d.npz",
+      "input_sha256": "231c2ab6ddbe5225e3be2a14e1cc1586db95a2664362497d621f7d6103320bb1",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/6c9de4220962726d.npz",
+      "source_sha256": "c6ace41bf2055de849ddf2bc37d39a47046af207ef97766b3555a0db1b0c386b",
+      "task_id": "6c9de4220962726d"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "28c0519748d84d123caedf089e559684bc96548b45015d8887d7472c38bd556b",
+      "input": "inputs/85b5c6a33963e98b.npz",
+      "input_sha256": "c903062cba1259dcb3cb1a1f0242072f8a85d51a217b2053ce3fbd5de3675495",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/85b5c6a33963e98b.npz",
+      "source_sha256": "00d81b68ff8e27a6e8a0e3f903dd725b8428c19e6b33fc2ca509d792ce99390d",
+      "task_id": "85b5c6a33963e98b"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "9dab1bd7fff9705e848fee563d19ced906f0a24b8a47d7e527cc36df0caabfcc",
+      "input": "inputs/d6a03d674d376b2f.npz",
+      "input_sha256": "cdca894fca0275e88de3a57994f1c1736021d105dfae2dc7e3ca4f9318a1fa9c",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/d6a03d674d376b2f.npz",
+      "source_sha256": "264075df10d8a5b7744a76c7ea560fdf8fcdd1e185f0ce5a5bf5ffe9b74cdaf0",
+      "task_id": "d6a03d674d376b2f"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "2a8c55836ed2d43c30a56f65615b176fd36625909b61324efcfcac8790d9fc53",
+      "input": "inputs/96290221524869d2.npz",
+      "input_sha256": "a7285f758e605c3de64ad9a88b21dab780598ebd24bc3edbb3210cc96943d789",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/96290221524869d2.npz",
+      "source_sha256": "508f10a0926117a2829ae6c8712c94aff27146f780e4b901cf778404122e2b48",
+      "task_id": "96290221524869d2"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "8456d38e656b167e345d960659c259cd0e829a8b9d23a4728ce5f9005d062afc",
+      "input": "inputs/48ab17d16dd7df1e.npz",
+      "input_sha256": "be7d1731ba7e97e371f5511f23be216b130b8ab56d0c07043e8932717b1dc3ee",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/48ab17d16dd7df1e.npz",
+      "source_sha256": "4c5f227f8deae318b3feba0b576f53f9f62273433e115070b39701fcaead858a",
+      "task_id": "48ab17d16dd7df1e"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "e85144af096578c8e5ae14061cbe6e6de672dfad744d68a259fa6a5ab160721c",
+      "input": "inputs/216709ebba137395.npz",
+      "input_sha256": "7893c907ffa0ce31fa4502d4305598f1b4e595cdf803afb866d4846564e95c42",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/216709ebba137395.npz",
+      "source_sha256": "f8db26043c6a31c9cfad83cf052397d75fed5882dac19333420f229f89065ce4",
+      "task_id": "216709ebba137395"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "e630911c3440a36ef5a09f358de233652cea1145c0b0c12d8d50d11d6bee6c4d",
+      "input": "inputs/c573108b77a07456.npz",
+      "input_sha256": "c42d6479a555327b39517d09b13a22c0a47c7758ba0cd64b26210986b840e263",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/c573108b77a07456.npz",
+      "source_sha256": "76b3cfd242600a0ccc08e88f6286d5e90674cf34a1d21f4402bb76cf119f7a69",
+      "task_id": "c573108b77a07456"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "7a824ce762f94f9cc104fcbca0dcc4ef48e5d1640d66e464cd505c9c0efa2264",
+      "input": "inputs/e995487015fe2e1e.npz",
+      "input_sha256": "dbfad6fe725ab063cc974163714bf705c0a502b3ac8515bb7fc87ab5cc6eab35",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/e995487015fe2e1e.npz",
+      "source_sha256": "27461966f190274aea04118339d98348b7e259034792222869fcc2d6fcf0d964",
+      "task_id": "e995487015fe2e1e"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "17d7efbfbacfcd723cc7b7e6c40b67e4d2d784d13b81f18fc86f54f5c4ad746b",
+      "input": "inputs/0384ede721c205bd.npz",
+      "input_sha256": "77a2abef57583cf7e735b5231db2b4259fc64da58b514f35770c6078a264ede0",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/0384ede721c205bd.npz",
+      "source_sha256": "281908bb74513c8ec297852d9e614a3c852d7c246b35d02d339fcc1f8dffec21",
+      "task_id": "0384ede721c205bd"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "c6181acf38130685e3de76b198597b332975e04e61da864deb2ef5ae94a52f6f",
+      "input": "inputs/24a053969951068a.npz",
+      "input_sha256": "4b5149b7795ae032b0d16aeacc52cc9009ca5300feb7249565e8e9d8a44c9f95",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/24a053969951068a.npz",
+      "source_sha256": "77b4d79ab0a5a46071f9d0a891731b0816a4fc50f72bf2d0bf5d0ba8f364a556",
+      "task_id": "24a053969951068a"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "9ba662f2089c55e8ea8f89d1980d22dc541c6a575d2d0b99d5ca67f45a05983d",
+      "input": "inputs/b548c46336569abb.npz",
+      "input_sha256": "1aba1900f3dde717a25bd001bd8ca8827977a4d6be4b5fd77edef59b6ef03e24",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/b548c46336569abb.npz",
+      "source_sha256": "39de2de58e52f93459028740293e25349f12c55b4db5c844db0bbfdc193e4a9a",
+      "task_id": "b548c46336569abb"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "1fc881156c47753ae45ee4e2604ac65e7b2bcd3ab757aefe878becf95754286d",
+      "input": "inputs/722a5b75ed90c762.npz",
+      "input_sha256": "988ff7e5278ff5732db4c8688e1eb00e852cd0d8fd8df4205b6dc88623569d20",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/722a5b75ed90c762.npz",
+      "source_sha256": "dc4c3857a609cf3866b5bbcac44c124a6bdf032928dec3e16fc5771694e32a3f",
+      "task_id": "722a5b75ed90c762"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "b09f2f96abb382b66fd050c020da2938d5362a69d755ef1583034af4d8ce3e10",
+      "input": "inputs/d4694acee5540feb.npz",
+      "input_sha256": "f7fb21024d81620bd0e01411f065af93d21abbae8ee6e13c43ade2c12da616e0",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/d4694acee5540feb.npz",
+      "source_sha256": "648a6df3cf131a3cc44c6141d753e8fb771e3a1e8437ac1cdecfc69e737b8151",
+      "task_id": "d4694acee5540feb"
+    },
+    {
+      "cached_witness_c_star": 2.0,
+      "geometry_hash": "418b7c56da9ed1ae45ac696f6815c8361da7ac887a96b42120fd92acd43aae63",
+      "input": "inputs/381210bf305ac6a1.npz",
+      "input_sha256": "9e20805142f9915f7b1406d51ad3f9e149acb84ba4f3b4709c813a45c8a63e3b",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/381210bf305ac6a1.npz",
+      "source_sha256": "120a49ec627b1c7a3a084b782e0b7506aea577ad141d93bbd7a554967a1902f3",
+      "task_id": "381210bf305ac6a1"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "ac2f8f2333f29560f29c04c14363220f0beb6bcce12c251e006f5c13a509ed6b",
+      "input": "inputs/6c417f31aa90adff.npz",
+      "input_sha256": "f5eb0788aedfa3579213f5fb3d48ca5e97c6d4a7c1dc3ea4b5ba669786d709ce",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/6c417f31aa90adff.npz",
+      "source_sha256": "274b4693e96bde9c5ac127b7c72298626520cfa40360b16db65c884c36086055",
+      "task_id": "6c417f31aa90adff"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "01d7444d474103ad50cd6680e7f728593096c35f605f03d331164daa888650d6",
+      "input": "inputs/74f39401f2b8f3d0.npz",
+      "input_sha256": "7f1d6b3c52d0d63365d6102375dc23fc600d9cf6a67733afd59be13159a05f82",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/74f39401f2b8f3d0.npz",
+      "source_sha256": "d868d51e235ea55f4af268f99b1440cb04a8c2fb1cb87e5371687c8ca53f6d7c",
+      "task_id": "74f39401f2b8f3d0"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "b1cad6c6855798b42c959b0324a58ea2131a6ce53c9fff04336749c43e4c5e30",
+      "input": "inputs/235b3b9fb2a19780.npz",
+      "input_sha256": "9084a01a01861c27e2176b1c4514d7ea2001e4ae265c0d69cbc2ec3da2cb5b28",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/235b3b9fb2a19780.npz",
+      "source_sha256": "bdb888d3c09b90ad09aa9388d3f9b560a34d440676938174ca4fe4a31995cc47",
+      "task_id": "235b3b9fb2a19780"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "1709af29b26a479a5ec423c2360bef331457b9124266b417f30f6f9b6fa25963",
+      "input": "inputs/b3ad336b93612656.npz",
+      "input_sha256": "f5565e5d841c9e6e74f9f2ef50a94b1b77415f4728ff892ac678604f0940b599",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/b3ad336b93612656.npz",
+      "source_sha256": "92a01b797e219846b9a9bf5cccebfd2875be8533060b28a2bee11a842a242402",
+      "task_id": "b3ad336b93612656"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "b04c182851e83e164f7ba7faa6069d746869768d38ec88352337ef22cc988dc5",
+      "input": "inputs/131125d6edf1da15.npz",
+      "input_sha256": "323d579f76f88b49d3eca4396b1882b9273fce461d8bbb4b409e8640cc3ff2c4",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/131125d6edf1da15.npz",
+      "source_sha256": "a459e1029a72cb97b7bb1735a4dec3ab40b0f4b38dcb0d0775b049f505f7d643",
+      "task_id": "131125d6edf1da15"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "a6f512899116101f3563590e66b949a21f6cf17411b344a802b6b21fdc638a3c",
+      "input": "inputs/88371d573dec686c.npz",
+      "input_sha256": "ab618194db811e911ecb8bca4e3ca8df24a382abe97641214ebfafd764a6824d",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/88371d573dec686c.npz",
+      "source_sha256": "13a88ed6c3ae25aa25273538e2f6cd280aba91ec36b68a0bee73bebac0f345e4",
+      "task_id": "88371d573dec686c"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "079c435cc4d1fcad9a2c4280efcfb0768c9d5bb5d4cf4898a3e26e9955b45da4",
+      "input": "inputs/040dd8b889eb88c7.npz",
+      "input_sha256": "65976554202ed31b6e6672cb30945409290b38bd059cfff9506ee0ecd1d165d2",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/040dd8b889eb88c7.npz",
+      "source_sha256": "de09877af5a7279d1cf11c7def0321ee2b51686cdcd7588c42484aa1448c73fc",
+      "task_id": "040dd8b889eb88c7"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "4271845ede551586c70940e584ffde7d4a499cc3a4b4c32d2e9763630f77bc48",
+      "input": "inputs/49e5bb0ccce60717.npz",
+      "input_sha256": "dd58ef13817328df23f8d69a582328c4a1eecad32126ae04358fd6e71cd01ad6",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/49e5bb0ccce60717.npz",
+      "source_sha256": "830d8d24c67ff16188a8006c04de66ec97c0ed9d904c0621a4102a7794f809c6",
+      "task_id": "49e5bb0ccce60717"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "c4e520fa1919cc432c95089a29946363adf3aca9de9f3295b6ee284d02928387",
+      "input": "inputs/02e0f3c536d82362.npz",
+      "input_sha256": "2574423b930d5be44373652d8ac86e4334c15067401db4b5459fe274d5623783",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/02e0f3c536d82362.npz",
+      "source_sha256": "62e4d6fe515d1f74e3b1bb5a26bed8a6f1a9cd5b99c453edc9bd0cd1edafc7f3",
+      "task_id": "02e0f3c536d82362"
+    },
+    {
+      "cached_witness_c_star": 2.0,
+      "geometry_hash": "fe3aecfc6365b3b2c6559e807751b4cd837fa0bbcdb054a5f326911e347283dd",
+      "input": "inputs/3192fc5fa09fc877.npz",
+      "input_sha256": "bae9c9222e236f6e367e8b489eac17ba1826c3b0512f87e4855fa1624bb5c761",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/3192fc5fa09fc877.npz",
+      "source_sha256": "0370209267408b6e2063bbc772672a22fc3e660fbe7de23be8aef7229b243311",
+      "task_id": "3192fc5fa09fc877"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "4bb6f47059798a057734c89af37ea04b6bab6aac86428df8df5970fa903ed197",
+      "input": "inputs/7235d27498b61e38.npz",
+      "input_sha256": "4230526c04edfb13788b0170effd5af73a93aae4635a5047941f30235cd008ea",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/7235d27498b61e38.npz",
+      "source_sha256": "cbbf502d271c1a98ac8a29cc1173a481e257b2b136d4d52323f6056ec17ed620",
+      "task_id": "7235d27498b61e38"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "bc2a96c32304c65f067f472b6a7d4d56f564e1c030b3107ec64defbecb730f97",
+      "input": "inputs/0f993b3c3d661a06.npz",
+      "input_sha256": "bb5a3b64269c386d13b155cdf92fa284877d575e12d3b16f4c5055405865dfb8",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/0f993b3c3d661a06.npz",
+      "source_sha256": "33b4b0ed5798799ceecc61adb98c1ce2ddd73f49808dc00b8fd2e74eef5459f3",
+      "task_id": "0f993b3c3d661a06"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "ed2113a294a9b39f2f70fbc79b65480329e1ca986295c0a97e16a6487f99aee3",
+      "input": "inputs/cf3f41148209411a.npz",
+      "input_sha256": "f780577129cd21e793fd5c62ac03007825a6e0c07364efe05a5f9c9d930c5975",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/cf3f41148209411a.npz",
+      "source_sha256": "f74db6be0703a55957cbea18d05920b7fdd18a07c0f83ad304d261504a614648",
+      "task_id": "cf3f41148209411a"
+    },
+    {
+      "cached_witness_c_star": 2.0,
+      "geometry_hash": "1b05d23c713dd0ebb0c74170df30ad5b18d715a61ce451fcd361dadbad721dd6",
+      "input": "inputs/421784319fe3668a.npz",
+      "input_sha256": "428887975b863e25112005ee3160e1ebb270b29ca2e1a6241fb616518068a326",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/421784319fe3668a.npz",
+      "source_sha256": "e9cf8a212db68d625d653f4f8f1a2a249652adcec27d8c6531beabc13cd96837",
+      "task_id": "421784319fe3668a"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "6ccbcc08d76b0e758e6dabd6e68e96b905698ca031d514aa86b7a2b6697fe4d5",
+      "input": "inputs/d83b1f6370440acd.npz",
+      "input_sha256": "1b334b0b9cca653a0a71d73bc27831493510462adeba427a8404f97675f4f73c",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/d83b1f6370440acd.npz",
+      "source_sha256": "54c35cf61ec2f1d3123966df393f435a63b5bf03ecdabc3ef3dfe13b0fc93e6a",
+      "task_id": "d83b1f6370440acd"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "86798c7538dcebcff5439d93bc71529f55974453e9045c6ec4876def0698e92c",
+      "input": "inputs/b7654b8154e5575b.npz",
+      "input_sha256": "6bf58a054bb90925923c87b5fbfb4fbaf422297e0d080f8a209a3bc0e4e1d1c3",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/b7654b8154e5575b.npz",
+      "source_sha256": "b517fa22ed8cafc6c846adbea578eb799cbd40e5382621bf5d41c4c35420eabd",
+      "task_id": "b7654b8154e5575b"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "dca9ea3fabc1a9f644a3558f736b12effb3f7932f162ccda5368ff9b914f4e80",
+      "input": "inputs/2c5c95666f8dee9c.npz",
+      "input_sha256": "fb6fd3b802ec25db5d5cff2e3bee1e0ff118a036ce845f0bf7eaec53574efae1",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/2c5c95666f8dee9c.npz",
+      "source_sha256": "b0c78b22653ee9bf215dade0d54aa63eef8c4f4dfa07ebee3146b1324b660162",
+      "task_id": "2c5c95666f8dee9c"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "51f2822ffc82bc9c522f080caa583b05257741e7e8dbc8eec35578517b572394",
+      "input": "inputs/ae82653bf2a8434d.npz",
+      "input_sha256": "34e33ed2acdd0940f1d8fba2361662dbe71a264b8a8ecc1ff894cda110bded5e",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/ae82653bf2a8434d.npz",
+      "source_sha256": "9d8540e180c1ecbe729c1e7a549553859dac5ec644bbca8000ee650b2d487772",
+      "task_id": "ae82653bf2a8434d"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "2a07bc16651b5322f96fd4463382fdd1c4cf92865e719f15312a7a5accd0d087",
+      "input": "inputs/d16a5c3f4880b4af.npz",
+      "input_sha256": "280034dd51aad4214acddac5ce4f3e6d43e305b3e293cf22f204b718739f00bd",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/d16a5c3f4880b4af.npz",
+      "source_sha256": "5b6f2e268e9c07bc526b33d55d4d47ae688dc91a62ab2074a2b925c849c0bc6c",
+      "task_id": "d16a5c3f4880b4af"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "8fa40eab18854553689987f83260bf74b9e673b97febb2470615c228bbfa21bc",
+      "input": "inputs/7abae877713f8b09.npz",
+      "input_sha256": "11b929d920c11aee2a0ed23f13fe047e2dfd8f07fa7d27d1cda6c15c6185c823",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/7abae877713f8b09.npz",
+      "source_sha256": "ffb696ccf048ecb5d5d45c970e16b9695a5b65607267f3c4108a62869051f145",
+      "task_id": "7abae877713f8b09"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "5abb211b472e7dab595aefa62a188be9e4c18657626aede3076bf6c4435afa1f",
+      "input": "inputs/3073bab2d510ca35.npz",
+      "input_sha256": "bb9f721f46c505f93a8237aee1918e3ad29f0750086729da8b9a178e479db9f3",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/3073bab2d510ca35.npz",
+      "source_sha256": "e4d5f9d9b875e5a66acd02b948884155e77fba761565bbfc034bd36c51baa5c9",
+      "task_id": "3073bab2d510ca35"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "482c7102d07abdeabdc8c48d70b19039803bc04ed3dcd035d37ecbdbd9a29e85",
+      "input": "inputs/483bc603f798ddf8.npz",
+      "input_sha256": "38ca37ad9a7a52d2d93a3776ec78b59a86a2956fbf188dd60fc35f476e184e55",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/483bc603f798ddf8.npz",
+      "source_sha256": "26167baf199f2dc925c18d3c289e17fd9cc92dbe807f25f09980b70a7cbc1f86",
+      "task_id": "483bc603f798ddf8"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "d24512cb81a0260f4570d0580fdc402227bd64a01d1786c41dbdce8c178838b2",
+      "input": "inputs/3a6fdaca1506add3.npz",
+      "input_sha256": "9bc3c99481c884d07d8e800f79a7dc9df896971fc114ca8fe958dec22b675dc6",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/3a6fdaca1506add3.npz",
+      "source_sha256": "f1f99f9bddd513eb664bf3f000475d300410def66686b6d31dfbca77a4bfb950",
+      "task_id": "3a6fdaca1506add3"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "ab2c8708a894a187be098e5787e22e5fd1d21c6467ab94ed7b6fb58c06c57bc2",
+      "input": "inputs/519b6a9f5817fdc3.npz",
+      "input_sha256": "54ca18cb25e5d651b8ef500fe0f1041f992ad792ddd947a800b9e3bb3f021ffb",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/519b6a9f5817fdc3.npz",
+      "source_sha256": "f484c03c6499d36bc8bce90a007d8a6912a5b8dd5536c7176c7da091b3b9952a",
+      "task_id": "519b6a9f5817fdc3"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "9208d52e344ad96baa00a73e3cbc64d47fbd8c83dc8ea84875c6b347f4b1f569",
+      "input": "inputs/88d2e6567c68632f.npz",
+      "input_sha256": "4fa7382537c772001805fe19a4d753a7d39326140603568b4e70062e9136131b",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/88d2e6567c68632f.npz",
+      "source_sha256": "31c4f5da2fc1a7ba74e3b2f05e6e3b76d0f07794744f6d2cb2a47a34c4dcf504",
+      "task_id": "88d2e6567c68632f"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "c96c6d23eb759dcacf0848392412dd955c7ef232be01b83840e4b3cdf8c03e38",
+      "input": "inputs/849ce7e5792a4ea8.npz",
+      "input_sha256": "12e862e7b072796650dc13d26b48480af7301419d882888ad2a1870abe21f9c6",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/849ce7e5792a4ea8.npz",
+      "source_sha256": "7116046c8880487b98242d677efbec097565da985e4e8e4335fd6971d2cf6a4e",
+      "task_id": "849ce7e5792a4ea8"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "52be6df04505b6006c0511f2e35e4d2dc9b8bf1f54f246c2dbc3e3e615f38281",
+      "input": "inputs/23f8b98da3d4aad1.npz",
+      "input_sha256": "eb7a38960d96abd1e9d8f2f583c5e9d4aec14b7ba655402189e9cecfe2750e6e",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/23f8b98da3d4aad1.npz",
+      "source_sha256": "103855b86fbb6727e5b117616d17af46823301cfcffb143c6d6e282e22acabe0",
+      "task_id": "23f8b98da3d4aad1"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "c8a57e20d6fe2dc59324bef77c3cb2e6f68eb4517cd26e3919743119068f85ba",
+      "input": "inputs/45ac6bed4acbd227.npz",
+      "input_sha256": "909d85515ee0564d70d6c6cd363471c929b3cdb2b61e0dd6f10d0be565a3d9e7",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/45ac6bed4acbd227.npz",
+      "source_sha256": "1c404b3b0959bd5fbfdf5e8659eba08e248febdd418f51ddfb0867af1b6407cc",
+      "task_id": "45ac6bed4acbd227"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "d5287cd271ce3309c7ee5463c3bb308ccb7122227430849cf0c9a63756da7f7b",
+      "input": "inputs/9462b53868273a9a.npz",
+      "input_sha256": "51ec22db6f0c685d9f7761070d9aee91f6b1a6006f5c0455312a2f8e3df5fd62",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/9462b53868273a9a.npz",
+      "source_sha256": "ee5bde86acba2a949f975de4a4d09611294aa95eab866ba3b8da947c09092f31",
+      "task_id": "9462b53868273a9a"
+    },
+    {
+      "cached_witness_c_star": 2.0,
+      "geometry_hash": "07dec9c35c0a312ea0e2dae28cc15a334618624bb2a55b189608a81e118de1d4",
+      "input": "inputs/fe8087b4574fd93a.npz",
+      "input_sha256": "817accd43520f739961ce7392c69bb6129ad039301d59d3b2fd1cb73441d4fd1",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/fe8087b4574fd93a.npz",
+      "source_sha256": "80c35fd4e036d2c6c34db7da094ce9efe664f88fc176a10b96e139deffa7df4d",
+      "task_id": "fe8087b4574fd93a"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "901fcd1b573a6bba017197b1006f8df06bc5d22d210c0ce156098609d2ce8745",
+      "input": "inputs/666f9d185c6527c1.npz",
+      "input_sha256": "904067c28e7208bee9dcb810b39905d04f6015775bd06b30c3a795679d0ebcf0",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/666f9d185c6527c1.npz",
+      "source_sha256": "2ccb714f12b4cda65b0198df707243c8353154fe16591827e200179ea02fc320",
+      "task_id": "666f9d185c6527c1"
+    },
+    {
+      "cached_witness_c_star": 2.0,
+      "geometry_hash": "b8997947a8e44da36dd9aef89d85c88e073c11d739d387e4066ed73c3b2ac7cf",
+      "input": "inputs/169b1ac879f60a5c.npz",
+      "input_sha256": "766c3e2ae17f9d307f3fbde0f3768708d6d71e7ca90c64a02e6e1f3ad646e0e1",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/169b1ac879f60a5c.npz",
+      "source_sha256": "6bc980086e9812181c1c49b1a1a3fcd20d667804a14f4a1d51fc38fe8a1b2f7a",
+      "task_id": "169b1ac879f60a5c"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "ee1d0e8fafb6a74f8eeed6b25630985c7099d0ec6a2aca0564b53f0912eb3dcc",
+      "input": "inputs/28b177ea85ed7c7a.npz",
+      "input_sha256": "2260e7d0512837b8d0a4cd40a04d2153645d421b6f5842fa0a6f6dbe882c89bc",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/28b177ea85ed7c7a.npz",
+      "source_sha256": "24382c96726c6f84d8105fcdd3067fda77261da918427bb332c755f9ff0aa70e",
+      "task_id": "28b177ea85ed7c7a"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "1c0393ec42e4ec56a9229faf108613c5221f4a2c310a12265e6ebfa8afbfcc92",
+      "input": "inputs/f40ca2aea664bfe1.npz",
+      "input_sha256": "add777d5c2def43bbc6af27306f14efa8056722d9b15509f412a47d8f5e2e018",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/f40ca2aea664bfe1.npz",
+      "source_sha256": "db423fe6236d23db52d904c36656d9b7fbcd4a1c4ec6132c19bed4d770047f24",
+      "task_id": "f40ca2aea664bfe1"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "9f46adb60a924bcd3c01eb68c03fb99c37258adff37cd460f0d6cea72dcdac8a",
+      "input": "inputs/f088b3d3100c1f0f.npz",
+      "input_sha256": "1f6b5aed8b948ceb4214dcf5fd57c85856ed45113c556b880757b3437ec62039",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/f088b3d3100c1f0f.npz",
+      "source_sha256": "d5a29dcab5649764382ebcd2063ab142dcaed7f1e90380c46ed9b08e05a5f179",
+      "task_id": "f088b3d3100c1f0f"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "f415ff42661f29cf6916565c4ef3d9391e6606ff4a2caa3d58f944c3e6f1b7b2",
+      "input": "inputs/25d58205fe76137a.npz",
+      "input_sha256": "dc8e461c8ebe895b328b7eb9fb31fa10410f030824d6d3fe6765fb8ba718332e",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/25d58205fe76137a.npz",
+      "source_sha256": "90b4117e694c4667fb9e48dc560eee22a05e5bba11959ff9bd1fe67423c490d0",
+      "task_id": "25d58205fe76137a"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "906143433b40e49cd3cd0bdb756aa03d467dd5759fe553deb73aa0e1e0f93b8f",
+      "input": "inputs/4ed4bdc2c36b63e3.npz",
+      "input_sha256": "5e6e2e5e7b3d15a57c550c501a629b4c173af4b66e2b7c3fa37c37cd57488c08",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/4ed4bdc2c36b63e3.npz",
+      "source_sha256": "646866995ff7c04e10f1d16cf5783fe208f5a78521e0e8317479079696e7ffab",
+      "task_id": "4ed4bdc2c36b63e3"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "ea5e4b3578344f88f12106f26ae37fb1050ac6f6215823fbd1342baacdc11fc0",
+      "input": "inputs/2ac4e77a9a346b52.npz",
+      "input_sha256": "b9a02685c7ed378c406ca4e7a4f94976c702bb4ef2b84d9a1f766bc58a365fee",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/2ac4e77a9a346b52.npz",
+      "source_sha256": "0d0886c8b42af1d52ab70249323cdae2e84afe5219fff910f7dad82ba8d0d656",
+      "task_id": "2ac4e77a9a346b52"
+    },
+    {
+      "cached_witness_c_star": 2.0,
+      "geometry_hash": "c209023feafba78554a5485ced88940f6ba3224208474168b31073e42c51baa4",
+      "input": "inputs/95077775148f5638.npz",
+      "input_sha256": "546898ad2329d3f9b0aa815bc31ff1905f74dc6abcf1b9f722aa65921d4f5d54",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/95077775148f5638.npz",
+      "source_sha256": "6caa471f9c6a55abd96085faf8557d4c3de47b22b64ae5fd0ee814a545fdddc2",
+      "task_id": "95077775148f5638"
+    },
+    {
+      "cached_witness_c_star": 2.0,
+      "geometry_hash": "6b365bc90e4b81641dd4ae4bbe1551e64b02e68041ab4201ca4a95c1852e2154",
+      "input": "inputs/224efd20921fbae7.npz",
+      "input_sha256": "5fe07834a8434630aa002de91c2056e589d4b843e84ffe1ff88e72027637e451",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/224efd20921fbae7.npz",
+      "source_sha256": "e8ad780ecac0afa634d0da8658e74afe75172823bad2218ade2234a25b988911",
+      "task_id": "224efd20921fbae7"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "8d2582c05dc66e2645359a0e5e3e776179992ac5b80e03e0ae45b709fa9c1310",
+      "input": "inputs/ad787ec65a8f203b.npz",
+      "input_sha256": "5e955f76b4786c90385b3504684e5dfaff8c6cebfabdbd5002773d925cd1e697",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/ad787ec65a8f203b.npz",
+      "source_sha256": "d16289fae8d860db3f80066eab439291a54d71b252c154a6bb1a79ddcfc44586",
+      "task_id": "ad787ec65a8f203b"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "d219817adee72dca7908ae3fef9764b076cd3b275475da6b6a2971dc0656e468",
+      "input": "inputs/d0de5f9bf97033b6.npz",
+      "input_sha256": "ee81610228281959f717c1296978d088429fe99c325aaa792fb87a053417af41",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/d0de5f9bf97033b6.npz",
+      "source_sha256": "77b310adf0e502097c7bb4002c5c85dadd3e0ef8f39d801a1b22ccadb28bf745",
+      "task_id": "d0de5f9bf97033b6"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "e3370ab309d3e6b25e76ba6f37a2663c68c465666aa8ca99022f668e03381039",
+      "input": "inputs/85524c7f73ce835b.npz",
+      "input_sha256": "872f1fdfee14fefaec0a05a6150d8484f77ceebb0c0f40a18a1224a2e8cc6607",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/85524c7f73ce835b.npz",
+      "source_sha256": "6b632f4362267bf32a0924d235fb3617bda08d2abd0538e3b101594394397f29",
+      "task_id": "85524c7f73ce835b"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "06e8f21e67950418729719602157fac9987f9e16f4bf6ecbeeccf9a1c5b61db5",
+      "input": "inputs/889d60cf5a5d13b7.npz",
+      "input_sha256": "362f19d7c6417b1fa0bf6fdb2e3703b1bffa09b208ff5c1042642d64692834a9",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/889d60cf5a5d13b7.npz",
+      "source_sha256": "2a5b5391e1b3bbdde74b627cf2a6b8d700633eb68c1da80a8abcc4b721c7036d",
+      "task_id": "889d60cf5a5d13b7"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "105a37fcc02e837945bbb0af6695059fccdfa7db41ba32e3e941d296c0492422",
+      "input": "inputs/3accffdb4df2be84.npz",
+      "input_sha256": "9ab47fe7aa0437ae7881bce66db91dc53eeea55c4a7aebc2f23e1c46856c9b13",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/3accffdb4df2be84.npz",
+      "source_sha256": "cb453bf7439563e4a002b33a8741dbb56c0779b3abd8b4d99eb553a28ab4a4d8",
+      "task_id": "3accffdb4df2be84"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "cbb566b9bb9f9d02b4567f93738d2120036d7dafe2e7540dbb422bd704f7c2cf",
+      "input": "inputs/63f646f6a1d1174c.npz",
+      "input_sha256": "83638b061cd9e7158ee041096c2cc779dfb7dc5ecb3446742bed4eef8dc5a8e1",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/63f646f6a1d1174c.npz",
+      "source_sha256": "74ad86cc07cc2e18d9f65587ff777cb5aa8883f753e6cb5713159278ee44ce13",
+      "task_id": "63f646f6a1d1174c"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "45c3012e3c4236a47b920617a38b032c8d69bf0876a9c307b3f69b749e97a066",
+      "input": "inputs/e0294c45fd255fd7.npz",
+      "input_sha256": "f768ba1ca7bd7d474d690b399b2e7982708251f22481418e42c88d8f75bbdb1c",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/e0294c45fd255fd7.npz",
+      "source_sha256": "6af585469883397bef8115677eb162cc245b46ecf8efb242f3997ea27771ac9d",
+      "task_id": "e0294c45fd255fd7"
+    },
+    {
+      "cached_witness_c_star": 1.0,
+      "geometry_hash": "6282d39fe36db0fa9919c7da4a0835703b13ef3243d512ad15c4ae40a252af19",
+      "input": "inputs/21153d9ad687bcbf.npz",
+      "input_sha256": "7ea3f6772b7a92ce557d640aa39d4c8a65ad0acf9fe2924c807a454a3e701aa2",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/21153d9ad687bcbf.npz",
+      "source_sha256": "bf222cc3fceb7a9189d85aa298aa04e1daeb53a4d1d404e505b34d621d41026f",
+      "task_id": "21153d9ad687bcbf"
+    },
+    {
+      "cached_witness_c_star": Infinity,
+      "geometry_hash": "e1641d57f0a5f3aaf4471c75184ba3641ddf2b281e07fda9f3d7409ae13f10e1",
+      "input": "inputs/71ebe3b0e84ae08c.npz",
+      "input_sha256": "d20c338d6e681ce203b2dfbafe87bc50c7c895a4f4d202729e963f2398cb35a4",
+      "source": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/data/bottle/paired_audit_v1/71ebe3b0e84ae08c.npz",
+      "source_sha256": "0e0c165b5a8d9672faed8a36d6470c447830150dbead23eb20474a08958ddddc",
+      "task_id": "71ebe3b0e84ae08c"
+    }
+  ],
+  "code_sha256": {
+    "data_collection/feasiblegrasp4drag_family_aware.py": "f5e6e762ed91fdc1acc4e11ddb1cad29270ecaffde518b7756fbe3c038bd1075",
+    "experiment/hard_check/branch_dp.py": "aa48debd843dfc686efd527a0b6632ee9508f4d8cc097840ad0c9e6b00fad606",
+    "experiment/ik_branch.py": "f0bb375c2c331dcd216c7624cba052a7b3e18c0069eb8c870ad980ca36d81362",
+    "new_experiment/core/bspline.py": "9a0a2e4ac8fcdb53e1d3c289eb095c723c040556c58be1af205e4b3a62614783",
+    "new_experiment/core/hgdp_from_qlists.py": "2f8894916fb4ad9dc087a7e1ea341ba800c6180fab04347d6e5aa4591a5cb270",
+    "new_experiment/core/hgdp_seeded_continuation.py": "c5bca5c6c8c1cab8d4a34d8dea2e30bc39beea3f7b813afb3eca29ce6862a96e",
+    "new_experiment/core/repair_v2.py": "1f280a4e39da9f84d3218b47a51b5b8337bddec29456adc05828698ed3b57f18",
+    "new_experiment/ral_v2/analytic_rerun/steps.py": "2383583b6f14fd239f615916090b3195734c94013ce18e16afcca75044a31822",
+    "new_experiment/ral_v2/attach_full40_masks.py": "a5e06dde7192c0e9e8fa2823e26afd6f01425fc11c31c6b4bed3b3b3c0c30e9d",
+    "new_experiment/ral_v2/supplement_connectivity.py": "6c12add6f369cea5e52b01905c5875ee0b55025f1aed60aedfd96d346108a806"
+  },
+  "degree": 3,
+  "denominator": "All 30 selected trajectories at every grid setting. Invalid graphs fail R0. Mean C* is conditional on finite graphs; failure counts are exported separately.",
+  "ebm_used": false,
+  "environment": "wall",
+  "epsilon_q_rad": 0.05,
+  "gpu_used": false,
+  "grasp_manifest_sha256": "b211edd45cbf6ec783071ff8072a7a1ba504f5d009e303764c70e86f7d7d1662",
+  "grasp_subset": "G20",
+  "n_controls": 8,
+  "n_tasks": 30,
+  "native_memory_policy_sha256": "6de792940c9dadf470a5bd7777dc8341f3ffb1411f63ec568dcafca1418d0e16",
+  "object_id": "bottle",
+  "parent_campaign": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126",
+  "parent_manifest_hash": "0885e93d30ac575ecaa807ea19126c266159494f73b37ba02d25f45ab21f5193",
+  "parent_manifest_sha256": "065f389156075a33bef671f7802acc699d8bf214808a228b6530e062f61f5b37",
+  "previous_protocol_sha256": "26901e625026861bab11aadcb36b590c1f4549f364ae393d8b607ee34f4542f7",
+  "previous_root": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/fig9_c0_sensitivity_20261127",
+  "previous_runner_sha256": "62d3484f49f9e83cdc15cef0bd090bdb5ffb1f4f77d1b90ff2fbadefd8e3c16a",
+  "reference": {
+    "coarse_step_xy_m": 0.001,
+    "coarse_step_yaw_rad": 0.005,
+    "criterion": "Same FPS20 grasp and analytic branch at every sample, collision-free IK, joint limits including the unwrapped witness, fixed joint-step bound and FK residuals. No release graph/DP and no EBM used for admission.",
+    "curve": "Uniform-clamped cubic coefficients with yaw unwrapped exactly as the production resampler. Evaluate the original spline directly, not interpolation of graph waypoints.",
+    "fine_factor": 2,
+    "fixed_joint_step_rad": 0.05,
+    "fk_position_tolerance_m": 1e-05,
+    "fk_rotation_tolerance_rad": 0.0001,
+    "grid": "Uniform parameter grid bounded by the convex hull of spline derivative coefficients. Fine grid inserts every coarse midpoint. No 300-waypoint cap."
+  },
+  "reference_code_sha256": {
+    "experiment/pipelines/core/shared.py": "dbd83e0aee560d4d6722c18227ea3453d62ce2125fef0e8138952747717b30ea",
+    "experiment/trajectory_cache/bspline_paths.py": "cdc9ae85b79183e612fec6296f6b38772156d7c9fea76b11ddec9ef0c71a55a3",
+    "new_experiment/core/release_planner.py": "9db0adc1843a93400b0bb3fa6ee3ade74833e34eac50bc13143022319a73f4e0"
+  },
+  "resampling": {
+    "max_waypoints": 300,
+    "min_waypoints": 20,
+    "target_step_theta": 0.05,
+    "target_step_xy": 0.01
+  },
+  "runner_sha256": "52e120c4c76b5e818fa7f9f529f2f651963aa3c780753280d43a28c9b0905f78",
+  "sampling": "Preserve the pre-existing 202-candidate order and eight-control splines. Admit the first 30 unique curves/endpoints with a same-grasp, same-regular-branch drag witness on BOTH nested reference grids. No nominal or swept graph criterion. Freeze the cohort before assembling any sensitivity results.",
+  "seed": 20261127,
+  "sweep_reuse": "After dense-only cohort freeze, reuse an old alpha mask only when its input, protocol, producing done and every export hash agree. Re-evaluate missing alphas using the unchanged canonical graph routine.",
+  "tau_deg": [
+    10.0,
+    12.5,
+    15.0,
+    17.5,
+    20.0
+  ],
+  "threshold_reuse": "At each alpha solve seeded continuation once with infinite joint limit, store actual periodic joint distances, then apply each threshold. Native processes recycled per task.",
+  "version": "fig9_dense_reference_v1",
+  "workers": 4
+}

@@ -1,0 +1,98 @@
+{
+  "phase": "verified_transfer",
+  "verified": {
+    "timing_bottle_repair": {
+      "accepted_sha256": "d4ad0da35ce322444fb107c1f1cf8b0bb36901a20085f8f4902272bf7dbf928e",
+      "study_done_sha256": "14e15eda8af0a6d24780db8b6b939b25f1bbfe5ed5a62ec3218797ae8525dda5"
+    },
+    "timing_bunny_refinement": {
+      "accepted_sha256": "83b16bfa43f37d3983f02794bb7eb61bec54ce24e0a8b932926544a4efb5a70d",
+      "study_done_sha256": "892d02de621234e05b80fcf000c6114c613be52b940583826e9192b2600e673c"
+    },
+    "timing_bunny_repair": {
+      "accepted_sha256": "156cac331180e6e4d73e54a5167debcf161b70fb2896356ddf54b6e085f27699",
+      "study_done_sha256": "b755055053f2f927b93420560511b647d57701a9b24a35948816ee0f7f492144"
+    },
+    "timing_big_screwer_refinement": {
+      "accepted_sha256": "d768e115086c51baf3593995d93ef7c3d1222fdfd5ca0bd1166d01f4bb7f53f7",
+      "study_done_sha256": "7c7d17bcb4d629ec4e1ef1ebdbaf6b86640dc5f6ce043a96c647fb607035ae8f"
+    },
+    "fig7_bottle_075": {
+      "accepted_sha256": "ddc8850a248a9dc6424aa0ff9a2e95879470e52d41484ff0fdf2cc52c7bcb697",
+      "study_done_sha256": "11a0b64b02ada0b9c7f2c2d5fa9a979a00476f07c00116cead339c394d812f6a"
+    },
+    "fig7_bottle_090": {
+      "accepted_sha256": "0cf2e9c9c92002b2d3ef0d906c718fe1b693f244c4f7a3c0ae621fee79bbc566",
+      "study_done_sha256": "190274feba35720efa8957c0bbf521f6784c254b6a1ccf867d68ca0c5722c623"
+    },
+    "fig7_bottle_105": {
+      "accepted_sha256": "432cf60fb0bca401ba72cdc216c7e07c5742c5b6a3ca9f9444aee141f379c336",
+      "study_done_sha256": "cdaace896134e960a5908861a6fb10f71b182b586dd415a4d3b89ecb48b275ad"
+    },
+    "fig7_bottle_120": {
+      "accepted_sha256": "d3885e4859d807b40e37bf1cf38b44ab163531dd7c491320f7bda47180f941b1",
+      "study_done_sha256": "e45f5ca29a11af2d479e6fc22a67c671bda20c2281df1da5cdd957db2eb021ef"
+    },
+    "fig7_bottle_135": {
+      "accepted_sha256": "9e37f9069289588c7a84fd6ba33273256bf726102bfc1f3ca9729127d34860af",
+      "study_done_sha256": "922720b50561fd56d30909422a7b4a093851ed06820b2992eec4037572b29316"
+    },
+    "fig7_bottle_150": {
+      "accepted_sha256": "120a98edab53a3ce7259480847ab80320d5bf98e2bf8b82c5b2538bf4ce90cf1",
+      "study_done_sha256": "6b480c147b96369f406bec82a21b8ce78d7b76d4886e38b85fd9f6cc65c8403e"
+    },
+    "fig7_bottle_165": {
+      "accepted_sha256": "8c286a5ac00bec8326ba6de2cb6b010af563b6d5368012a915c046784259ddc1",
+      "study_done_sha256": "10901e8f2fda3231fb860fb9b330d68c4677a3b205b131b0f41fb129c7f58223"
+    },
+    "fig7_bunny_000": {
+      "accepted_sha256": "68fa04048c6423d62e30afaa9052c6eb7ffe2ad848faaa1eaf5dad2accf0b291",
+      "study_done_sha256": "0b36c1a020aca8a82e0c59190a696999082332dd9a1e685a43cdbbff7b7838ad"
+    },
+    "fig7_bunny_015": {
+      "accepted_sha256": "f66ab9199d5f3272784f77190b64a6781380e2d8e7f39de041f79953340aeb79",
+      "study_done_sha256": "66e77c3a70b4e0b90299027f09d39d37a9d263598311d23bc12d3c5b263ba0e2"
+    },
+    "fig7_bunny_030": {
+      "accepted_sha256": "32f651c59dbdf339fef651f0c442279bfd1c55c237ab12e5785f53fdd3f3ff81",
+      "study_done_sha256": "9d7c8a9af719b4a671c9f023a4fc0c434350891d72d10e2674be97d5b4eaa436"
+    },
+    "fig7_bunny_045": {
+      "accepted_sha256": "a19db1b1242d3cc476339d37ef76e6a5205733d4bb4b9b9d2faea26fb9518c64",
+      "study_done_sha256": "2450a47fda37c293877c16bb3854ee6dbdff689dffa3b873dafe24ca21420a93"
+    },
+    "fig7_bunny_060": {
+      "accepted_sha256": "697f63573bb2a251ac3a6389bac25601986110911b7c10e3b2cdbe6c61cf75d8",
+      "study_done_sha256": "04b8cf4bc9e569804c4da6806bbfec717542cdd26d242c333b830a700438da5d"
+    },
+    "fig7_bunny_075": {
+      "accepted_sha256": "c05ba5ecb5730a22ae6f79241712366076f97d69cdcfb5c0dce2c6dc4a8f9d59",
+      "study_done_sha256": "88ce920cff2c49765d98c04d07b1082cb4390af92e238517c169c6194c5ddc2b"
+    },
+    "fig7_bunny_090": {
+      "accepted_sha256": "ea38c9092eb28ed6397a7a51edeefb3b9a3cd796d507833100dbcb15daede61f",
+      "study_done_sha256": "338f554d19b8ff363d1b78f90b85fa0d2f16bb268e7d207a8b5fc6a1bbeaa9a1"
+    },
+    "fig7_bunny_105": {
+      "accepted_sha256": "9a5175e890a4461053701551a7500ca812c2f507866c0fc47c72768fcccc1eda",
+      "study_done_sha256": "310d0066c0e076d3908586a4c666d13a8c96839245c235b3f5c0ab6651b8dfb5"
+    },
+    "fig7_bunny_120": {
+      "accepted_sha256": "63572b8ddaf6c3dce8bd3bfe19e4562f4fe12aae6dad06a9d94250b581c4f2f7",
+      "study_done_sha256": "90de49b53ef361041b0648b4e66bac0af494c7653421fcf68dcf0b169377c39e"
+    },
+    "fig7_bunny_135": {
+      "accepted_sha256": "2325e140049224edbbe66e878112efa08ae1cb90a62abdb65817ceb86a296833",
+      "study_done_sha256": "97dac0a761e5de898b10ac62a5cf647a25db1ac8e1280bafc4616eceeca1d166"
+    },
+    "fig7_bunny_150": {
+      "accepted_sha256": "98faa72e2a4c78b4cb380817cab9205fed86f03e8ab0916f7968ae0a77fda8fa",
+      "study_done_sha256": "3235eb9c0deff755030637c59da33fef4518db05dbef7e1234c0519a06c61c96"
+    },
+    "fig7_bunny_165": {
+      "accepted_sha256": "1ec6115827a3998935712fd3c47d742dd83554b73a3c5b8b643b3508a7b77665",
+      "study_done_sha256": "89679ed2a40d43bbbcfd5ff875247c54ee94b0c713c3444d4ecf77020073e54f"
+    }
+  },
+  "updated_at": 1795855686.798066
+}

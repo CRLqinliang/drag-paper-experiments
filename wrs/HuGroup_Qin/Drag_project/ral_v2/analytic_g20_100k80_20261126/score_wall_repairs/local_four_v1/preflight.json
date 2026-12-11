@@ -1,0 +1,54 @@
+{
+  "code_sha256": "d01e61eb2e65bcdf99f2dfb2b839c0b409e9bd0ee17e646dea8029fd8f18f1b7",
+  "objects": {
+    "big_screwer": {
+      "tasks": 30,
+      "ineligible": 2,
+      "historical_reserves": 5,
+      "splits": {
+        "e08_calibration": 7,
+        "e08_test": 23
+      },
+      "geometry_unchanged": true,
+      "input_sha256": "58ae791bc5bc2c442b928f3304e331861e090b4afd26a4785054af40518d933e"
+    },
+    "bottle": {
+      "tasks": 30,
+      "ineligible": 8,
+      "historical_reserves": 2,
+      "splits": {
+        "e08_calibration": 8,
+        "e08_test": 22
+      },
+      "geometry_unchanged": true,
+      "input_sha256": "88f74243fb2c8511c34f84dad36cec6ccc1b3fe9848229d82d5b5a27260e4c64"
+    },
+    "bunny": {
+      "tasks": 30,
+      "ineligible": 9,
+      "historical_reserves": 2,
+      "splits": {
+        "e08_calibration": 8,
+        "e08_test": 22
+      },
+      "geometry_unchanged": true,
+      "input_sha256": "52fd0da1ed4766e023a12728c732b8b11a23ead10639520ad257f4e5a3c019d5"
+    },
+    "mug": {
+      "tasks": 30,
+      "ineligible": 18,
+      "historical_reserves": 2,
+      "splits": {
+        "e08_calibration": 8,
+        "e08_test": 22
+      },
+      "geometry_unchanged": true,
+      "input_sha256": "a52d789371fbb845b2fe4c8fe28ccc66a0fb3e2cfd2ecef2f7e719b44e128252"
+    }
+  },
+  "parallel_objects": 2,
+  "verifiers_per_object": 1,
+  "cpu_quota_cores": 2,
+  "memory_max_gib": 10,
+  "gpu_used": false
+}

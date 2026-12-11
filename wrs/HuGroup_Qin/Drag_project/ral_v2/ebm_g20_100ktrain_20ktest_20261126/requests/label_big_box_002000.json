@@ -1,0 +1,12 @@
+{
+  "id": "label_big_box_002000",
+  "stage": "label",
+  "object_id": "big_box",
+  "start": 2000,
+  "end": 2500,
+  "protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+  "output": "artifacts/label_big_box_002000",
+  "expected_inputs": {
+    "data/big_box/topup_poses.npz": "19b140bfff2fdf0c04afdb92a3fc5ba01b3fdcf6ee421841d659ede229dcb926"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "preliminary": true,
+  "protocol_sha256": "6717fc6d16ad67e871ac82791bc9dd473bcda842c06d8d97c68c2d81bb44cf8c",
+  "accepted_ticket_sha256": "09540937bd3b2b8b5d574ceb3bb93494faca23fa9be7c9b88f8922d44bd6ff77",
+  "fresh_both_plans": true,
+  "original_geometries_and_proposal_clocks_frozen": true,
+  "n_tasks": 1,
+  "n_task_seed_rows": 3,
+  "records": [
+    {
+      "task_id": "bf652420aebe0ed1",
+      "seed": 0,
+      "baseline_plan_s": 6.665412420717378,
+      "baseline_exec_s": 15.914988598853439,
+      "optimized_plan_s": 2.7943482018696764,
+      "optimized_exec_s": 11.46075803907587,
+      "optimized_opt_s": 3.0507545066066086,
+      "handoff_s": 0.00032736780121922493,
+      "baseline_total_s": 22.580401019570818,
+      "optimized_total_s": 17.305860747552153
+    },
+    {
+      "task_id": "bf652420aebe0ed1",
+      "seed": 1,
+      "baseline_plan_s": 4.762900168076158,
+      "baseline_exec_s": 16.52650718366525,
+      "optimized_plan_s": 2.8050527543139956,
+      "optimized_exec_s": 12.592220419255819,
+      "optimized_opt_s": 3.2505559660494328,
+      "handoff_s": 0.0003291759639978409,
+      "baseline_total_s": 21.289407351741406,
+      "optimized_total_s": 18.647829139619247
+    },
+    {
+      "task_id": "bf652420aebe0ed1",
+      "seed": 2,
+      "baseline_plan_s": 5.601363229565322,
+      "baseline_exec_s": 18.01469597859973,
+      "optimized_plan_s": 3.1159347505308688,
+      "optimized_exec_s": 12.133238325943841,
+      "optimized_opt_s": 3.3405530769377947,
+      "handoff_s": 0.0003326563164591789,
+      "baseline_total_s": 23.61605920816505,
+      "optimized_total_s": 18.589726153412506
+    }
+  ],
+  "mean_baseline_total_s": 22.495289193159092,
+  "mean_optimized_total_s": 18.181138680194636,
+  "limit": "One independent Bottle task. This is not statistical evidence across tasks. All 84 frozen groups continue regardless of these results."
+}

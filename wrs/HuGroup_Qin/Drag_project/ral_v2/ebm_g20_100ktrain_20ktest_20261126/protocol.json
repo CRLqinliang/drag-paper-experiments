@@ -1,0 +1,366 @@
+{
+  "version": "ebm_g20_100ktrain_20ktest_v1",
+  "prepared_at": "2026-11-26T03:06:46.053311+00:00",
+  "status": "authorized_for_execution",
+  "authorization": "User requested all seven objects use FPS20, 100k training poses and 20k test poses.",
+  "objects": [
+    "bottle",
+    "bunny",
+    "big_screwer",
+    "mug",
+    "pitcher",
+    "long_bench",
+    "big_box"
+  ],
+  "units": "distinct physical object poses, not grasp-branch nodes or repeated rows",
+  "requested": {
+    "grasp_count": 20,
+    "train_poses": 100000,
+    "test_poses": 20000
+  },
+  "proposed_auxiliary_splits": {
+    "val_poses": 10000,
+    "cal_poses": 10000,
+    "reason": "Checkpoint selection and calibration remain separate from train/test.",
+    "status": "Accepted with this training request"
+  },
+  "total_poses_per_object_with_auxiliary_splits": 140000,
+  "scene": "wrs.HuGroup_Qin.robot_sim.nova2_wrsv3gripper_drag_env_with_wall",
+  "branch_convention": "nova2_analytic_sew_v1",
+  "grasp_policy": "Select 20 grasps by greedy FPS from each object-specific larger raw candidate pool. For the first five objects, numerical replay confirms that the existing G40/G160 first 20 grasps exactly equal FPS20 from the complete original raw pool with seed 0. Reuse this verified subset, without running a second FPS over G40. Preserve the existing Big box/Long bench FPS20 catalogs.",
+  "reuse_policy": "Slice existing analytically relabeled G40 labels and label masks to identical G20 IDs after matching features, normalization and scene. Deduplicate poses and resolve spatial split eligibility before counting. Recompute train-only normalization after assembly.",
+  "split_policy": {
+    "spatial_cell_size_xy_m": 0.05,
+    "separate_spatial_cells_between_splits": true,
+    "boundary_roundoff_must_be_handled": true,
+    "old_test_poses_may_enter_training": false,
+    "old_validation_or_calibration_poses_may_enter_training": false,
+    "test_sampling_frozen_before_model_fit": true,
+    "test_used_for_checkpoint_or_calibration": false,
+    "new_pose_topups_do_not_select_on_model_test_errors": true,
+    "duplicate_rows_count_as_extra_poses": false,
+    "exact_membership_status": "pending_input_coverage_audit",
+    "assignment": "Original per-object seeded Blake2b 5cm cell hash, test/cal/val fractions .1/.1/.1, with boundary roundoff snapping. Keep old split roles for reused records; fresh poses respect the same hash."
+  },
+  "sampling_policy": "Preserve physical workspace and stable-placement construction, retain both feasible and infeasible poses. New coverage must come from new poses, not repetitions. Existing targeted augmentation and base samples need separate provenance and coverage reporting.",
+  "model_policy": {
+    "train_from_scratch": true,
+    "same_data_and_grasps_for_fa_and_go": true,
+    "new_checkpoints_in_isolated_root": true,
+    "architecture_loss_hyperparameters": "Preserve each object/variant architecture, loss, optimizer hyperparameters, seed and checkpoint monitor. Change epochs to 80, disable early stopping, and use two DataLoader workers as an execution setting."
+  },
+  "execution": {
+    "new_collection_launched": false,
+    "new_training_launched": false,
+    "current_campaign_replaced": false,
+    "current_campaign_root": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_branch_v4_20261124",
+    "next_step": "Audit reusable G20 poses after spatial separation, freeze manifests and exact deficits, then collect only missing unique poses."
+  },
+  "inventory": {
+    "bottle": {
+      "current_records": {
+        "cal": 12563,
+        "test": 8471,
+        "train": 67627,
+        "val": 11339
+      },
+      "current_exact_unique_records": {
+        "cal": 12562,
+        "test": 8471,
+        "train": 67627,
+        "val": 11339
+      },
+      "current_training_grasps": 40,
+      "new_grasp_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "grasp_manifest_sha256": "b211edd45cbf6ec783071ff8072a7a1ba504f5d009e303764c70e86f7d7d1662",
+      "minimum_additional_training_poses_before_spatial_filtering": 32373,
+      "current_spatial_split_overlap": false,
+      "eligibility_after_spatial_filtering": "not_yet_audited"
+    },
+    "bunny": {
+      "current_records": {
+        "cal": 11619,
+        "test": 9999,
+        "train": 69957,
+        "val": 8425
+      },
+      "current_exact_unique_records": {
+        "cal": 11619,
+        "test": 9999,
+        "train": 69957,
+        "val": 8425
+      },
+      "current_training_grasps": 40,
+      "new_grasp_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "grasp_manifest_sha256": "b3018dcf3886c8a6aff268d0e8330685e2dace1a8ab8c5659cf7448a09ddcaa4",
+      "minimum_additional_training_poses_before_spatial_filtering": 30043,
+      "current_spatial_split_overlap": false,
+      "eligibility_after_spatial_filtering": "not_yet_audited"
+    },
+    "big_screwer": {
+      "current_records": {
+        "cal": 9398,
+        "test": 12142,
+        "train": 66556,
+        "val": 11904
+      },
+      "current_exact_unique_records": {
+        "cal": 9398,
+        "test": 12142,
+        "train": 66556,
+        "val": 11904
+      },
+      "current_training_grasps": 40,
+      "new_grasp_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "grasp_manifest_sha256": "66a98296ed346de1c2e7f0330c31f5b238bc5cda98380d89c4b4fb7ad9c3e587",
+      "minimum_additional_training_poses_before_spatial_filtering": 33444,
+      "current_spatial_split_overlap": false,
+      "eligibility_after_spatial_filtering": "not_yet_audited"
+    },
+    "mug": {
+      "current_records": {
+        "cal": 10568,
+        "test": 10007,
+        "train": 70227,
+        "val": 9198
+      },
+      "current_exact_unique_records": {
+        "cal": 10568,
+        "test": 10007,
+        "train": 70224,
+        "val": 9198
+      },
+      "current_training_grasps": 40,
+      "new_grasp_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "grasp_manifest_sha256": "c4cfc8df1398b9a21ad1830e557220980e848c1bbc599633099181c9c84211a0",
+      "minimum_additional_training_poses_before_spatial_filtering": 29776,
+      "current_spatial_split_overlap": false,
+      "eligibility_after_spatial_filtering": "not_yet_audited"
+    },
+    "pitcher": {
+      "current_records": {
+        "cal": 9892,
+        "test": 10068,
+        "train": 67101,
+        "val": 12939
+      },
+      "current_exact_unique_records": {
+        "cal": 9892,
+        "test": 10068,
+        "train": 67100,
+        "val": 12939
+      },
+      "current_training_grasps": 40,
+      "new_grasp_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "grasp_manifest_sha256": "d590dead91891c34a4f8abd0e363a9ec792de7d30eee4ebf4dd5834fac491015",
+      "minimum_additional_training_poses_before_spatial_filtering": 32900,
+      "current_spatial_split_overlap": false,
+      "eligibility_after_spatial_filtering": "not_yet_audited"
+    },
+    "long_bench": {
+      "current_records": {
+        "cal": 20575,
+        "test": 10663,
+        "train": 164952,
+        "val": 16820
+      },
+      "current_exact_unique_records": {
+        "cal": 20575,
+        "test": 10662,
+        "train": 150436,
+        "val": 16820
+      },
+      "current_training_grasps": 20,
+      "new_grasp_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "grasp_manifest_sha256": "b307b830bfd317a1640e47d2228dd43fe48a261fb07e88250db40d39f437140e",
+      "minimum_additional_training_poses_before_spatial_filtering": 0,
+      "current_spatial_split_overlap": true,
+      "eligibility_after_spatial_filtering": "not_yet_audited"
+    },
+    "big_box": {
+      "current_records": {
+        "cal": 18583,
+        "test": 8558,
+        "train": 157326,
+        "val": 20533
+      },
+      "current_exact_unique_records": {
+        "cal": 18582,
+        "test": 8557,
+        "train": 157318,
+        "val": 20533
+      },
+      "current_training_grasps": 20,
+      "new_grasp_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "grasp_manifest_sha256": "3c9999fb938ca1ccfe19f21dbf22c30c3e8afb70cba7dbeaa5467e174453e9c6",
+      "minimum_additional_training_poses_before_spatial_filtering": 0,
+      "current_spatial_split_overlap": true,
+      "eligibility_after_spatial_filtering": "not_yet_audited"
+    }
+  },
+  "verified_raw_candidate_pool_sizes": {
+    "bottle": 352,
+    "bunny": 252,
+    "big_screwer": 236,
+    "mug": 195,
+    "pitcher": 188
+  },
+  "grasp_source_audit": "grasp_source_audit.json",
+  "epoch_amendment": {
+    "epochs_all_objects_all_variants": 80,
+    "early_stopping": false,
+    "authorization": "User explicitly requested all models train for 80 epochs and a report after completion.",
+    "authorized_at": 1795662972.037068
+  },
+  "variants": [
+    "fa",
+    "go"
+  ]
+}

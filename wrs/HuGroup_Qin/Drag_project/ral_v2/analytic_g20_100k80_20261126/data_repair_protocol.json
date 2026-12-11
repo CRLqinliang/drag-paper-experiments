@@ -1,0 +1,13 @@
+{
+  "manifest_hash": "f1d362f2485f64937120d9b59d288f4c692e11b935d2537decd48e70c90f5e4c",
+  "created_at": 1795575181.904614,
+  "authorization": "User requested completing remaining repairs before subsequent experiments",
+  "main_collection_attempt_cap": 32000,
+  "original_collection_attempt_cap": 8000,
+  "score_endpoint_attempt_cap": 32000,
+  "sampling_policy": "Continue original checkpoint/seed stream for main tasks. Score reserves first, then original endpoint distribution and original fallback curve generator. Replace invalid slots only, same split and per-object count. No downstream planning outcomes used.",
+  "per_task_witness_budgets_changed": false,
+  "candidate_generation_budgets_changed": false,
+  "planning_budgets_changed": false,
+  "auto_release_downstream_gate": false
+}

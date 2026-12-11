@@ -1,0 +1,640 @@
+{
+  "version": "paired_resource_recheck_v2_fixed_desktop_baseline",
+  "created_at": 1795836954.5596912,
+  "hostname": "WRS-A6000",
+  "parent_manifest_sha256": "065f389156075a33bef671f7802acc699d8bf214808a228b6530e062f61f5b37",
+  "parent_jobs_sha256": "146fe72ae1d65ee7004f0ac6dfdde503eaa511775513ca4de9e34d5e676c3046",
+  "model_binding_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+  "original_review_sha256": "5b9eade4aef16b43f8faa03143e8d8c68f64bdaebe52d2129996f8c64ed9ab60",
+  "execution_code_sha256": {
+    "model_binding.py": "333163ebcf4b3a629139c48516c6c32651abcef3609c75a18b52bb15a8558fae",
+    "native_memory_policy.py": "6de792940c9dadf470a5bd7777dc8341f3ffb1411f63ec568dcafca1418d0e16",
+    "deadline_protocol.py": "df4b24581a19bd7aa61999233a25cba5d9c7167a106e7d4f5016d07e38600b9a",
+    "wall_scene.py": "3a6eacd57456b5c898671656b79810eb312a25d696f729f7db52976067da14ad",
+    "timing_sampling.py": "9e142b03bb9c34ab585d3a1f244b1c26b1aa15ae22ac51800ef2231cfe40d4a6",
+    "isolated_provenance.py": "a5c05ee8dc0335c088b90a7d3203678f972cfea78f813f8812831fde143d6f6d",
+    "resource_recheck_20261128/driver_v2.py": "918d6736b5bdb44cebbaf2f30c219d58343d068cf9b8d8a9e1cd65a7a0b814df",
+    "resource_recheck_20261128/study_v2.py": "5e2aa557321aa4cb8038068508d2956ae295ceb8b1f551a268aa3d48f27a64ec",
+    "resource_recheck_20261128/sync_v2.py": "6a02278f0718317d63d6ca7bcdbef0b489eea81c4a0213d8d3a3a24562ac68ab",
+    "resource_recheck_20261128/desktop_baseline_v2.json": "5f9d2cc0a8b5df698ac2418c0a8911c274d8120575160e1d403db73badb09fcc"
+  },
+  "jobs": [
+    {
+      "id": "timing_bottle_repair",
+      "original_job": {
+        "args": {
+          "kind": "repair",
+          "object_id": "bottle"
+        },
+        "cpu": 11,
+        "deps": [
+          "freeze_bottle",
+          "train_bottle_fa",
+          "train_bottle_go"
+        ],
+        "exclusive": true,
+        "gpu": 1,
+        "host": "local",
+        "id": "timing_bottle_repair",
+        "memory_gb": 8,
+        "output": "artifacts/timing_bottle_repair",
+        "priority": -10,
+        "seconds": 4500,
+        "stage": "timing"
+      },
+      "original_done_sha256": "21003e26d912f2aa50833ef44eb8d5548db60aad63e7fe6898adea0439cb8619"
+    },
+    {
+      "id": "timing_bunny_refinement",
+      "original_job": {
+        "args": {
+          "kind": "refinement",
+          "object_id": "bunny"
+        },
+        "cpu": 11,
+        "deps": [
+          "freeze_bunny",
+          "train_bunny_fa",
+          "train_bunny_go"
+        ],
+        "exclusive": true,
+        "gpu": 1,
+        "host": "local",
+        "id": "timing_bunny_refinement",
+        "memory_gb": 8,
+        "output": "artifacts/timing_bunny_refinement",
+        "priority": -10,
+        "seconds": 4500,
+        "stage": "timing"
+      },
+      "original_done_sha256": "12b4fec4365b5351860f98a29228566b88dca0266d14edde4ba58dfcd0240ddb"
+    },
+    {
+      "id": "timing_bunny_repair",
+      "original_job": {
+        "args": {
+          "kind": "repair",
+          "object_id": "bunny"
+        },
+        "cpu": 11,
+        "deps": [
+          "freeze_bunny",
+          "train_bunny_fa",
+          "train_bunny_go"
+        ],
+        "exclusive": true,
+        "gpu": 1,
+        "host": "local",
+        "id": "timing_bunny_repair",
+        "memory_gb": 8,
+        "output": "artifacts/timing_bunny_repair",
+        "priority": -10,
+        "seconds": 4500,
+        "stage": "timing"
+      },
+      "original_done_sha256": "1795ccb6cdfc33e6673b5a04b925c2130061063baee8a3ee1f303da8d2a484b2"
+    },
+    {
+      "id": "timing_big_screwer_refinement",
+      "original_job": {
+        "args": {
+          "kind": "refinement",
+          "object_id": "big_screwer"
+        },
+        "cpu": 11,
+        "deps": [
+          "freeze_big_screwer",
+          "train_big_screwer_fa",
+          "train_big_screwer_go"
+        ],
+        "exclusive": true,
+        "gpu": 1,
+        "host": "local",
+        "id": "timing_big_screwer_refinement",
+        "memory_gb": 8,
+        "output": "artifacts/timing_big_screwer_refinement",
+        "priority": -10,
+        "seconds": 4500,
+        "stage": "timing"
+      },
+      "original_done_sha256": "7b600bb4143d04d2708e9fc02f55c83aa66cfee28538d7767a948e9f2c135bba"
+    },
+    {
+      "id": "fig7_bottle_075",
+      "original_job": {
+        "args": {
+          "end": 90,
+          "object_id": "bottle",
+          "start": 75
+        },
+        "cpu": 11,
+        "deps": [
+          "timing_bottle_refinement"
+        ],
+        "exclusive": true,
+        "gpu": 0,
+        "host": "local",
+        "id": "fig7_bottle_075",
+        "memory_gb": 2,
+        "output": "artifacts/fig7_bottle_075",
+        "priority": 0,
+        "seconds": 600,
+        "stage": "fig7"
+      },
+      "original_done_sha256": "992822ff23cd0498669dd7a7a122dd0caddd0d1510f631a46ecd01874c3ebd99"
+    },
+    {
+      "id": "fig7_bottle_090",
+      "original_job": {
+        "args": {
+          "end": 105,
+          "object_id": "bottle",
+          "start": 90
+        },
+        "cpu": 11,
+        "deps": [
+          "timing_bottle_refinement"
+        ],
+        "exclusive": true,
+        "gpu": 0,
+        "host": "local",
+        "id": "fig7_bottle_090",
+        "memory_gb": 2,
+        "output": "artifacts/fig7_bottle_090",
+        "priority": 0,
+        "seconds": 600,
+        "stage": "fig7"
+      },
+      "original_done_sha256": "58eddcecc726bfb071d2a55c9e01c893cf4e9b9222f422e6c426cfcb74b9a798"
+    },
+    {
+      "id": "fig7_bottle_105",
+      "original_job": {
+        "args": {
+          "end": 120,
+          "object_id": "bottle",
+          "start": 105
+        },
+        "cpu": 11,
+        "deps": [
+          "timing_bottle_refinement"
+        ],
+        "exclusive": true,
+        "gpu": 0,
+        "host": "local",
+        "id": "fig7_bottle_105",
+        "memory_gb": 2,
+        "output": "artifacts/fig7_bottle_105",
+        "priority": 0,
+        "seconds": 600,
+        "stage": "fig7"
+      },
+      "original_done_sha256": "3d650540c1cf746658d7c1ff5a348e14454b9f90d9520db73e204ea185282bd6"
+    },
+    {
+      "id": "fig7_bottle_120",
+      "original_job": {
+        "args": {
+          "end": 135,
+          "object_id": "bottle",
+          "start": 120
+        },
+        "cpu": 11,
+        "deps": [
+          "timing_bottle_refinement"
+        ],
+        "exclusive": true,
+        "gpu": 0,
+        "host": "local",
+        "id": "fig7_bottle_120",
+        "memory_gb": 2,
+        "output": "artifacts/fig7_bottle_120",
+        "priority": 0,
+        "seconds": 600,
+        "stage": "fig7"
+      },
+      "original_done_sha256": "91d03f962f9438de71c93c714dff4f6849512c1d6dca78c11d6526dcfceac9c3"
+    },
+    {
+      "id": "fig7_bottle_135",
+      "original_job": {
+        "args": {
+          "end": 150,
+          "object_id": "bottle",
+          "start": 135
+        },
+        "cpu": 11,
+        "deps": [
+          "timing_bottle_refinement"
+        ],
+        "exclusive": true,
+        "gpu": 0,
+        "host": "local",
+        "id": "fig7_bottle_135",
+        "memory_gb": 2,
+        "output": "artifacts/fig7_bottle_135",
+        "priority": 0,
+        "seconds": 600,
+        "stage": "fig7"
+      },
+      "original_done_sha256": "b0f37bde895bed65eb6173c84a4fe6dee56b869415d714cbd4703569eda69eab"
+    },
+    {
+      "id": "fig7_bottle_150",
+      "original_job": {
+        "args": {
+          "end": 165,
+          "object_id": "bottle",
+          "start": 150
+        },
+        "cpu": 11,
+        "deps": [
+          "timing_bottle_refinement"
+        ],
+        "exclusive": true,
+        "gpu": 0,
+        "host": "local",
+        "id": "fig7_bottle_150",
+        "memory_gb": 2,
+        "output": "artifacts/fig7_bottle_150",
+        "priority": 0,
+        "seconds": 600,
+        "stage": "fig7"
+      },
+      "original_done_sha256": "fcb0a75d7ef066b29f60874d6e9c96e6e5ac6086b664552a00e1cfd1fc885602"
+    },
+    {
+      "id": "fig7_bottle_165",
+      "original_job": {
+        "args": {
+          "end": 180,
+          "object_id": "bottle",
+          "start": 165
+        },
+        "cpu": 11,
+        "deps": [
+          "timing_bottle_refinement"
+        ],
+        "exclusive": true,
+        "gpu": 0,
+        "host": "local",
+        "id": "fig7_bottle_165",
+        "memory_gb": 2,
+        "output": "artifacts/fig7_bottle_165",
+        "priority": 0,
+        "seconds": 600,
+        "stage": "fig7"
+      },
+      "original_done_sha256": "b5384452e6a3209d02ce8c488b640680c4434920b7f16c4ecdbbc0b7e46fb019"
+    },
+    {
+      "id": "fig7_bunny_000",
+      "original_job": {
+        "args": {
+          "end": 15,
+          "object_id": "bunny",
+          "start": 0
+        },
+        "cpu": 11,
+        "deps": [
+          "timing_bunny_refinement"
+        ],
+        "exclusive": true,
+        "gpu": 0,
+        "host": "local",
+        "id": "fig7_bunny_000",
+        "memory_gb": 2,
+        "output": "artifacts/fig7_bunny_000",
+        "priority": 0,
+        "seconds": 600,
+        "stage": "fig7"
+      },
+      "original_done_sha256": "b8d71a9f85df00765b25ed98577b5c51b8e07ef3562b4d16fb0f59a8a064e7df"
+    },
+    {
+      "id": "fig7_bunny_015",
+      "original_job": {
+        "args": {
+          "end": 30,
+          "object_id": "bunny",
+          "start": 15
+        },
+        "cpu": 11,
+        "deps": [
+          "timing_bunny_refinement"
+        ],
+        "exclusive": true,
+        "gpu": 0,
+        "host": "local",
+        "id": "fig7_bunny_015",
+        "memory_gb": 2,
+        "output": "artifacts/fig7_bunny_015",
+        "priority": 0,
+        "seconds": 600,
+        "stage": "fig7"
+      },
+      "original_done_sha256": "7682e7eb7b67db70e4f21d528133967d8abfea7f5cef1674f575073a7585db0a"
+    },
+    {
+      "id": "fig7_bunny_030",
+      "original_job": {
+        "args": {
+          "end": 45,
+          "object_id": "bunny",
+          "start": 30
+        },
+        "cpu": 11,
+        "deps": [
+          "timing_bunny_refinement"
+        ],
+        "exclusive": true,
+        "gpu": 0,
+        "host": "local",
+        "id": "fig7_bunny_030",
+        "memory_gb": 2,
+        "output": "artifacts/fig7_bunny_030",
+        "priority": 0,
+        "seconds": 600,
+        "stage": "fig7"
+      },
+      "original_done_sha256": "c83da21464c353b8e418e94af4a1f75f2b264f34cd120c127dce128c7d926626"
+    },
+    {
+      "id": "fig7_bunny_045",
+      "original_job": {
+        "args": {
+          "end": 60,
+          "object_id": "bunny",
+          "start": 45
+        },
+        "cpu": 11,
+        "deps": [
+          "timing_bunny_refinement"
+        ],
+        "exclusive": true,
+        "gpu": 0,
+        "host": "local",
+        "id": "fig7_bunny_045",
+        "memory_gb": 2,
+        "output": "artifacts/fig7_bunny_045",
+        "priority": 0,
+        "seconds": 600,
+        "stage": "fig7"
+      },
+      "original_done_sha256": "a756c74b3b21725f077e2b987a1359c35c8f9fd62199d7af72ddefa4e2174895"
+    },
+    {
+      "id": "fig7_bunny_060",
+      "original_job": {
+        "args": {
+          "end": 75,
+          "object_id": "bunny",
+          "start": 60
+        },
+        "cpu": 11,
+        "deps": [
+          "timing_bunny_refinement"
+        ],
+        "exclusive": true,
+        "gpu": 0,
+        "host": "local",
+        "id": "fig7_bunny_060",
+        "memory_gb": 2,
+        "output": "artifacts/fig7_bunny_060",
+        "priority": 0,
+        "seconds": 600,
+        "stage": "fig7"
+      },
+      "original_done_sha256": "80b58aa10e3e953954ac726ce642c825104472b5f6fe21e8cb795f8a77eacddf"
+    },
+    {
+      "id": "fig7_bunny_075",
+      "original_job": {
+        "args": {
+          "end": 90,
+          "object_id": "bunny",
+          "start": 75
+        },
+        "cpu": 11,
+        "deps": [
+          "timing_bunny_refinement"
+        ],
+        "exclusive": true,
+        "gpu": 0,
+        "host": "local",
+        "id": "fig7_bunny_075",
+        "memory_gb": 2,
+        "output": "artifacts/fig7_bunny_075",
+        "priority": 0,
+        "seconds": 600,
+        "stage": "fig7"
+      },
+      "original_done_sha256": "084c7b1a8b19f5c2307a2337b23c97eb766841d2a7338435820bf0a1ed1c4f2b"
+    },
+    {
+      "id": "fig7_bunny_090",
+      "original_job": {
+        "args": {
+          "end": 105,
+          "object_id": "bunny",
+          "start": 90
+        },
+        "cpu": 11,
+        "deps": [
+          "timing_bunny_refinement"
+        ],
+        "exclusive": true,
+        "gpu": 0,
+        "host": "local",
+        "id": "fig7_bunny_090",
+        "memory_gb": 2,
+        "output": "artifacts/fig7_bunny_090",
+        "priority": 0,
+        "seconds": 600,
+        "stage": "fig7"
+      },
+      "original_done_sha256": "adb6c550963429df717b8332850e546eb9665ddc476cc355dbbaeeed55f3c79f"
+    },
+    {
+      "id": "fig7_bunny_105",
+      "original_job": {
+        "args": {
+          "end": 120,
+          "object_id": "bunny",
+          "start": 105
+        },
+        "cpu": 11,
+        "deps": [
+          "timing_bunny_refinement"
+        ],
+        "exclusive": true,
+        "gpu": 0,
+        "host": "local",
+        "id": "fig7_bunny_105",
+        "memory_gb": 2,
+        "output": "artifacts/fig7_bunny_105",
+        "priority": 0,
+        "seconds": 600,
+        "stage": "fig7"
+      },
+      "original_done_sha256": "5b86d16208c6bc3acdcdae282235f6596172517a012e80d72ffa591bbcb1674c"
+    },
+    {
+      "id": "fig7_bunny_120",
+      "original_job": {
+        "args": {
+          "end": 135,
+          "object_id": "bunny",
+          "start": 120
+        },
+        "cpu": 11,
+        "deps": [
+          "timing_bunny_refinement"
+        ],
+        "exclusive": true,
+        "gpu": 0,
+        "host": "local",
+        "id": "fig7_bunny_120",
+        "memory_gb": 2,
+        "output": "artifacts/fig7_bunny_120",
+        "priority": 0,
+        "seconds": 600,
+        "stage": "fig7"
+      },
+      "original_done_sha256": "5879984253ee8bf855915df063e53f08c99d4ca208a081d71d53d814d295d5c2"
+    },
+    {
+      "id": "fig7_bunny_135",
+      "original_job": {
+        "args": {
+          "end": 150,
+          "object_id": "bunny",
+          "start": 135
+        },
+        "cpu": 11,
+        "deps": [
+          "timing_bunny_refinement"
+        ],
+        "exclusive": true,
+        "gpu": 0,
+        "host": "local",
+        "id": "fig7_bunny_135",
+        "memory_gb": 2,
+        "output": "artifacts/fig7_bunny_135",
+        "priority": 0,
+        "seconds": 600,
+        "stage": "fig7"
+      },
+      "original_done_sha256": "c37589b9f29fbf0d1b6f3d2d7152c1129409acb3c9b45dc8db0d21005bcd1082"
+    },
+    {
+      "id": "fig7_bunny_150",
+      "original_job": {
+        "args": {
+          "end": 165,
+          "object_id": "bunny",
+          "start": 150
+        },
+        "cpu": 11,
+        "deps": [
+          "timing_bunny_refinement"
+        ],
+        "exclusive": true,
+        "gpu": 0,
+        "host": "local",
+        "id": "fig7_bunny_150",
+        "memory_gb": 2,
+        "output": "artifacts/fig7_bunny_150",
+        "priority": 0,
+        "seconds": 600,
+        "stage": "fig7"
+      },
+      "original_done_sha256": "fbe15eaa96b88328adc429f06b2fca96a0b786484cd4bac0172e26f6015119dd"
+    },
+    {
+      "id": "fig7_bunny_165",
+      "original_job": {
+        "args": {
+          "end": 180,
+          "object_id": "bunny",
+          "start": 165
+        },
+        "cpu": 11,
+        "deps": [
+          "timing_bunny_refinement"
+        ],
+        "exclusive": true,
+        "gpu": 0,
+        "host": "local",
+        "id": "fig7_bunny_165",
+        "memory_gb": 2,
+        "output": "artifacts/fig7_bunny_165",
+        "priority": 0,
+        "seconds": 600,
+        "stage": "fig7"
+      },
+      "original_done_sha256": "da481844b42ec110385f604f61f42096f2b0bb481c05bd0223d4e3f9605c7b43"
+    }
+  ],
+  "unchanged": [
+    "all endpoint pairs",
+    "all optimizer and planning seeds",
+    "all14 new 80-epoch models",
+    "wall scene",
+    "FPS20",
+    "lambda=0.25",
+    "alpha_e=32",
+    "10 validation workers",
+    "budgets",
+    "planning policy"
+  ],
+  "fresh_hgdp_timing": true,
+  "original_hgdp_timing_reuse_disabled_for_recheck": true,
+  "external_monitor": {
+    "sample_interval_s": 5,
+    "per_process_cpu_limit_cores": 0.5,
+    "aggregate_external_cpu_limit_cores": 1.0,
+    "external_gpu_compute_processes_allowed": 0,
+    "quiet_samples_before_job": 3,
+    "transfer_only_between_timed_jobs": true,
+    "overlap_policy": "Keep contaminated attempts, wait for quiet and retry the same fixed inputs.",
+    "desktop_platform_baseline": "Frozen PID, starttime, comm, command and cgroup identities; CPU <=1.25 cores per service and <=1.5 total. Known desktop GPU allocation <=330MiB, SM<=10%, encoder<=25%. Other external compute remains disallowed.",
+    "machine_wide_isolation_claimed": false
+  },
+  "adoption_policy": "All preselected clean, geometry-consistent repeated observations are retained regardless of speed or success. Old campaign outputs remain immutable. Paired comparisons precede publication.",
+  "fig7_geometry_source": "Original frozen timing candidates. Bunny K3 time source redirects to the matching clean repeated timing after exact ESDP control-array and hard-prefix outcome comparison.",
+  "new_results_location": "resource_recheck_20261128/attempts; never overwrite artifacts/ or original COMPLETE.",
+  "automatic_stop_enabled": false,
+  "supersedes_protocol_sha256": "ef3fe31071c9816c4dbe61d78623157e7ed2dde69bbdd2440df9580a2b80d57b",
+  "v1_state": "No study workers or results, only preflight monitoring; archived in preflight_v1_display_blocked.",
+  "desktop_baseline": {
+    "observed_at": 1795836867.7901964,
+    "desktop_processes": [
+      {
+        "pid": 2267,
+        "start_ticks": "1762",
+        "command": "/usr/libexec/gnome-remote-desktop-daemon",
+        "comm": "gnome-remote-de",
+        "cgroup": "/user.slice/user-1000.slice/user@1000.service/app.slice/gnome-remote-desktop.service",
+        "max_cpu_cores": 1.25,
+        "identity_source": "proc cmdline/comm/starttime/cgroup; NVIDIA process-name evidence for desktop GPU process"
+      },
+      {
+        "pid": 2366,
+        "start_ticks": "1823",
+        "command": "/opt/teamviewer/tv_bin/TeamViewer",
+        "comm": "TeamViewer",
+        "cgroup": "/user.slice/user-1000.slice/user@1000.service/app.slice/dbus.service",
+        "max_cpu_cores": 1.25,
+        "identity_source": "proc cmdline/comm/starttime/cgroup; NVIDIA process-name evidence for desktop GPU process"
+      }
+    ],
+    "max_desktop_cpu_cores": 1.5,
+    "max_gpu_memory_mib": {
+      "2267": 330
+    },
+    "reason": "Known resident remote-desktop services frozen before any result, measured platform background not machine-wide isolation. All other compute remains gated."
+  },
+  "desktop_baseline_sha256": "5f9d2cc0a8b5df698ac2418c0a8911c274d8120575160e1d403db73badb09fcc",
+  "service_unit": "drag-resource-recheck-v2-20261128.service"
+}

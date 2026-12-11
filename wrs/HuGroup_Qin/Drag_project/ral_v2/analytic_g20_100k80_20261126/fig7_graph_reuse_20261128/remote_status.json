@@ -1,0 +1,62 @@
+{
+  "phase": "running",
+  "completed": [
+    "equivalence",
+    "fig7_bottle_090",
+    "fig7_big_box_000",
+    "fig7_big_box_015",
+    "fig7_big_box_030",
+    "fig7_big_box_045",
+    "fig7_big_box_060",
+    "fig7_big_box_075",
+    "fig7_big_box_090",
+    "fig7_big_box_105",
+    "fig7_big_box_120",
+    "fig7_big_box_135",
+    "fig7_big_box_150",
+    "fig7_big_box_165",
+    "fig7_big_screwer_000",
+    "fig7_big_screwer_015",
+    "fig7_big_screwer_030",
+    "fig7_big_screwer_045",
+    "fig7_big_screwer_060",
+    "fig7_big_screwer_075",
+    "fig7_big_screwer_090"
+  ],
+  "total": 85,
+  "current_job": "fig7_big_screwer_105",
+  "attempt": 1,
+  "started_at": 1795867451.9241908,
+  "progress": {
+    "completed": 12,
+    "total": 15,
+    "last_key": "big_screwer:9f5bb482bcd5cc78:2",
+    "last_case_wall_s": 21.22564697265625
+  },
+  "dirty_samples": 0,
+  "resource": {
+    "time": 1795867671.101084,
+    "external_cpu_cores": 0,
+    "external_busy_processes": [],
+    "desktop_baseline_cpu": [
+      {
+        "pid": 2366,
+        "comm": "TeamViewer",
+        "cores": 1.0009081854136792
+      }
+    ],
+    "desktop_baseline_gpu": [
+      {
+        "pid": 2267,
+        "memory_mib": 266.0,
+        "sm_percent": 0,
+        "encoder_percent": 0
+      }
+    ],
+    "desktop_baseline_sha256": "5f9d2cc0a8b5df698ac2418c0a8911c274d8120575160e1d403db73badb09fcc",
+    "external_gpu_pids": [],
+    "clean": true,
+    "sampling_interval_s": 5.095372457057238
+  },
+  "updated_at": 1795867671.1012793
+}

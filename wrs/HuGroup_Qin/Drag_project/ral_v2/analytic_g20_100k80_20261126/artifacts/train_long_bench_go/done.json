@@ -1,0 +1,39 @@
+{
+  "elapsed_s": 1349.6574430465698,
+  "execution": "pretrained_model_import",
+  "exports": {
+    "artifacts/train_long_bench_go/comparison.json": "2885c9dcc827ee5f540d4fc7eeb337e3dbc1fb76821c7a9d569ca8c5100fbe10",
+    "artifacts/train_long_bench_go/curve.jsonl": "edfc90efc021af1715a8fba2754e5352749006beadf15e4c1cf53c8565ae9dbb",
+    "artifacts/train_long_bench_go/execution_platform.json": "902d86cecc7b6460f2c7ded96a588fbcd417523a82472461c105205f791bb88e",
+    "artifacts/train_long_bench_go/progress.json": "180774dafa93dccc5fcc4933b63975bba8c5e9df115c893c75d2cc70a5e46fca",
+    "data/long_bench/models/go/calibration_report.json": "fd61927636749ab65fed63dbbed7607287cca9d2915f50f9e7e11655bbc35158",
+    "data/long_bench/models/go/checkpoints/best.pt": "912e32265f1f7342ec39cf3512091763386f6fe45da7b432e359a6439bc3f10b",
+    "data/long_bench/models/go/checkpoints/latest.pt": "3ada41f194bf72a15128ac83217042786373db6aa38df4588fbb7d5a100d2f02",
+    "data/long_bench/models/go/train.yaml": "f7ccd97b494cb5e09708677ca17093e01fbd6309763c3a9cc34a88065bd3b1ae",
+    "data/long_bench/models/go/train_template.json": "fd2c0751e8ece49376a4b01943655c2302d6b97d7eeddd998823fa811a4227b4"
+  },
+  "fingerprint": "46c9dce02413826ac485a79a92c625cac6743fc58d027fa6b3ba827ae41415c5",
+  "finished_at": 1795671167.9796026,
+  "imported_at": 1795678370.222572,
+  "job": {
+    "expected_inputs": {
+      "data/long_bench/models/go/train_template.json": "fd2c0751e8ece49376a4b01943655c2302d6b97d7eeddd998823fa811a4227b4"
+    },
+    "id": "train_long_bench_go",
+    "object_id": "long_bench",
+    "output": "artifacts/train_long_bench_go",
+    "protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+    "stage": "train",
+    "variant": "go"
+  },
+  "job_id": "train_long_bench_go",
+  "manifest_hash": "0885e93d30ac575ecaa807ea19126c266159494f73b37ba02d25f45ab21f5193",
+  "protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+  "result_hash": "f287853bfd3df1d64c2b9a80c76a996f1059b2e4884e99096e5d7cf5cbe30850",
+  "reused_from": {
+    "done_json": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/ebm_g20_100ktrain_20ktest_20261126/artifacts/train_long_bench_go/done.json",
+    "done_sha256": "e7c691a1471da17269b76f91b4c29ccc52c80bc4026d5cacb28dd07944afed31",
+    "manifest_hash": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee"
+  },
+  "stage": "train"
+}

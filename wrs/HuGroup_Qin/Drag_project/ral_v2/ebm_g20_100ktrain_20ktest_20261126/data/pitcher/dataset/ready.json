@@ -1,0 +1,10 @@
+{
+  "protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+  "exports": {
+    "data/pitcher/dataset/split_manifest.json": "f2667ef6bc86bc763e7640518a3b40b58cb625d8df52343df0be2137f5894658",
+    "data/pitcher/dataset/train.npz": "6db8044dabd20e05e9f740e37e97b41fcd18df42668b88c9c452ee0a7b3c3dec",
+    "data/pitcher/dataset/cal.npz": "4f4fb5ea2784230431f3244c23e4fa55ba4f4e80faa2e5b689059cd377512937",
+    "data/pitcher/dataset/val.npz": "9d435e31fe3ca8b07ce28896624d582346a4be225736de0461f8ea5198581213",
+    "data/pitcher/dataset/test.npz": "b6efd1ae8801b06887522059c8b8355b5ac166d7677c029acf43b3b39984c8d0"
+  }
+}

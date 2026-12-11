@@ -1,0 +1,103 @@
+# Parent-disjoint SoftDP/HG-DP gap validation on feasible-cache anchors.
+protocol_version: drag_v8
+
+paths:
+  grasp_pickle: /home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Shared_grasp_project/grasps/Bottle/bottle_grasp_57.pickle
+  object_mesh: /home/lqin/Desktop/wrs/wrs/HuGroup_Qin/objects/meshes/bottle.stl
+  trajectory_cache: /home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/new_experiment/trajectory_cache/data/bspline_near_infeasible_full_bottle_57.pkl
+  family_aware_checkpoint: /home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/family_aware_ebm/checkpoints/family_aware_ebm/best.pt
+  grasp_only_checkpoint: /home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/family_aware_ebm/checkpoints/grasp_only_ebm/best.pt
+  mask_cache_dir: /home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/new_experiment/datasets/cache
+
+graph:
+  num_grasps: 57
+  num_ik_families: 8
+  mu_switch: 1.0
+  mu_regrasp: 1.0
+  tau_joint_deg: 17.2
+  lambda_eval: 0.25
+
+surrogate:
+  energy_threshold: FROM_CALIBRATION
+  energy_temperature: FROM_CALIBRATION
+
+proposal:
+  num_chains: 10
+  num_gradient_steps: 10
+  shortlist_k: 5
+  cma_budget: 5
+  step_size: 0.02
+  init_scale: 0.3
+  n_ctrl: 13
+  degree: 3
+  opt_scale_xy: 0.05
+  opt_scale_theta: 0.3
+  lambda_gen: [0.25]
+  seeds: [0]
+  resample:
+    target_step_xy: 0.01
+    target_step_theta: 0.05
+    min_waypoints: 20
+    max_waypoints: 300
+
+data:
+  mode: gap
+  smoke:
+    common_pool_tasks: 5
+    perturbations_per_scale: 2
+    calibration_tasks_per_cohort: 3
+    test_tasks_per_cohort: 5
+    sensitivity_tasks: 5
+    e3_n_pass: 20
+    e3_n_fail: 20
+  full:
+    common_pool_tasks: 30
+    perturbations_per_scale: 6
+    calibration_tasks_per_cohort: 20
+    test_tasks_per_cohort: 100
+    sensitivity_tasks: 50
+    e3_n_pass: 100
+    e3_n_fail: 100
+  gap:
+    common_pool_tasks: 24
+    perturbations_per_scale: 3
+    calibration_tasks_per_cohort: 5
+    test_tasks_per_cohort: 19
+    sensitivity_tasks: 24
+    e3_n_pass: 50
+    e3_n_fail: 50
+  perturb_scales:
+    s002: 0.02
+    s004: 0.04
+    s007: 0.07
+    s011: 0.11
+    s016: 0.16
+  hard_pass_target_lo: 0.4
+  hard_pass_target_hi: 0.7
+  min_pose_feasible_ratio: 0.90
+  mixed_task_target: 0.5
+
+e1:
+  lambda_sweep: [0.25]
+  mass_cutoff: 0.999
+  max_r: 10
+  max_s: 10
+  dup_factors: [1, 2, 4, 8]
+
+e2:
+  k_sweep: [1, 3, 5, 10]
+  n_calibration_tasks: 5
+
+e3:
+  eta_grid: [0.01, 0.02, 0.05]
+  n_pass: 50
+  n_fail: 50
+
+e7: {}
+e8: {}
+stats:
+  bootstrap_samples: 1000
+  ci: 0.95
+
+device: cuda
+seed: 0

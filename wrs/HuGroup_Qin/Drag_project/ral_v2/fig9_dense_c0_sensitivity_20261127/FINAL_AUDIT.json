@@ -1,0 +1,21 @@
+{
+  "verified_at": 1795751041.8961718,
+  "n_candidates_inspected": 44,
+  "n_selected": 30,
+  "reference_samples_replayed": 72680,
+  "graph_evaluations": 750,
+  "nominal_c_star_distribution": {
+    "0": 30
+  },
+  "R0_min": 0.9,
+  "R0_max": 1.0,
+  "graph_invalid_evaluations": 0,
+  "maximum_reference_fk_position_error_m": 5.171503134985231e-06,
+  "maximum_reference_fk_rotation_error_rad": 1.4063620857451009e-05,
+  "default_graph_not_used_for_admission": true,
+  "manuscript_scope": "Fig.9 include/caption and its sensitivity paragraph only",
+  "paper_visual_review_passed": true,
+  "main_campaign_pid_unchanged": 2044473,
+  "paper_tex_sha256": "d89303827ce19350c10cb3782a5a394bcfaacdee4dee37f5ce07fbd49659885e",
+  "paper_pdf_sha256": "dd58f2f30b9bd74ad40941c13a5fdf6c50b77fcc1e83234003d2a8f301b266b9"
+}

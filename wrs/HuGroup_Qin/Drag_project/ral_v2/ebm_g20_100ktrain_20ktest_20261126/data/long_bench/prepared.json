@@ -1,0 +1,64 @@
+{
+  "object_id": "long_bench",
+  "complete": true,
+  "protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+  "seed": 707,
+  "stable_placements": 6,
+  "grasp_count": 20,
+  "splits": {
+    "train": {
+      "original_records": 164952,
+      "region_eligible_unique_records": 128471,
+      "reused_poses": 100000,
+      "new_poses_required": 0,
+      "known_labels": 15999976,
+      "positive_labels": 1363141
+    },
+    "val": {
+      "original_records": 16820,
+      "region_eligible_unique_records": 8204,
+      "reused_poses": 8204,
+      "new_poses_required": 1796,
+      "known_labels": 1312640,
+      "positive_labels": 112442
+    },
+    "cal": {
+      "original_records": 20575,
+      "region_eligible_unique_records": 11967,
+      "reused_poses": 10000,
+      "new_poses_required": 0,
+      "known_labels": 1600000,
+      "positive_labels": 141502
+    },
+    "test": {
+      "original_records": 10663,
+      "region_eligible_unique_records": 10658,
+      "reused_poses": 10658,
+      "new_poses_required": 9342,
+      "known_labels": 1705280,
+      "positive_labels": 150369
+    }
+  },
+  "new_pose_count": 11138,
+  "inputs_sha256": {
+    "data/long_bench/datasets/fa/train.npz": "bfc30d2aa4fac68dc071e3075b3ccb6485d6c8e7d5f4e413bde817efd2dc6f68",
+    "data/long_bench/datasets/fa/val.npz": "36ec7f0a4ed22f8ee5a3046ee91ef6e536da86c59c024a15e33c9a2c25fa9d2c",
+    "data/long_bench/datasets/fa/cal.npz": "5d624886c49d014c1cb5f5e7b309bac2b262d47c25abc8177c3b89ae8929aa4b",
+    "data/long_bench/datasets/fa/test.npz": "988fcf0198a46e64220d0f40a24af4214f1736ffb43185338abd44560683ba13"
+  },
+  "exports": {
+    "data/long_bench/grasps.npy": "aa28c07d7ec21148d50e202175ff4a659a0d8f3e07668ad13970da7338f67b9a",
+    "data/long_bench/topup_poses.npz": "68b9b65ba88b20de8fbce88fb35dc2f246503c1930ee1aab13f37e0a5de0d1b5",
+    "data/long_bench/base/train.npz": "ebe1d07312039c1536511bbba759f963558f75b1a5876f5ede4345b28d7c7bd8",
+    "data/long_bench/base/cal.npz": "5a8a8d3d357c012d716474a2c6ac1a46d48d07592cf6cf6c05091193bb0fb124",
+    "data/long_bench/base/val.npz": "f76bc8aad355ca2ef4f7bee971cb002713807c44eb36e58a63c5860479c5227c",
+    "data/long_bench/base/test.npz": "2d459c885a507495aafd89b45425384e10ec835b355551c133c1564b0f8e2960",
+    "data/long_bench/models/go/train_template.json": "fd2c0751e8ece49376a4b01943655c2302d6b97d7eeddd998823fa811a4227b4",
+    "data/long_bench/models/fa/train_template.json": "9a600fed47b9b4360686666525348eabb4d1c208a892751cdab3a588a42054cf"
+  },
+  "config_templates": {
+    "fa": "data/long_bench/models/fa/train_template.json",
+    "go": "data/long_bench/models/go/train_template.json"
+  },
+  "prepared_at": 1795663094.5492346
+}

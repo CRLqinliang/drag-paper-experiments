@@ -1,0 +1,7 @@
+{
+  "prior_protocol_sha256": "c43ebfb1e8bb5c90b161cd8b6cebfa28b7ae0d86cfab9b641fe0a8e1ae453c5e",
+  "cause": "The only raw context difference was the wall source float64: 0.68+0.2 vs 0.88, one ULP. Both actual Panda/ODE transforms are bitwise equal.",
+  "change": "Inspect exact actual static-obstacle primitive transforms and ODE mesh poses; also bind exact float64 robot base and arm mount. No scene, pose, grasp, threshold, budget or task changed.",
+  "prior_failed_attempt_preserved": "attempts/equivalence/001",
+  "recovered_at": 1795863718.8751302
+}

@@ -1,0 +1,11 @@
+{
+  "id": "train_big_box_fa",
+  "stage": "train",
+  "object_id": "big_box",
+  "variant": "fa",
+  "protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+  "output": "artifacts/train_big_box_fa",
+  "expected_inputs": {
+    "data/big_box/models/fa/train_template.json": "23d530ca8059f8dae611d61578b2d3317aeb8bb779578721920cc4692a840d17"
+  }
+}

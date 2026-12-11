@@ -1,0 +1,162 @@
+[
+  {
+    "endpoint_mode_counts": [
+      0,
+      2
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "task_id": "eed49837910eeb2a"
+  },
+  {
+    "endpoint_mode_counts": [
+      0,
+      9
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "task_id": "924418ae514ce7e9"
+  },
+  {
+    "endpoint_mode_counts": [
+      0,
+      7
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "task_id": "01c5551c226c4b49"
+  },
+  {
+    "endpoint_mode_counts": [
+      6,
+      0
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "task_id": "18a58a86112a1516"
+  },
+  {
+    "endpoint_mode_counts": [
+      12,
+      0
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "task_id": "352e7873cd09576c"
+  },
+  {
+    "endpoint_mode_counts": [
+      13,
+      0
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "task_id": "74c6d24eb4d2ca8b"
+  },
+  {
+    "endpoint_mode_counts": [
+      19,
+      0
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "task_id": "7c2defffa725d131"
+  },
+  {
+    "endpoint_mode_counts": [
+      0,
+      4
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "task_id": "4c91b2a91c2a79aa"
+  },
+  {
+    "endpoint_mode_counts": [
+      0,
+      7
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "task_id": "e549320ce1263f53"
+  },
+  {
+    "endpoint_mode_counts": [
+      2,
+      0
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "task_id": "40d321ee534dd79f"
+  },
+  {
+    "endpoint_mode_counts": [
+      17,
+      0
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "task_id": "6b80acb554436e73"
+  },
+  {
+    "endpoint_mode_counts": [
+      12,
+      0
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "task_id": "46a8e15ae70e6d24"
+  },
+  {
+    "endpoint_mode_counts": [
+      0,
+      20
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "task_id": "4606e064686fa88c"
+  },
+  {
+    "endpoint_mode_counts": [
+      0,
+      11
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "task_id": "54c487fdf43b65c1"
+  },
+  {
+    "endpoint_mode_counts": [
+      0,
+      5
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "task_id": "f96366ecdd77bbe9"
+  },
+  {
+    "endpoint_mode_counts": [
+      0,
+      0
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "task_id": "41e9d442b273fec9"
+  }
+]

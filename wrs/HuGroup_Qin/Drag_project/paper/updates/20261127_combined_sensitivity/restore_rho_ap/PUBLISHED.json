@@ -1,0 +1,52 @@
+{
+  "completed_at": "2026-11-27T08:11:03.782230+00:00",
+  "main_tex_sha256": "9460baa47805e11948f08e3cfccd5ab23e299ff1bf6346fdf0f02c5a7f5d9f67",
+  "main_pdf_sha256": "9bdc19c3075b01d251249b9bdf951f9fc946b400c39f667d15f1138c1a927e65",
+  "figure_data_sha256": "e153fe119d7d7c80f387cb7c4a816c2e2ac40189db9bafb472e249c3486af03d",
+  "figure_pdf_sha256": "81a68fd37f347757e4d8fa0c15af42b5122e83ba3bcb113c764e887d4073d7af",
+  "figure_png_sha256": "248b427b915f3d0a782235bb77b2ce363665c9de4b63d2621b1543a595a8fa22",
+  "figure": 9,
+  "old_figure10_removed": true,
+  "reference_label": "fig:parameter_sensitivity",
+  "parts": {
+    "a": "paired discretization heatmaps",
+    "b": "Three side-by-side gate-sharpness curves: rho, AP, S10"
+  },
+  "layout": "2 rows, 1 column, single-column manuscript figure",
+  "width_unchanged": true,
+  "b_height_ratio": 0.5,
+  "heatmap_size_unchanged": true,
+  "all_numerical_values_unchanged": true,
+  "scientific_experiment_inputs_unchanged": true,
+  "pages": 9,
+  "figure_page": 8,
+  "build_passed": true,
+  "no_overfull_or_undefined_references": true,
+  "visual_review_passed": true,
+  "reviewed_pages": [
+    8,
+    9
+  ],
+  "combined_pdf_render_reviewed": true,
+  "preserved_yellow_borders_white_values_and_curve_ylim": true,
+  "all_existing_numerical_values_unchanged": true,
+  "added_metrics": [
+    "rho_j",
+    "ap"
+  ],
+  "added_metric_summary_sha256": "9ea20be965d593f1c00335b2dc3e7a04180dff68b5b8c0c69d44ca126f1cac28",
+  "added_metric_complete_sha256": "87408f6bd24b52fd93acb8326a82dfaf0f1c42f015327e03164c76f62e344f82",
+  "independent_y_axes": true,
+  "shared_alphas": [
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28,
+    32
+  ],
+  "n_defined_rho_ap": 217,
+  "n_s10": 261
+}

@@ -1,0 +1,56 @@
+seed: 42
+
+runtime:
+  device: "cuda"
+  require_gpu: true
+
+wandb:
+  enabled: false
+  project: "Drag_EBM"
+  name: "grasp_only_ebm_no_beta"
+  entity: null
+  tags: ["ablation", "grasp_only", "no_beta"]
+  log_model: false
+
+data:
+  # Same pose-region split as family-aware; labels OR-reduced over beta in train.py.
+  train_path: "data/train_family_aware.npz"
+  val_path: "data/val_family_aware.npz"
+  format: "dense"
+  batch_size: 1024
+  num_workers: 8
+
+model:
+  variant: "grasp_only"
+  pose_dim: 9         # pos3 + rot6d (SE3 object pose)
+  grasp_dim: 10       # 3 pos + 6d rot + 1 ee
+  num_families: 8     # kept for SoftDP broadcast API; not an input feature
+  hidden_dim: 512
+  num_layers: 3
+  activation: "selu"
+  dropout: 0.2
+
+loss:
+  h_E: 0.0
+  temperature: 0.5
+  margin: 1.0
+  lambda_rank: 0.1
+  lambda_reg: 1.0e-4
+  num_pairs_per_pose: 16
+
+optim:
+  lr: 1.0e-3
+  weight_decay: 1.0e-4
+  epochs: 40
+  grad_clip_norm: 5.0
+  use_cosine_scheduler: true
+  use_amp: true
+
+eval:
+  # Ranking over K grasps (no family axis).
+  topk: [1, 5, 10, 20]
+
+checkpoint:
+  save_dir: "checkpoints/grasp_only_ebm"
+  monitor: "val_auprc"
+  mode: "max"

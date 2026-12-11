@@ -1,0 +1,54 @@
+checkpoint:
+  mode: max
+  monitor: val_auprc
+  save_dir: /home/lqin/drag_analytic_runs/analytic_branch_v4_20261124/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/ebm_g20_100ktrain_20ktest_20261126/data/pitcher/models/go/checkpoints
+data:
+  batch_size: 1024
+  format: dense
+  num_workers: 2
+  train_path: /home/lqin/drag_analytic_runs/analytic_branch_v4_20261124/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/ebm_g20_100ktrain_20ktest_20261126/data/pitcher/dataset/train.npz
+  val_path: /home/lqin/drag_analytic_runs/analytic_branch_v4_20261124/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/ebm_g20_100ktrain_20ktest_20261126/data/pitcher/dataset/val.npz
+eval:
+  topk:
+  - 1
+  - 5
+  - 10
+  - 20
+loss:
+  h_E: 0.0
+  lambda_rank: 0.1
+  lambda_reg: 0.0001
+  margin: 1.0
+  num_pairs_per_pose: 16
+  temperature: 0.5
+model:
+  activation: selu
+  beta_embed_dim: 8
+  dropout: 0.2
+  grasp_dim: 10
+  hidden_dim: 512
+  num_families: 8
+  num_layers: 3
+  pose_dim: 9
+  variant: grasp_only
+optim:
+  epochs: 80
+  grad_clip_norm: 5.0
+  lr: 0.001
+  use_amp: true
+  use_cosine_scheduler: true
+  weight_decay: 0.0001
+runtime:
+  device: cuda
+  require_gpu: true
+seed: 505
+wandb:
+  enabled: false
+  entity: null
+  log_model: false
+  name: paired_v1_pitcher_go
+  project: Drag_EBM
+  tags:
+  - paired_v1
+  - pitcher
+  - 100k

@@ -1,0 +1,38 @@
+{
+  "elapsed_s": 2608.075766324997,
+  "execution": "pretrained_model_import",
+  "exports": {
+    "artifacts/train_bottle_go/comparison.json": "764efab46c59248428e8599b39cfa1847f63aa1d804634b8ab6583b75a2c9de8",
+    "artifacts/train_bottle_go/curve.jsonl": "ee107b89d2aa34ad887f1acb0fb58ebf7e2d204727a6fd5d0b2f5bfbb0c27e14",
+    "artifacts/train_bottle_go/progress.json": "499aabcb603b7ef98e67e37a1b0e967ad56ccafc0a0df353c21ea0e004ff0ebf",
+    "data/bottle/models/go/calibration_report.json": "73f9a9dbb1246c7b7e63cf29565d5f2bc27e4155be758d5ed893c364f9ec5127",
+    "data/bottle/models/go/checkpoints/best.pt": "e7b753c388c87a169da87ca30281a5d0316f39cd3915ed77466fad6a6375922d",
+    "data/bottle/models/go/checkpoints/latest.pt": "7919304dca72534ebfe6ffcaa4e57bdf17d18a0c6e0aadbd7fc15012c401bbcf",
+    "data/bottle/models/go/train.yaml": "91ecf1a9c783e8ee8913e9151e61e53b38aeba5fc4f081deafc361e28cfc8656",
+    "data/bottle/models/go/train_template.json": "03d64245dd71ed418a528a3b545f4173917b47558e86c0fcc625c5cc98a9ae4f"
+  },
+  "fingerprint": "6c26f542eda4c3185f33ca00cbc90cc60c6363e81cc4b832efd7f23dffd4f80e",
+  "finished_at": 1795668450.4627557,
+  "imported_at": 1795678369.2709525,
+  "job": {
+    "expected_inputs": {
+      "data/bottle/models/go/train_template.json": "03d64245dd71ed418a528a3b545f4173917b47558e86c0fcc625c5cc98a9ae4f"
+    },
+    "id": "train_bottle_go",
+    "object_id": "bottle",
+    "output": "artifacts/train_bottle_go",
+    "protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+    "stage": "train",
+    "variant": "go"
+  },
+  "job_id": "train_bottle_go",
+  "manifest_hash": "0885e93d30ac575ecaa807ea19126c266159494f73b37ba02d25f45ab21f5193",
+  "protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+  "result_hash": "aee9a4e3153494b4c2c460a9b4b4db7f553ec1c4de7d800dbaf18efcd0ef36bb",
+  "reused_from": {
+    "done_json": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/ebm_g20_100ktrain_20ktest_20261126/artifacts/train_bottle_go/done.json",
+    "done_sha256": "eca5a407d8a38d3707b44b4cca6853cd063ba2c922ef0ab1b54460c54a027de1",
+    "manifest_hash": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee"
+  },
+  "stage": "train"
+}

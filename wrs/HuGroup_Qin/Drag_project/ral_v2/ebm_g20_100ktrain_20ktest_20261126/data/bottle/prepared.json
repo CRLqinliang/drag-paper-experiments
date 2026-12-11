@@ -1,0 +1,64 @@
+{
+  "object_id": "bottle",
+  "complete": true,
+  "protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+  "seed": 101,
+  "stable_placements": 6,
+  "grasp_count": 20,
+  "splits": {
+    "train": {
+      "original_records": 67627,
+      "region_eligible_unique_records": 67600,
+      "reused_poses": 67600,
+      "new_poses_required": 32400,
+      "known_labels": 10816000,
+      "positive_labels": 295780
+    },
+    "val": {
+      "original_records": 11339,
+      "region_eligible_unique_records": 11329,
+      "reused_poses": 10000,
+      "new_poses_required": 0,
+      "known_labels": 1600000,
+      "positive_labels": 40593
+    },
+    "cal": {
+      "original_records": 12563,
+      "region_eligible_unique_records": 12537,
+      "reused_poses": 10000,
+      "new_poses_required": 0,
+      "known_labels": 1600000,
+      "positive_labels": 37654
+    },
+    "test": {
+      "original_records": 8471,
+      "region_eligible_unique_records": 8459,
+      "reused_poses": 8459,
+      "new_poses_required": 11541,
+      "known_labels": 1353440,
+      "positive_labels": 32225
+    }
+  },
+  "new_pose_count": 43941,
+  "inputs_sha256": {
+    "data/bottle/datasets/fa/train.npz": "f70810f8b89d9b29c6aceb1b00329f8d50e39e9152c0009a06cb1fe8aa794a4c",
+    "data/bottle/datasets/fa/val.npz": "7106c5e09b8859221ad7dd573d06654eda53ad4b1c13ecd0a15e17af56a7269d",
+    "data/bottle/datasets/fa/cal.npz": "f719fb025a4f529dd890b96422e773c8a8c256e703f4dc8e2bf3e8b5fbb27c8b",
+    "data/bottle/datasets/fa/test.npz": "87f2075b4e4e5b31d6d167cda77b765498c7566c67b07b7a42b93b2b05ccd63e"
+  },
+  "exports": {
+    "data/bottle/grasps.npy": "9da44e4ea596d09e021d8d23e5964d00a00e833fea5ea551b161832550a69a1d",
+    "data/bottle/topup_poses.npz": "35aaec033bf979a223dddb1b2bb4c667cc3be8852d50e3f4455665601f3e708f",
+    "data/bottle/base/train.npz": "563b38c7ecff3b04b9391c3cf86f267541a2ffff182e85ab465c3565e87e0bca",
+    "data/bottle/base/cal.npz": "bf37acc93e6242426b91c9fb5fea3eabd0163f43c9a50bf58db0b20a851ba365",
+    "data/bottle/base/val.npz": "e34324570ed6a8a9fa2ea0a78d704449cfac2a233cc7cd1f8546fcb80be40249",
+    "data/bottle/base/test.npz": "63ffbe18b88f98bfbe0761a8aa676aa21962a16cd26da2b8b445ae73d79dde67",
+    "data/bottle/models/go/train_template.json": "03d64245dd71ed418a528a3b545f4173917b47558e86c0fcc625c5cc98a9ae4f",
+    "data/bottle/models/fa/train_template.json": "fd04a21b13eba11fbd13aa19cad30ab573d3830613ef253d80910b0eb37fdf0f"
+  },
+  "config_templates": {
+    "fa": "data/bottle/models/fa/train_template.json",
+    "go": "data/bottle/models/go/train_template.json"
+  },
+  "prepared_at": 1795663074.285692
+}

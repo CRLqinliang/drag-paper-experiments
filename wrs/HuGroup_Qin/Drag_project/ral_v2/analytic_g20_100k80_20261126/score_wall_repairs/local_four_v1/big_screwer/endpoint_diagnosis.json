@@ -1,0 +1,24 @@
+[
+  {
+    "endpoint_mode_counts": [
+      6,
+      0
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "reason": "endpoint_invalid",
+    "task_id": "87cee31c6bfcf457"
+  },
+  {
+    "endpoint_mode_counts": [
+      4,
+      0
+    ],
+    "independently_confirmed_endpoint_invalid": true,
+    "kind": "diagnose",
+    "qualified": false,
+    "reason": "endpoint_invalid",
+    "task_id": "dace72ae398d96b3"
+  }
+]

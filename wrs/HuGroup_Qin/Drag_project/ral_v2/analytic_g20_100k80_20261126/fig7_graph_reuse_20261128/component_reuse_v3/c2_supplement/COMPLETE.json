@@ -1,0 +1,21 @@
+{
+  "finished_at": 1795870851.3421447,
+  "n_independent_initial_C2_tasks": 20,
+  "n_optimization_trials": 60,
+  "C2_to_C1_trials": 19,
+  "C2_to_C1_independent_tasks": 9,
+  "paired_success_trials": 3,
+  "paired_success_independent_tasks": 1,
+  "all_three_services_exited_successfully": true,
+  "all_review_export_hashes_verified": true,
+  "markers": {
+    "READY.json": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7",
+    "TIMING_COMPLETE.json": "705fa9e24d535d408a7788e3c1e772f2a66ed369d758311df043eef385ae6482",
+    "SYNC_COMPLETE.json": "b17c34f296be51220deaf4073622fafba1f1f042f3a4cc8d4f4be78d11fe835c",
+    "REVIEW_READY.json": "42d6e008f191494f992293014b382f4966764326bf6ce0cc656f383a2d00333d"
+  },
+  "baseline_total_s": 27.348154222689317,
+  "optimized_total_s": 18.19214228771911,
+  "no_across_task_significance_claim": true,
+  "original_manuscript_unchanged": true
+}

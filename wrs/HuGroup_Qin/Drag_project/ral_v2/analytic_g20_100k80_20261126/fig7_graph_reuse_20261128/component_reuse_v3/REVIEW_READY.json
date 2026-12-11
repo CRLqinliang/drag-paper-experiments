@@ -1,0 +1,10 @@
+{
+  "prepared_sha256": "a448c2a4890fd5f99e6ad8b3c09f0ec54c0bc8cd75b1daaa45650124070fbb18",
+  "exports": {
+    "paired_time_rows.jsonl": "9bbfd095fb2e3ec35d5b97af09b44a5cb3171957298793849aa04cd0d0e93c21",
+    "results.json": "471af18d3506c985b940242444ac114bfc2f77f36e7565c4feafdd92050534c0",
+    "fig7_component_reuse_review.pdf": "840f3833e4be018e835a8343628e1aaab0d2d6ff4ff998392bc793b482c16dcd",
+    "fig7_component_reuse_review.png": "b1b9ac46afcc982605b20d3ab85565a941afbb74ccc4a2097f2814fa15b9eb99"
+  },
+  "manuscript_unchanged": true
+}

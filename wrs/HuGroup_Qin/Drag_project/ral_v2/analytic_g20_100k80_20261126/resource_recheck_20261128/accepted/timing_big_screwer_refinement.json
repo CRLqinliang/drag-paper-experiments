@@ -1,0 +1,9 @@
+{
+  "job": "timing_big_screwer_refinement",
+  "protocol_sha256": "3534e61c66a3eac377ba22dd9e8d117dbf8213b00524155ac99eab89f5d8a960",
+  "output": "resource_recheck_20261128/attempts/timing_big_screwer_refinement/001",
+  "study_done_sha256": "7c7d17bcb4d629ec4e1ef1ebdbaf6b86640dc5f6ce043a96c647fb607035ae8f",
+  "resource_audit_sha256": "6e37d358cb7eadadb9be2318eabe91145afcee2919d3eb49ed60ea13d38b1c99",
+  "clean": true,
+  "accepted_at": 1795848671.7084572
+}

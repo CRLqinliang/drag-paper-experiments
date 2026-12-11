@@ -1,0 +1,13 @@
+{
+  "verified_at": 1795686088.282415,
+  "exports_verified": 3127,
+  "objects": [
+    "big_screwer",
+    "bottle",
+    "bunny",
+    "mug",
+    "pitcher"
+  ],
+  "all_export_hashes_match_local": true,
+  "all_done_fingerprints_match_local": true
+}

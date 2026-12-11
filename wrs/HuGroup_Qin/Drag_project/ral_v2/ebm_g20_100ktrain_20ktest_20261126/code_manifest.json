@@ -1,0 +1,9 @@
+{
+  "code/worker.py": "4c67b9aedff23bc737c1755d19d5ad469ea46061361651ab62dbda5ec42609e1",
+  "code/check_physics.py": "372dba7e212559a16ea20973e6a4c5318ce56526c0e2487e9c749ce79c6914df",
+  "code/test_campaign.py": "ef3b663b5a5715df337da4fd8de7244a30a5b4c8e51a93a6a7d5a51210e5c6f4",
+  "code/orchestrate.py": "dedac9271b81ef3489aca99c1ea5ae19024cc13ecc7423b8d5eb37cd49570d45",
+  "code/data.py": "4f6de63007d5fe6f6edfa6337a790aacc916cf69c22574e3f5ac08181f1dfe99",
+  "code/report.py": "003d36047108b5db0fb17e235427f070783bfc57883394a8c0fb3348d4621bac",
+  "code/refinement_probe.py": "4eb622ec6a2301dd4ea6390412ce077a73970b6f31e2003a5b45f4a03ce0b891"
+}

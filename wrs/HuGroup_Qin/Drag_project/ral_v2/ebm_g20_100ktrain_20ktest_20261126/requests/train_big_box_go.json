@@ -1,0 +1,11 @@
+{
+  "id": "train_big_box_go",
+  "stage": "train",
+  "object_id": "big_box",
+  "variant": "go",
+  "protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+  "output": "artifacts/train_big_box_go",
+  "expected_inputs": {
+    "data/big_box/models/go/train_template.json": "1b1c3cdd55b1101b67e165e1bc5613753fd871e73106c7220fb3e2ff411de4b6"
+  }
+}

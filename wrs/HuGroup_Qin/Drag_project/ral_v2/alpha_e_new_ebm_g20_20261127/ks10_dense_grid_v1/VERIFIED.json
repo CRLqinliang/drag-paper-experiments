@@ -1,0 +1,16 @@
+{
+  "cpu_reference_checks": 32364,
+  "cpu_reference_max_error": 1.594288943351785e-05,
+  "independent_dp_checks": 2088,
+  "independent_dp_max_error": 6.838973831690964e-14,
+  "n_export_hashes": 783,
+  "n_jobs": 261,
+  "n_scores": 64728,
+  "new_alpha_scores": 32364,
+  "new_model_binding_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+  "protocol_sha256": "74cdb98d319b2ad5e1be944ecf46e9f59f8ad97f1dd9d7f16cfdc8ca754033f9",
+  "shared_alpha_hits_reproduced": true,
+  "shared_scores_reused_exactly": true,
+  "summary_sha256": "9ca9d0fef60f363a4d76e518c774004ef95254f024bbcdaa37305cdd9c663f19",
+  "verified_at": 1795763938.0194998
+}

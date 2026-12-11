@@ -1,0 +1,51 @@
+{
+  "candidates": [
+    {
+      "mean_stretch_success": 1.0672384197498992,
+      "n_rows": 20,
+      "recovery_rate": 0.55,
+      "s_max": 1.2,
+      "zero_release_rate": 0.0
+    },
+    {
+      "mean_stretch_success": 1.0672384197498992,
+      "n_rows": 20,
+      "recovery_rate": 0.55,
+      "s_max": 1.3,
+      "zero_release_rate": 0.0
+    },
+    {
+      "mean_stretch_success": 1.0672384197498992,
+      "n_rows": 20,
+      "recovery_rate": 0.55,
+      "s_max": 1.5,
+      "zero_release_rate": 0.0
+    },
+    {
+      "mean_stretch_success": 1.0672384197498992,
+      "n_rows": 20,
+      "recovery_rate": 0.55,
+      "s_max": 2.0,
+      "zero_release_rate": 0.0
+    },
+    {
+      "mean_stretch_success": 1.0449774490808732,
+      "n_rows": 20,
+      "recovery_rate": 0.45,
+      "s_max": 1.1,
+      "zero_release_rate": 0.0
+    }
+  ],
+  "grid": [
+    1.1,
+    1.2,
+    1.3,
+    1.5,
+    2.0
+  ],
+  "n_cal_rows": 100,
+  "object_id": "bottle",
+  "s_max": 1.3,
+  "selection_rule": "shared pre-registered compact-path budget across all objects",
+  "status": "frozen_shared_across_objects"
+}

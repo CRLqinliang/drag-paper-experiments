@@ -1,0 +1,28 @@
+{
+  "observed_at": 1795836867.7901964,
+  "desktop_processes": [
+    {
+      "pid": 2267,
+      "start_ticks": "1762",
+      "command": "/usr/libexec/gnome-remote-desktop-daemon",
+      "comm": "gnome-remote-de",
+      "cgroup": "/user.slice/user-1000.slice/user@1000.service/app.slice/gnome-remote-desktop.service",
+      "max_cpu_cores": 1.25,
+      "identity_source": "proc cmdline/comm/starttime/cgroup; NVIDIA process-name evidence for desktop GPU process"
+    },
+    {
+      "pid": 2366,
+      "start_ticks": "1823",
+      "command": "/opt/teamviewer/tv_bin/TeamViewer",
+      "comm": "TeamViewer",
+      "cgroup": "/user.slice/user-1000.slice/user@1000.service/app.slice/dbus.service",
+      "max_cpu_cores": 1.25,
+      "identity_source": "proc cmdline/comm/starttime/cgroup; NVIDIA process-name evidence for desktop GPU process"
+    }
+  ],
+  "max_desktop_cpu_cores": 1.5,
+  "max_gpu_memory_mib": {
+    "2267": 330
+  },
+  "reason": "Known resident remote-desktop services frozen before any result, measured platform background not machine-wide isolation. All other compute remains gated."
+}

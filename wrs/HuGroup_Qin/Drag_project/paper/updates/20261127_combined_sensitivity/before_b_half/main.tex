@@ -1,0 +1,656 @@
+\documentclass[journal, twoside]{IEEEtran}
+\let\labelindent\relax
+% math related package
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{mathtools}
+\usepackage{bm}
+% Smaller summation signs in display math. Limits stay above and below.
+\makeatletter
+\gdef\sum{\DOTSB\mathop{\mathchoice{\scriptstyle\sum@}{\sum@}{\sum@}{\sum@}}\slimits@}
+\gdef\prod{\DOTSB\mathop{\textstyle\prod@}\slimits@}
+\makeatother
+% table related package
+\usepackage{tabularx}
+\usepackage{ulem}
+\usepackage{threeparttable}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage[table]{xcolor}
+\definecolor{bestgreen}{RGB}{176,214,148}
+\newcommand{\good}[1]{\cellcolor{bestgreen!30}#1}
+% figure related package
+\usepackage{graphicx}
+\usepackage{wrapfig}
+% algorithm-related package
+\usepackage[lined, ruled, linesnumbered, noend]{algorithm2e}
+\DontPrintSemicolon
+\usepackage[colorlinks=true, allcolors=blue]{hyperref}
+% \renewcommand{\thefootnote}{\tiny~Note \arabic{footnote}}
+\newcommand\mycommfont[1]{\footnotesize\ttfamily\textcolor{blue}{#1}}
+\SetCommentSty{mycommfont}
+% captions
+% \usepackage{eqlist} % unused
+\usepackage{amsfonts}
+\usepackage{enumitem}
+\usepackage{lipsum}
+\usepackage{arydshln}
+\DeclareMathOperator*{\argmin}{argmin}
+\DeclareMathOperator*{\lexmin}{lexmin}
+\usepackage{comment}
+% \usepackage{flushend}
+\newcommand{\harada}[1]{\textcolor{green}{#1}}
+\newcommand{\recheck}[1]{\textcolor{olive}{#1}}
+\hyphenation{}
+\usepackage{tikz}
+\usetikzlibrary{fit, shapes.misc, calc, tikzmark}
+\newcommand\marktopleft[1]{%
+    \tikz[overlay,remember picture]
+        \node (marker-#1-a) at (0,1.5ex) {};%
+}
+\newcommand\markbottomright[1]{%
+    \tikz[overlay,remember picture]
+        \node (marker-#1-b) at (0,0) {};%
+    \tikz[overlay,remember picture,thick,inner sep=3pt]
+        \node[draw, rectangle, color=teal, fit=(marker-#1-a.center) (marker-#1-b.center)] {};%
+} 
+\newlength{\algbandwidth}
+\usepackage{setspace}
+% \setstretch{1}      % any multiple
+\linespread{0.87}
+\newcommand{\algbandstart}[1]{\tikzmark{algb#1a}}
+\newcommand{\algbandend}[1]{\tikzmark{algb#1b}}
+\newcommand{\algbandfill}[2]{%
+    \iftikzmarkoncurrentpage{algb#1a}%
+        \fill[#2, rounded corners=8pt]
+            let \p1=(pic cs:algb#1a), \p2=(pic cs:algb#1b) in
+            (\x1-1.55em, \y1+1.65ex) rectangle
+            (\x1+\the\algbandwidth+0.42em, \y2-0.35ex);%
+    \fi
+}  
+
+
+\setlist{nosep}
+\setlist[itemize]{left=0pt, topsep=0pt, itemsep=0pt}
+
+% ===== Review-note toggle (CJK) =====
+% Turn notes on/off by setting \shownotestrue / \shownotesfalse.
+% This is evaluated at *use time*, so you can flip it anywhere.
+\newif\ifshownotes
+\shownotestrue
+ 
+\usepackage{CJKutf8}
+\definecolor{bleudefrance}{rgb}{0.19, 0.55, 0.91}
+\definecolor{BLEUDEFRANCE}{rgb}{0.19, 0.55, 0.91}
+\definecolor{awesome}{rgb}{1.0, 0.13, 0.32}
+\definecolor{darkgreen}{rgb}{0.0, 0.65, 0.0}
+\definecolor{babyblue}{rgb}{0.29, 0.75, 0.93}
+\definecolor{darkyellow}{rgb}{0.72, 0.52, 0.04}
+\definecolor{babyyellow}{rgb}{0.93, 0.72, 0.18}
+\definecolor{black}{rgb}{0,0,0}
+
+\newcommand{\wan}[1]{\ifshownotes{\color{red}\begin{CJK*}{UTF8}{gkai}\small#1\end{CJK*}}\fi}
+\newcommand{\wanad}[1]{\ifshownotes{\color{magenta}\begin{CJK*}{UTF8}{gkai}\small#1\end{CJK*}}\fi}
+\newcommand{\wanadad}[1]{\ifshownotes{\color{purple}\begin{CJK*}{UTF8}{gkai}\small#1\end{CJK*}}\fi}
+
+\newcommand{\lqin}[1]{\ifshownotes{\color{darkgreen}\begin{CJK*}{UTF8}{gkai}\small#1\end{CJK*}}\fi}
+\newcommand{\lqinad}[1]{\ifshownotes{\color{babyblue}\begin{CJK*}{UTF8}{gkai}\small#1\end{CJK*}}\fi}
+
+\newcommand{\yidi}[1]{\ifshownotes{\color{darkyellow}\begin{CJK*}{UTF8}{gkai}\small#1\end{CJK*}}\fi}
+\newcommand{\yidiad}[1]{\ifshownotes{\color{babyyellow}\begin{CJK*}{UTF8}{gkai}\small#1\end{CJK*}}\fi}
+
+\newcommand{\limebox}[1]{\setlength{\fboxsep}{0pt}{\colorbox{lime}{#1}}}
+\newcommand{\pinkbox}[1]{\setlength{\fboxsep}{0pt}{\colorbox{pink}{#1}}}
+\newcommand{\rev}[1]{\textcolor{bleudefrance}{#1}}
+ 
+\begin{document}
+\setlength{\abovedisplayskip}{3pt plus 1pt minus 2pt}
+\setlength{\belowdisplayskip}{3pt plus 1pt minus 2pt}
+\setlength{\abovedisplayshortskip}{1pt plus 1pt minus 1pt}
+\setlength{\belowdisplayshortskip}{1pt plus 1pt minus 1pt}
+\setlength{\textfloatsep}{5pt plus 1pt minus 2pt}
+\setlength{\floatsep}{4pt plus 1pt minus 2pt}
+\setlength{\intextsep}{4pt plus 1pt minus 2pt}
+\setlength{\dbltextfloatsep}{5pt plus 1pt minus 2pt}
+\setlength{\dblfloatsep}{4pt plus 1pt minus 2pt}
+\setlength{\abovecaptionskip}{2pt}
+\setlength{\belowcaptionskip}{0pt}
+\raggedbottom
+\title{Connectivity-Driven Drag Trajectory Optimization via Energy-Based Soft Dynamic Programming}
+
+% two-dimensional manifolds 
+% \author{Liang Qin, Weiwei Wan$^{*}$, and Kensuke Harada%
+% \thanks{All authors are with the Graduate School of Engineering Science, The University of Osaka, Japan.\\Contact: Weiwei Wan, {\tt\small wan.weiwei.es@osaka-u.ac.jp}.}}
+% \markboth{IEEE ROBOTICS AND AUTOMATION LETTERS. PREPRINT VERSION. ACCEPTED May, 2026}
+\markboth{Under review by a robotics journal}
+{Authors anonymized: Connectivity-Driven Drag Trajectory Optimization via Energy-Based Soft Dynamic Programming.}
+\maketitle
+% \author{Authors' names have been anonymized following the IEEE RAS Double-Anonymous Review Process Guidelines
+% \thanks{Authors' affiliations and contact information have been anonymized following the IEEE RAS Double-Anonymous Review Process Guidelines.}}
+% \markboth{IEEE Robotics and Automation Letters. Submission for First Review, 2026.}
+% {Authors' names anonymized: Connectivity-Aware Tabletop Drag Optimization via Energy-Based Soft Dynamic Programming}
+% \maketitle
+ 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{abstract}
+    Planar tabletop dragging keeps the object supported but ties the robot's grasp--inverse-kinematics (IK) feasibility to the object trajectory, so a simple interpolation may require repeated releases or admit no valid sequence. We optimize a fixed-endpoint drag trajectory for geometric grasp--IK connectivity. We discretize it into waypoints and build a waypoint--grasp--IK graph of candidate sequences. Beyond graph validity and minimum release count, a drag-connectivity score weights valid alternative sequences by a low-release prior. Because exact score evaluation requires expensive geometric checks, a branch-aware energy-based model learns local node feasibility and Soft Dynamic Programming composes it into a surrogate that guides covariance matrix adaptation evolution strategy (CMA-ES) deformation. Shortlisted trajectories are graph-verified and selected by release count, then by this score. On seven objects, \rev{the surrogate has the highest rank agreement with this score (mean Spearman $\rho=0.76$)}, attains the highest \rev{mean} refinement zero-release rate (\rev{60.0\%}), and repairs \rev{92.8\%} of graph-invalid inputs with fewer verifications than exact-score search. Minimum-score selection yields the highest mean downstream success within minimum-release shortlists, and, \rev{among the compared policies}, allowing both deformation and mode changes gives the highest graph validity and full-plan success.
+\end{abstract} 
+  
+\begin{IEEEkeywords}
+Drag manipulation, trajectory optimization, task-and-motion planning.
+\end{IEEEkeywords}
+
+\section{Introduction}
+\label{sec:introduction}
+
+% 桌面拖动使机器人能够在物体持续受到桌面支撑约束的情况下改变物体的位姿，相比pick up能够减少物体在抬升过程中的手内滑移。在给定初始与目标物体位姿情况下，简单快速的线性插值是构造物体轨迹的一种自然选择，然而对物体而言简单的轨迹，对机器人而言可能难以执行。因为随着物体移动，原本可用的抓取可能变得不可达和碰撞，甚至在某个物体姿态下所有候选抓取都失效。于是对于前者，机器人需要释放物体、调整机械臂配置或重新抓取才能继续，而后者需要改变轨迹。因此，轨迹不仅会影响执行过程中需要多少次释放，也会影响拖动能否完成。
+
+% 为了描述和优化拖动轨迹，我们引入图来对轨迹进行建模。首先，将给定的物体轨迹离散为若干个 waypoints，在各个waypoint上，非冗余6R机器人具有不同的候选抓取-机械臂逆解分支对，其中能够通过ik和碰撞检测的pairs称为有效node。然后，我们沿着waypoint的顺序可以将有效的nodes连接起来形成一张waypoint-grasp-ik图。需要注意的是，如果node与node之间的连接是在同一个抓取-逆解分支情况下，即连续转移边（transfer），需要满足连续性拖动的最大关节角度变化约束才能连接，而不属于同一个抓取或者逆解分支下的node边（transit）可以直接连接，表示需要释放物体并改变抓取或者机械臂逆解分支。最终，我们定义在图中一条能够从初始waypoint到目标waypoint的node序列代表一个图有效的序列（sequence)，这些序列将成为我们定义轨迹优化目标的依据。
+
+% 我们认为，在一条拖拽轨迹诱导的waypoint-grasp-ik图中，存在有效的序列，首先反映这条拖拽轨迹能否被完成。其次，在能完成时，我们关心图有效序列的集合中所需的最少释放次数。因为即使序列存在，轨迹仍可能需要多次释放，每次释放和再抓取都会引入额外的机器人运动规划与验证，并带来潜在失败机会。最后，对于最少释放次数相同的轨迹，我们进一步关注低释放次数替代序列集合的情况，因为某个最少释放次数的序列可能规划失败，而其他的替代序列便提供了继续尝试的机会，进而可以提高任务成功率。因此，我们提出拖动连通性（drag connectivity）指标来衡量一条轨迹中图有效序列的上述性质来指导优化轨迹，由于序列是从图中获得的，轨迹优化本质上也是在优化图。
+
+% 此外，我们发现如果直接利用该连通性指标优化轨迹，需要对每个候选轨迹执行昂贵的几何检查，而且微小的轨迹变化也可能使图中的连接突然出现或消失，从而无法获得有效信息导致较差的优化效果。为进一步高效提出候选轨迹，相比起直接处理复杂的高维度轨迹数据，我们提出学习局部waypoint-grasp-Ik branch的可行性，并将其组合为序列层面的评分，利用该评分指导物体轨迹变形，快速得到候选，之后再利用最小释放次数和连通性指标的排序来评价有希望的候选并确定最终选择。需要注意的是，图中的有效序列提供仅候选操作方案，完整拖动运动和释放运动仍由下游规划生成和验证。
+
+% 我们在五种物体上的实验考察了所提出的局部组合代理评分质量、连通性改善、变形需求及下游规划价值。所提出的代理评分与拖动连通性评分具有最高的排序一致性，并在释放减少任务中获得最高或并列最高的零释放率。相较于直接使用拖动连通性搜索，代理评分方法以较少的图评估减少释放，并修复多数图不可行输入。我们还发现了从线性插值开始优化，较小的轨迹调整即可获得改善，进一步放宽变形预算的收益逐渐减小，说明连通性和轨迹复杂度之间具有tradeoff。实验证明在最少释放次数固定的拖动轨迹集合中规划时，选择拖动连通性更好的轨迹会获得最高的下游规划成功率。同时，在拖动任务当中，同时允许轨迹变形与抓取-逆解分支变化时，完整的规划成功率最高，结果表明轨迹优化和抓取-逆解变化对于拖动任务来讲都是必要考虑的方法。
+
+% 本文的主要贡献为：  
+
+% 提出一种序列层面的轨迹代理评分，将学习到的局部操作支持与保持或释放的操作选择相结合，并以低释放先验加权的有效序列集合评分补充最少释放次数。
+
+% 构建固定端点的轨迹搜索与图验证流程，用于恢复端到端连接和减少释放，并通过多物体实验、变形预算分析及下游规划评估其有效性。 
+  
+\IEEEPARstart{T}{abletop} dragging allows a robot to change an object’s pose while maintaining continuous support from the tabletop. Given initial and goal object poses, simple and straightforward linear interpolation is a natural choice for constructing an object trajectory. However, a trajectory that is simple for the object may be difficult for the robot to execute. As the object moves, previously feasible grasps may become unreachable or lead to collisions, and all candidate grasps may even become infeasible at a particular object pose. In the former case, the robot must release the object and \textbf{regrasp} (by a grasp pose switch or an IK branch switch), and in the latter, the trajectory itself must change. Thus, the trajectory determines both whether dragging can be completed and how many releases it requires.
+ 
+\begin{figure}[t] 
+    \centering
+    \includegraphics[width=1\columnwidth]{imgs/drag_fig1_new.jpg}
+    \caption{A linearly interpolated $SE(2)$ object trajectory $\tau^0$ from $\mathbf T_{\rm init}$ to $\mathbf T_{\rm goal}$. Some poses are infeasible due to collisions (a), while others require a release to switch the grasp--IK mode from $(\boldsymbol g_j,b_j)$ to $(\boldsymbol g_k,b_k)$ (b). Optimizing the drag-connectivity score deforms $\tau^0$ into $\tau^\star$ to improve graph validity, reduce releases, and retain more valid sequence alternatives.}
+\label{fig:drag_fig1}
+\end{figure} 
+   
+To describe and optimize drag trajectories, we discretize an object trajectory into waypoints and build a waypoint--grasp--IK graph. Its nodes are grasp--inverse-kinematics (IK) branch pairs that pass IK and collision checks. Transfer edges keep the grasp and IK branch and must satisfy a joint-continuity limit, and transit edges represent a regrasp. An end-to-end node path in this graph is a grasp--IK sequence. Those that pass the checks are graph-valid sequences and provide the basis for our optimization objectives.
+   
+In the waypoint--grasp--IK graph induced by a drag trajectory, the existence of a valid grasp--IK sequence first indicates whether the trajectory can be treated as graph-valid. When such sequences exist, we next consider the minimum number of releases required among them. Even a trajectory with a valid sequence may require several releases, each adding robot-motion planning and potential failure. For trajectories with the same minimum release count, we further consider their low-release alternative sequences, which offer further attempts when one plan fails. We introduce drag connectivity to capture these properties of a trajectory’s graph-valid sequences and guide trajectory optimization~(Fig.~\ref{fig:drag_fig1}). Essentially, because drag connectivity is determined by the graph-valid sequences of this induced graph, optimizing the trajectory also means optimizing the graph.
+
+We also find that directly optimizing a trajectory for drag connectivity requires expensive geometric checks for every candidate, and small trajectory changes may abruptly create or remove graph connections, leaving the search without guidance. We learn the feasibility of local waypoint--grasp--IK branch combinations and compose them into a sequence-level score that guides trajectory deformation. Promising candidates are then graph-verified and ranked by minimum release count and drag-connectivity score. Complete drag and release motions are still generated and validated by downstream planning. 
+
+Experiments on seven objects show that the surrogate best agrees with the drag-connectivity score and that it refines or repairs trajectories with fewer graph verifications than searching with the exact score. \rev{It reaches zero release on $60.0\%$ of refinement runs and $87.0\%$ of the refinement runs with a known zero-release witness.} Downstream, minimum-score selection yields the highest mean planning success among minimum-release candidates, and, \rev{among the compared policies}, allowing both deformation and grasp--IK changes gives the highest mean full-plan success (\rev{$75.0\%$}).
+ 
+The main contributions are:
+\begin{itemize}
+    \item A drag-connectivity score $J_{\rm hgdp}$ that weights graph-valid sequences by a low-release prior, distinguishing trajectories that share the same minimum release count.
+    \item A sequence-level surrogate $J_{\rm esdp}$ that composes branch-aware learned node feasibility with stay/release choices via Soft Dynamic Programming, avoiding per-candidate geometric checks.
+    \item A fixed-endpoint search and graph-verification procedure that proposes with $J_{\rm esdp}$ and selects by $C^\star$ and $J_{\rm hgdp}$, evaluated on seven objects across ranking, refinement, repair, deformation budgets, verification cost, and downstream planning.
+\end{itemize}
+ 
+
+
+\begin{figure*}[t] 
+    \centering
+    \scriptsize 
+    \includegraphics[width=\textwidth]{imgs/concept_fig.jpg}
+    \caption{(a.1)--(a.4)~Bottle, an object-relative grasp $\boldsymbol g$, the candidate grasp set $\mathcal G$, and stable placements, including the reference placement $\mathbf T_s^i$.
+    (b.1)~Object trajectory $\tau$ between fixed initial and goal poses.
+    (b.2)~Collision-free IK solutions $\mathcal Q_{l,k}$ for grasp $\boldsymbol g_k$ at waypoint $\mathbf T_l$.
+    (c)~Waypoints, grasps, and IK branch along $\tau$.
+    (d.1)~A grasp pose switch changes the object-relative grasp at a fixed object pose.
+    (d.2)~An IK branch switch changes the IK branch while retaining the same grasp.
+    (e)~Grasp--IK sequences $z$ through the $\mathcal H({\tau})$, with grasp-pose-switch and IK-branch-switch counts $N_{\rm gw}+N_{\rm iw}$. The inset distinguishes transfer edges $\boldsymbol e_{\rm f}$ from transit edges $\boldsymbol e_{\rm t}$.}
+    \label{fig:definition} 
+\end{figure*}
+
+\section{Related Work}
+\label{sec:related_work} 
+\subsection{Manipulation Connectivity and Trajectory Planning}
+\label{subsec:rw_graph_planning}
+
+Roadmaps represent configuration connectivity through verified local motions~\cite{kavraki1996probabilistic}, while manipulation graphs organize transit and transfer through placements and grasps~\cite{simeon2004manipulation,bai2025survey}. Regrasp graphs and maps connect object poses through shared grasps for reorientation, handover, and assembly~\cite{wan2016integrated,levit2025regrasp}, and recent rearrangement planners extend this to multi-object placements in cluttered scenes~\cite{tuncer2025mosegman}. Task-and-motion planning couples discrete choices with continuous motions~\cite{braun2022rhh_lgp,liu2026grs}, including dragging and other non-prehensile interactions that bring objects to graspable or liftable poses~\cite{hu2023multimodal,zhou2026_1d2l,jung2025spin,lyu2025dywa}.
+Connectivity is also studied at the robot-configuration level. Learned representations guide endpoint configuration selection toward connected regions~\cite{jeon2026connectivity}, while IKLink connects IK solutions along a prescribed end-effector trajectory to minimize reconfigurations~\cite{wang2024iklink}. We optimize the object trajectory between fixed endpoints, considering grasp and IK-branch choices along it. Beyond minimum release count, we evaluate valid alternative sequences under a low-release prior, making their connectivity an objective for trajectory deformation.
+ 
+\subsection{Learned Feasibility and Sequence-Level Surrogates}
+\label{subsec:rw_learned_feasibility} 
+Learned feasibility models direct expensive geometric checks toward promising actions or plans~\cite{xu2022nfc,yang2023piginet,aitbouhsain2025grn}. Energy-based models have also been used for shared-grasp prediction~\cite{qin2026planned}. For dragging, local predictions must be combined across waypoints while retaining grasp and IK-branch identity: individually feasible choices may not support a continuous transfer. We therefore learn branch-aware node feasibility and compose it over stay/release sequences.
+Differentiable planning provides continuous formulations for plan optimization~\cite{lee2025stamp,shen2024cutamp}, and differentiable dynamic programming enables soft aggregation of structured alternatives~\cite{mensch2018differentiable}. We use Soft Dynamic Programming to aggregate local support under a low-release prior and guide CMA-ES trajectory deformation. Shortlisted trajectories undergo explicit IK, collision, and transfer-continuation checks for graph-verified selection, followed by downstream motion planning.
+
+
+\section{Connectivity-Aware Trajectory Optimization}
+\label{sec:method}
+\subsection{Waypoint--Grasp--IK Graph and Drag Connectivity}
+\label{sec:problem_setup}
+ 
+\textbf{Object trajectory and local manipulation choices.}
+Let $\mathcal G=\{\boldsymbol g_k\}_{k=1}^{|\mathcal G|}$ be a finite set of candidate grasps. Each grasp is $\boldsymbol g_k=(^{\Sigma_O}\mathbf T_{\Sigma_E},w_k)=(\mathbf T_k^g,w_k)$, where $\mathbf T_k^g$ maps the end-effector frame into the object frame and $w_k\in[0,1]$ is the normalized gripper opening (Fig.~\ref{fig:definition}(a.1--a.3)). Below, $\mathbf T\in\mathrm{SE}(3)$ denotes a world-frame object pose and $\mathbf T^g$ an object-relative grasp transform.
+The object drag trajectory is discretized into $L+1$ waypoints, $\tau=(\mathbf T_0,\ldots,\mathbf T_L)$ ($L\ge1$), with fixed endpoints $\mathbf T_0=\mathbf T_{\rm init}$ and $\mathbf T_L=\mathbf T_{\rm goal}$. Throughout, a trajectory denotes this fixed-endpoint object-pose sequence and carries no explicit timing. Any B-spline parameter used later is a shape parameter, and execution timing is left to downstream motion planning. Each waypoint specifies an object pose independently of the robot, and all waypoints share the stable placement index $i$. The planar offset $\boldsymbol p_l=[x_l,y_l,\theta_l]^\top$ places the object on the tabletop relative to the reference placement $\mathbf T_s^i$ (Fig.~\ref{fig:definition}(a.4)):
+\begin{equation}
+\label{eq:pose_lift}
+\mathbf T_l=\Delta\mathbf T(\boldsymbol p_l)\mathbf T_s^i,
+\end{equation}
+where $\Delta\mathbf T$ combines translation $[x_l,y_l,0]^\top$ and rotation $\mathbf R_z(\theta_l)$. At waypoint $l$, grasp $k$ gives the end-effector target $\mathbf T^E_{l,k}=\mathbf T_l\mathbf T_k^g$ and the feasible IK set
+\begin{equation}
+\label{eq:ik_set}
+\mathcal Q_{l,k}=\{\boldsymbol q\in\mathcal Q_{\rm free}(\mathbf T_l):
+\mathrm{FK}(\boldsymbol q)=\mathbf T^E_{l,k}\}.
+\end{equation}
+Here $\mathcal Q_{\rm free}(\mathbf T_l)$ imposes joint limits and collision constraints at the current object pose. \rev{Collisions are checked between the robot and the object, table, and wall models of the simulator.} For Nova2, the shoulder, elbow, and wrist root choices $(s,e,w)\in\{-1,+1\}^3$ define $b\in\mathcal B=\{1,\ldots,B\}$, $B=8$. Each branch identifies at most one regular solution $\boldsymbol q_{l,k}^{(b)}$ modulo $2\pi$~(Fig.~\ref{fig:definition}(b.1--b.2)). Numerically degenerate roots are excluded (Appendix~\ref{sec:appendix_discretization}).
+ 
+At each waypoint, the robot selects a grasp and an IK branch to reach the target end-effector pose. We call this pair the grasp--IK mode $u=(k,b)$, a local manipulation choice. The candidate mode set is $\mathcal U=\{1,\ldots,|\mathcal G|\}\times\mathcal B$, with $U=|\mathcal G|B$. Combining a mode with a waypoint defines a candidate grasp--IK node:
+\begin{equation}
+\label{eq:graph_state}
+\mathbf{v}_{l,k,b}=(\mathbf T_l,\boldsymbol g_k,b),
+\qquad (k,b)\in\mathcal U.
+\end{equation} 
+Thus a mode specifies a manipulation choice, while a node specifies that choice at a particular object pose (Fig.~\ref{fig:definition}(c)). 
+ 
+\textbf{Connections and the checked graph.}
+After defining the nodes, we connect all of them along the drag trajectory $\tau$ to form the template graph $\mathcal H_0(\tau)$. At each internal waypoint $l$, every node is split into an arrival copy $\mathbf{v}^-_{l,k,b}$ and a departure copy $\mathbf{v}^+_{l,k,b}$. The endpoints are not split: the start node is $\mathbf{v}^+_{0,k,b}$ and the goal node is $\mathbf{v}^-_{L,k,b}$. Endpoint poses are fixed, but endpoint modes are free.
+Inside an internal waypoint, a transit runs from the arrival copy to the departure copy. It keeps the mode (stay) or changes it once, by a regrasp (Fig.~\ref{fig:definition}(d.1--d.2)).
+A transfer then runs from that departure copy to the arrival copy at the next waypoint and keeps the mode:
+\begin{equation}
+\label{eq:graph_edges}
+\begin{aligned} 
+\boldsymbol e_{\rm t}:&\quad
+\mathbf{v}^-_{l,j,a}\rightarrow\mathbf{v}^+_{l,k,b}, &\quad
+\boldsymbol e_{\rm f}:&\quad
+\mathbf{v}^+_{l,k,b}\rightarrow\mathbf{v}^-_{l+1,k,b}.
+\end{aligned}
+\end{equation}
+Transits exist for $l=1,\ldots,L-1$ and transfers for $l=0,\ldots,L-1$. Each internal waypoint therefore has at most one mode change, and the graph is acyclic.
+
+However, not all edges of the graph $\mathcal H_0(\tau)$ are valid. To verify graph-validity, we define \textbf{hard checks}, explicit binary tests of node feasibility and transfer continuation, which prune $\mathcal H_0(\tau)$ into the checked waypoint--grasp--IK graph $\mathcal H(\tau)\subseteq\mathcal H_0(\tau)$ under three rules:
+(1)~A node $\mathbf{v}_{l,k,b}$ is admissible if its branch-$b$ solution $\boldsymbol q^{(b)}_{l,k}$ exists and lies in $\mathcal Q_{l,k}$, i.e., it is collision-free and satisfies the joint limits.
+(2)~A transfer is admissible if IK seeded from the source reaches the next waypoint, the arrival configuration is collision-free, the maximum absolute joint change is at most $\Delta q_{\max}$, and the result matches the enumerated destination branch and configuration. (Appendix~\ref{sec:appendix_discretization} specifies the continuation tests and discretization.)
+(3)~A transit is admitted when its two nodes are admissible. A stay requires no release. A mode-changing transit represents one regrasp: a grasp pose switch, or an IK branch switch retaining the grasp. The graph does not model continuous branch changes through singularities.
+  
+Consequently, the checked graph $\mathcal H(\tau)$ (Fig.~\ref{fig:definition}(e)) establishes discrete sequence validity, while full-plan feasibility requires further motion planning and validation. All checks are geometric under quasi-static dragging, so contact forces, friction, and object dynamics are not modeled. In $\mathcal H(\tau)$, we also define the release cost of a transit as
+\begin{equation}
+\label{eq:hard_act} 
+\begin{aligned} 
+c_{\rm act}(\mathbf{v}^-_{l,j,a},\mathbf{v}^+_{l,k,b})
+=\mathbb I[j\ne k]+\mathbb I[j=k,\,a\ne b],
+\end{aligned}
+\end{equation}
+where $\mathbb I[\cdot]$ is the indicator function. The first term counts a grasp pose switch, even if the IK branch also changes, and the second counts an IK branch switch, so the two regrasp classes are disjoint. Node copies inherit the pose, grasp, and branch of their node, so node-level quantities apply equally to $\mathbf{v}^\pm_{l,k,b}$.
+  
+\textbf{Node paths, grasp--IK sequences, and minimum releases.}
+In $\mathcal H_0(\tau)$, an end-to-end grasp--IK sequence $z$ is a node path from a start node to an end node (Fig.~\ref{fig:definition}(e)):
+\begin{equation}
+\label{eq:node_sequence}
+z=\big(
+\mathbf{v}^+_{0,k,b},\ldots,
+\mathbf{v}^-_{l,j,a},\mathbf{v}^+_{l,k,b},\ldots,
+\mathbf{v}^-_{L,j,a}
+\big).
+\end{equation}
+Here the grasp and branch indices at each occurrence are those selected by the sequence. At an internal waypoint the sequence visits the paired copies $\mathbf{v}^-_{l,j,a}$ and $\mathbf{v}^+_{l,k,b}$. A regrasp is the transit between them when $(j,a)\ne(k,b)$. 
+The template set $\mathcal T_L$ contains all such sequences. Each transfer keeps one mode, its segment mode, and the $L$ segment modes determine $z$, so $|\mathcal T_L|=U^L$.
+
+We set $V_\tau(z)=1$ if $z$ remains an end-to-end node path in $\mathcal H(\tau)$, i.e., all its nodes and transfers pass the hard checks, and zero otherwise. The graph-valid grasp--IK sequence set $\mathcal Z(\tau)$ is
+\begin{equation}
+\label{eq:valid_sequence_set}
+\mathcal Z(\tau)=\{z\in\mathcal T_L:V_\tau(z)=1\}.
+\end{equation}
+Thus, a drag trajectory $\tau$ is graph-valid if $\mathcal Z(\tau)\ne\emptyset$ and graph-invalid otherwise. 
+For any $z\in\mathcal T_L$, we count its releases, and characterize $\mathcal Z(\tau)$ by the minimum count over graph-valid sequences:
+\begin{equation}
+\label{eq:hgdp_min_cost}
+C^\star(\tau)=\min_{z\in\mathcal Z(\tau)}N_{\rm rel}(z),\quad
+N_{\rm rel}(z)=\sum_{l=1}^{L-1}
+c_{\rm act}(\mathbf{v}^-_{l,j,a},\mathbf{v}^+_{l,k,b}).
+\end{equation}
+Each term in $N_{\rm rel}(z)$ is the regrasp between the paired copies at waypoint $l$ in \eqref{eq:node_sequence}, and $N_{\rm rel}(z)=N_{\rm gw}(z)+N_{\rm iw}(z)$, where $N_{\rm gw}$ and $N_{\rm iw}$ count grasp pose switches and IK-branch switches. By convention, $C^\star(\tau)=+\infty$ when $\mathcal Z(\tau)=\emptyset$. A trajectory is zero-release if $C^\star=0$ and release-required if $0<C^\star<+\infty$.
+% 这些在图有效操作序列中的最小释放次数就可以反映这个轨迹的
+
+\textbf{Drag-connectivity score for valid alternatives.}
+However, the minimum release count $C^{\star}$ does not distinguish trajectories with the same $C^\star$ but different valid sequence sets (Fig.~\ref{fig:j_shgdp_meaning}(a)). Such alternatives matter when downstream planning cannot realize a candidate sequence. We therefore complement $C^\star$ with a score measuring how much probability a low-release reference prior assigns to graph-valid sequences.
+
+Let $M=L-1$ be the number of internal transit opportunities, and let $\Lambda>0$ set the total prior probability of zero-release sequences. We define the release transition prior as
+\begin{equation}
+\label{eq:release_layer_probs}
+p_{\rm st}=e^{-\Lambda/M},\qquad p_{\rm rel}=1-p_{\rm st}.
+\end{equation}
+The prior retains the current mode with probability $p_{\rm st}$ and distributes release probability $p_{\rm rel}$ uniformly over the other $U-1$ candidate modes:
+\begin{equation}
+\label{eq:release_transition_prior}
+P_{\rm ref}(\mathbf{v}^+_{l,k,b}\mid\mathbf{v}^-_{l,j,a})=
+\begin{cases}
+p_{\rm st},&(j,a)=(k,b),\\
+p_{\rm rel}/(U-1),&\text{otherwise}.
+\end{cases}
+\end{equation}
+A uniform distribution over initial candidate modes gives the sequence prior
+\begin{equation}
+\label{eq:sequence_prior}
+P_0(z)=(1/U)\prod_{l=1}^{L-1}
+P_{\rm ref}(\mathbf{v}^+_{l,k,b}\mid\mathbf{v}^-_{l,j,a}),\quad
+\sum_{z\in\mathcal T_L}P_0(z)=1.
+\end{equation}
+For $M\ge1$, zero-release template sequences have total probability $p_{\rm st}^M=e^{-\Lambda}$, independent of $M$. Increasing $\Lambda$ shifts mass toward sequences with releases. The prior is defined on the full template set and is not renormalized after hard checks remove invalid sequences. It therefore measures the original prior mass retained by valid sequences. For $L=1$, the product is empty and $P_0(z)=1/U$.
+
+Let $W_r$ count valid sequences with $r$ releases. For $M\ge1$, their common per-sequence weight is $\pi_r$, and their total valid probability mass is $S_r$:
+\begin{equation}
+\label{eq:per_sequence_prior}
+\pi_r=(1/U)p_{\rm st}^{M-r}
+\bigl(p_{\rm rel}/(U-1)\bigr)^r,
+\qquad S_r=W_r\pi_r.
+\end{equation}
+For $L=1$, only $r=0$ is possible, with $S_0=W_0/U$. The drag-connectivity score is
+\begin{equation}
+\label{eq:soft_hgdp_score}
+\begin{aligned}
+J_{\rm hgdp}(\tau)
+=-\log\sum_{z\in\mathcal T_L}P_0(z)V_\tau(z)=-\log\sum_{r=0}^{M}S_r.
+\end{aligned}
+\end{equation}
+We call $e^{-J_{\rm hgdp}}=\sum_r S_r$ the low-release sequence probability, and $J_{\rm hgdp}(\tau)$ the \textbf{drag-connectivity score} of $\tau$. When $\mathcal Z(\tau)=\emptyset$, the sum is zero and $J_{\rm hgdp}(\tau)=+\infty$. Together with graph validity and $C^\star$, the score specifies the drag connectivity of $\tau$. Lower $J_{\rm hgdp}$ indicates greater graph-valid sequence probability under the reference prior. It accounts for alternatives across all release-count classes, rather than only minimum-release sequences or raw sequence count. Figure~\ref{fig:j_shgdp_meaning}(b)--(c) illustrates the class probabilities and the effect of $\Lambda$ and how it changes the ranking of trajectories.
+
+Dynamic programming on the hard-checked graph $\mathcal H(\tau)$ (HGDP) computes both quantities without enumerating sequences: a min-plus recursion gives $C^\star$, and a sum-product recursion gives the valid-sequence probability and hence $J_{\rm hgdp}$. We call hard checks followed by HGDP on one trajectory a \textbf{graph verification}. 
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=\columnwidth]{imgs/Jshgdp_exp_analytic_redraw_20261127.pdf}
+    \caption{Low-release sequence probability for nine Bottle trajectories with $|\mathcal G|=20$. The superscript in $\tau_i^c$ denotes $c=C^\star$, with three examples per class. Within each class, trajectories are ordered by increasing $J_{\rm hgdp}$ at $\Lambda=0.25$. (a)~Valid sequence counts $W_r$ (bars) and interior waypoint count $M$ (line). (b)~Class probabilities $S_r$ (bars) and $J_{\rm hgdp}$ (line) at $\Lambda=0.25$. (c)~$J_{\rm hgdp}$ versus $\Lambda\in[0.25,10]$.}
+    \label{fig:j_shgdp_meaning}
+\end{figure}
+ 
+\subsection{Learned Node Support and Sequence-Level Surrogate}
+\label{sec:ebm_softdp}
+The graph verifications provide the final comparison criteria to optimize trajectories, but building the checked graph $\mathcal H(\tau)$ during search is time-consuming because of the hard checks. We instead learn the local feasibility of candidate nodes and compose their predicted support over template sequences. The branch-aware energy-based model (EBM) $E_\phi(\mathbf T_l,\boldsymbol g_k,b)$ assigns low energy to feasible pose--grasp--branch combinations. Its labels concern node feasibility, rather than transfer continuation. Appendix~\ref{sec:appendix_ebm} specifies the inputs, training, and calibration. With $\psi(x)=\log(1+e^x)$, each candidate node receives the non-negative cost
+\begin{equation}
+\label{eq:node_cost}
+c(\mathbf{v}_{l,k,b})=\psi\!\left(\alpha_e(E_\phi(\mathbf T_l,\boldsymbol g_k,b)-h_e)/t_e\right),
+\end{equation}
+where $h_e$ and $t_e>0$ are the calibrated threshold and energy scale, and $\alpha_e>0$ controls gate sharpness. Low-energy nodes receive low costs. In addition, we use $\bar c=c/(L+1)$ to limit baseline accumulation with waypoint count. 
+For $z\in\mathcal T_L$, the normalized learned cost charges the nodes along the sequence:
+\begin{align}
+\bar C(z)
+&=\bar c(\mathbf{v}^+_{0,k,b})
++\sum_{l=0}^{L-1}\bar c(\mathbf{v}^-_{l+1,k,b}) \nonumber\\
+&\quad+\sum_{l=1}^{L-1}c_{\rm act}(\mathbf{v}^-_{l,j,a},\mathbf{v}^+_{l,k,b})\,
+\bar c(\mathbf{v}^+_{l,k,b}).
+\label{eq:cbar_sequence}
+\end{align}
+The first term charges the start node, and the second charges the arrival node $\mathbf{v}^-_{l+1,k,b}$ of each transfer $\mathbf{v}^+_{l,k,b}\rightarrow\mathbf{v}^-_{l+1,k,b}$. A mode-changing transit also charges the outgoing node at that waypoint. A stay avoids charging the same node twice. SoftDP aggregates these sequence costs under the same reference prior used by $J_{\rm hgdp}$:
+\begin{equation}
+\label{eq:esdp_sequence_score}
+J_{\rm esdp}(\tau)=-\log\sum_{z\in\mathcal T_L}
+P_0(z)\exp[-\bar C(z)].
+\end{equation}
+The resulting EBM-SoftDP (ESDP) score $J_{\rm esdp}$ is a learned connectivity surrogate for proposing trajectories. Compared with the binary validity in equation~\eqref{eq:soft_hgdp_score}, its sequence weights reflect local learned support. It preserves mode identity along transfers and allows within-waypoint mode changes, but does not perform explicit transfer-continuation checks. Final acceptance therefore still relies on graph verification.
+
+To calculate $J_{\rm esdp}$, we let $\tilde a(\mathbf{v}^-_{l,k,b})$ and $\tilde a(\mathbf{v}^+_{l,k,b})$ denote accumulated soft sequence mass upon arrival at waypoint $l$ and after its transit. We initialize $\tilde a(\mathbf{v}^+_{0,k,b})=(1/U)\exp[-\bar c(\mathbf{v}^+_{0,k,b})]$. The forward recursion computes equation~\eqref{eq:esdp_sequence_score} without enumerating sequences:
+\begin{align}
+\tilde a(\mathbf{v}^+_{l,k,b})
+&=\sum_{(j,a)\in\mathcal U}\tilde a(\mathbf{v}^-_{l,j,a})
+P_{\rm ref}(\mathbf{v}^+_{l,k,b}\mid\mathbf{v}^-_{l,j,a})
+\nonumber\\
+&\quad\times\exp\!\left[-c_{\rm act}(\mathbf{v}^-_{l,j,a},\mathbf{v}^+_{l,k,b})\,
+\bar c(\mathbf{v}^+_{l,k,b})\right],
+\label{eq:esdp_forward_recursion}\\
+\tilde a(\mathbf{v}^-_{l+1,k,b})
+&=\tilde a(\mathbf{v}^+_{l,k,b})
+\exp[-\bar c(\mathbf{v}^-_{l+1,k,b})],
+\label{eq:esdp_transfer_recursion}\\
+J_{\rm esdp}(\tau)&=-\log\sum_{(k,b)\in\mathcal U}
+\tilde a(\mathbf{v}^-_{L,k,b}).
+\label{eq:esdp_terminal_recursion}
+\end{align}
+The transit update applies at $l=1,\ldots,L-1$ and aggregates stay/release alternatives. The transfer update applies at $l=0,\ldots,L-1$ and propagates each mode's mass to the next waypoint while charging its arrival-node cost.
+
+Meanwhile, we also compare two alternative proposal objectives to assess sequence aggregation and the need to link local choices:
+\begin{align}
+J_{\rm best}(\tau)
+&=\min_{z\in\mathcal T_L}\bigl[\bar C(z)-\log P_0(z)\bigr],
+\label{eq:j_best}\\
+J_{\rm pos}(\tau)
+&=-(1/(L+1))\sum_{l=0}^{L}
+\log\left[(1/U)\sum_{(k,b)\in\mathcal U}
+e^{-c(\mathbf{v}_{l,k,b})}\right].
+\label{eq:j_pos} 
+\end{align}
+The single-sequence objective $J_{\rm best}$ keeps only the best surrogate-weighted sequence under the same learned costs and prior as $J_{\rm esdp}$. The pointwise objective $J_{\rm pos}$ averages local soft-min costs independently across waypoints, without a transition prior or sequence recursion. The sequence objectives encode a release preference through the prior and the added outgoing-node costs, rather than directly minimizing $C^\star$. 
+
+
+\subsection{Trajectory Deformation and Graph-Verified Selection}
+\label{sec:graph_verified_optimization}
+
+ 
+\begin{algorithm}[t]
+    \caption{Drag Trajectory Optimization}
+    \label{alg:graph_verified_optimization}
+    \setlength{\baselineskip}{8pt}
+    \KwIn{initial trajectory $\tau^0$, shortlist size $K_s$, population $n_{\rm pop}$, updates $N$, initial step-size $\sigma_0$}
+    \KwOut{trajectory $\tau^\star$ or \textsc{unrepaired}}
+    Construct $\mathcal H(\tau^0)$ using hard checks\;
+    Compute $C^\star(\tau^0)$ and $J_{\rm hgdp}(\tau^0)$ using HGDP\;
+    \If{$C^\star(\tau^0)=0$}{\Return{$\tau^0$}\;}
+    Fit B-spline and initialize CMA-ES over $\boldsymbol\delta_m$ via~\eqref{eq:control_scale}\;
+    $\Psi\leftarrow\emptyset$\; 
+    \For{$g=0$ \KwTo $N$}{
+        Sample $n_{\rm pop}$ candidates, map, clip, and resample each trajectory\;
+        Score candidates with $J_{\rm esdp}$ via~\eqref{eq:esdp_forward_recursion}--\eqref{eq:esdp_terminal_recursion}\;
+        Add candidates to $\Psi$\;
+        \If{$g<N$}{Update CMA-ES using their scores\;}
+    }
+    $\Psi_{K_s}\leftarrow\operatorname{TopK}_{\min}(\Psi,J_{\rm esdp})$\;
+    \ForEach{$\tau\in\Psi_{K_s}$ in parallel}{
+        Construct $\mathcal H(\tau)$ using hard checks\;
+        Compute $C^\star(\tau)$ and $J_{\rm hgdp}(\tau)$ using HGDP\;
+    }
+    Form $\Omega$ and $\widehat\Omega$ via~\eqref{eq:accept_set}\;
+    \If{$\widehat\Omega=\emptyset$}{\Return{\textsc{unrepaired}}\;}
+    \Return the lexicographic minimizer via~\eqref{eq:hard_output_policy}\;
+\end{algorithm}
+
+\rev{The early return handles fitted initial splines that are already zero-release. Experimental task groups are defined before spline fitting, which can change the discretized graph.}
+        
+\begin{figure}[t]   
+    \centering
+    \includegraphics[width=1\columnwidth]{imgs/algo_explain.jpg}
+    \caption{(a)~A fixed-endpoint B-spline is deformed through its interior controls using the scaled offsets $\boldsymbol S_{\rm opt}\boldsymbol\delta_m$ in equation~\eqref{eq:control_scale}.
+    (b)~CMA-ES generates proposals scored by $J_{\rm esdp}$. Gray denotes the proposal pool $\Psi$, green the top-$K_s$ shortlist $\Psi_{K_s}$, and the star the selected trajectory $\tau^\star$.}
+\label{fig:algo_explain}
+\end{figure} 
+ 
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=1\linewidth]{imgs/drag_obj.jpg}
+    \caption{Drag objects, their stable placements, and their $|\mathcal G|=20$ candidate grasps. Shown are Bunny (Bn), Pentagon (Pg), Mug (Mg), Pitcher (Pt), Big box (Bx), and Long bench (Lb). Bottle (Bt) is shown in Fig.~\ref{fig:definition}(a).}
+    \label{fig:drag_obj}
+\end{figure}
+ 
+\begin{table*}[t]
+    \centering
+    \begin{threeparttable}
+    \caption{Surrogate fidelity, proposal-objective ablation, and ESDP-CMA trajectory optimization.}
+    \label{tab:main_results}
+    \scriptsize
+    \setlength{\tabcolsep}{0.5pt}
+    \setlength{\aboverulesep}{0pt}
+    \setlength{\belowrulesep}{0pt}
+    \setlength{\extrarowheight}{1.5pt}
+    \begin{tabular*}{\textwidth}{@{}l*{4}{wc{21.4pt}}|*{4}{wc{21.4pt}}|*{4}{wc{21.4pt}}|@{\hspace{\fill}}*{8}{wc{27pt}}@{}}
+    \toprule
+    & \multicolumn{4}{c}{(a) Ranking Spearman $\rho\,\uparrow$}
+    & \multicolumn{4}{c}{(b) Rep. $R_{\rm pass}\,\uparrow$}
+    & \multicolumn{4}{c}{(c) Ref. $R_0\,\uparrow$}
+    & \multicolumn{2}{c}{(d) $\bm{J_{\rm esdp}}$ Rep.\,$\uparrow$}
+    & \multicolumn{2}{c}{(e) $\bm{J_{\rm esdp}}$ Ref.\,$\uparrow$}
+    & \multicolumn{2}{c}{(f) Random Rep.\,$\uparrow$}
+    & \multicolumn{2}{c}{(g) Random Ref.\,$\uparrow$} \\
+    \cmidrule(lr){2-5}\cmidrule(lr){6-9}\cmidrule(lr){10-13}\cmidrule(lr){14-15}\cmidrule(lr){16-17}\cmidrule(lr){18-19}\cmidrule(lr){20-21}
+    & $J_{\rm pos}$ & $J_{\rm esdp}^{-b}$ & $J_{\rm best}$ & \multicolumn{1}{wc{21.4pt}}{$\bm{J_{\rm esdp}}$}
+    & $J_{\rm pos}$ & $J_{\rm esdp}^{-b}$ & $J_{\rm best}$ & \multicolumn{1}{wc{21.4pt}}{$\bm{J_{\rm esdp}}$}
+    & $J_{\rm pos}$ & $J_{\rm esdp}^{-b}$ & $J_{\rm best}$ & \multicolumn{1}{wc{21.4pt}}{$\bm{J_{\rm esdp}}$}
+    & $R_{\rm pass}$ & $R_0(\mathcal A_0)$ & $R_{\rm dec}$ & $R_0(\mathcal A_0)$
+    & $R_{\rm pass}$ & $R_0(\mathcal A_0)$ & $R_{\rm dec}$ & $R_0(\mathcal A_0)$ \\
+    \midrule
+    Bt & $0.637$ & $0.690$ & $0.565$ & \good{$0.778$} & $0.961$ & $0.961$ & $0.933$ & \good{$0.967$} & $0.561$ & $0.389$ & $0.433$ & \good{$0.594$} & \good{$0.967$} & \good{$0.989$} & \good{$0.611$} & \good{$0.978$} & $0.544$ & $0.356$ & $0.300$ & $0.378$ \\
+    Bn & $0.615$ & $0.700$ & $0.608$ & \good{$0.792$} & $0.950$ & \good{$0.956$} & $0.811$ & $0.917$ & \good{$0.500$} & $0.322$ & $0.478$ & \good{$0.500$} & \good{$0.917$} & \good{$0.800$} & \good{$0.544$} & \good{$0.756$} & $0.428$ & $0.300$ & $0.339$ & $0.411$ \\
+    Pg & $0.591$ & $0.670$ & $0.553$ & \good{$0.813$} & \good{$1.000$} & \good{$1.000$} & $0.989$ & \good{$1.000$} & $0.617$ & $0.489$ & $0.572$ & \good{$0.656$} & \good{$1.000$} & \good{$0.989$} & \good{$0.672$} & \good{$1.000$} & $0.867$ & $0.278$ & $0.294$ & $0.478$ \\
+    Mg & $0.565$ & $0.731$ & $0.562$ & \good{$0.914$} & \good{$1.000$} & \good{$1.000$} & $0.972$ & $0.983$ & \good{$0.756$} & $0.561$ & $0.717$ & \good{$0.756$} & \good{$0.983$} & \good{$0.967$} & \good{$0.744$} & \good{$0.989$} & $0.578$ & $0.300$ & $0.322$ & $0.467$ \\
+    Pt & $0.620$ & $0.649$ & $0.544$ & \good{$0.770$} & $0.950$ & \good{$0.978$} & $0.933$ & $0.972$ & $0.533$ & $0.472$ & \good{$0.600$} & $0.539$ & \good{$0.972$} & \good{$1.000$} & \good{$0.589$} & \good{$0.811$} & $0.167$ & $0.067$ & $0.367$ & $0.444$ \\
+    Lb & $0.572$ & $0.551$ & $0.470$ & \good{$0.635$} & \good{$0.928$} & $0.400$ & $0.528$ & $0.794$ & \good{$0.433$} & $0.356$ & $0.339$ & $0.428$ & \good{$0.794$} & \good{$0.589$} & \good{$0.467$} & \good{$0.600$} & $0.267$ & $0.078$ & $0.328$ & \good{$0.600$} \\
+    Bx & $0.559$ & $0.558$ & $0.457$ & \good{$0.601$} & \good{$0.939$} & $0.872$ & $0.600$ & $0.861$ & $0.622$ & $0.706$ & $0.639$ & \good{$0.728$} & \good{$0.861$} & \good{$0.889$} & \good{$0.767$} & \good{$0.956$} & $0.578$ & $0.433$ & $0.506$ & $0.700$ \\
+    \midrule
+    Mean & $0.594$ & $0.650$ & $0.537$ & \good{$0.758$} & \good{$0.961$} & $0.881$ & $0.824$ & $0.928$ & $0.575$ & $0.471$ & $0.540$ & \good{$0.600$} & \good{$0.928$} & \good{$0.889$} & \good{$0.628$} & \good{$0.870$} & $0.490$ & $0.259$ & $0.351$ & $0.497$ \\
+    \bottomrule  
+    \end{tabular*}   
+    \begin{tablenotes}[flushleft] 
+    \footnotesize
+    \item[Note 1] $\uparrow$ means higher is better. Light green cells mark the highest entry in a row: the four objectives in (a)--(c), and each $J_{\rm esdp}$ column against the random column of the same metric in (d)--(g). Ties are both marked.
+    \item[Note 2] (a): Spearman $\rho$ on $36$--$40$ endpoint pairs per object, with $31$ trajectories per pair. Groups with undefined correlation are omitted from the correlation mean. (b)--(g): $60$ tasks per split and $3$ seeds. (d) and the $J_{\rm esdp}$ column of (b) come from the same runs. (f)--(g): random splines with $N_{\rm ver}=10$.
+\end{tablenotes}
+\end{threeparttable}  
+\end{table*} 
+  
+\begin{figure*}[t]
+    \centering
+    \begin{minipage}[t]{0.249\textwidth}
+        \centering
+        \vspace{0pt}
+        \fbox{\parbox[c][2.7in][c]{0.9\linewidth}{\centering\footnotesize\rev{(a)--(d)\\New-model timing results pending.}}}
+    \end{minipage}\hspace{4pt}%
+    \begin{minipage}[t]{0.73\textwidth}
+        \centering
+        \vspace{0pt}
+        \includegraphics[width=1\linewidth]{imgs/dev_budget_new_ebm.pdf}
+        \includegraphics[width=1\linewidth]{imgs/b_traj_row_new_ebm.pdf}
+    \end{minipage}
+    \caption{Verification cost and deformation. (a)--(d)~Timing results pending. (e)--(h)~Refinement and repair rates versus $B_{\rm def}$. (i)--(k)~Refinement and (l)--(n)~repair examples at seed $0$, showing selected trajectories and $J_{\rm hgdp}$ with increasing budget (blue to green), yaw arrows, fixed endpoints, and $C^\star(\tau^0)\rightarrow C^\star$ at the corners.}
+    \label{fig:time_r0}
+    \label{fig:b_traj}
+\end{figure*} 
+
+
+Using the surrogate $J_{\rm esdp}$, Algorithm~\ref{alg:graph_verified_optimization} combines surrogate-guided search with graph-verified selection. It handles refinement of a release-required input, $0<C^\star(\tau^0)<\infty$, and repair of a graph-invalid input, $C^\star(\tau^0)=\infty$. We call the algorithm ESDP-CMA because it uses $J_{\rm esdp}$ to guide the covariance matrix adaptation evolution strategy (CMA-ES).
+
+We first fit a fixed-endpoint cubic B-spline to the initial linear interpolation and optimize its interior controls. The spline has five controls $\boldsymbol P_m\in\mathbb{R}^3$, $m=0,\ldots,4$. The endpoint controls $m\in\{0,4\}$ stay fixed, and the free controls are $m\in\{1,2,3\}$. Anchor controls $\boldsymbol P_m^a$ and dimensionless offsets $\boldsymbol\delta_m$ define each free control:
+\begin{equation}
+\label{eq:control_scale}
+\boldsymbol P_m=\boldsymbol P_m^a+\boldsymbol S_{\rm opt}\boldsymbol\delta_m,
+\qquad \boldsymbol S_{\rm opt}=\operatorname{diag}(s_{xy},s_{xy},s_\theta).
+\end{equation}
+The scales map offsets to translation and yaw units (Fig.~\ref{fig:algo_explain}(a)). Free-control translations are clipped to the task region $\mathcal D_{xy}$ of Sec.~\ref{sec:experiments}, and yaw uses a continuous lift and remains unclipped. Each candidate spline is resampled into waypoints $\tau$ using the resolution rule of Appendix~\ref{sec:appendix_discretization}, scored by the surrogate, and added to the proposal pool $\Psi$. 
+The top-$K_s$ proposals $\Psi_{K_s}$, ranked by $J_{\rm esdp}$, form the shortlist (Fig.~\ref{fig:algo_explain}(b)). For each, hard checks construct $\mathcal H(\tau)$ and HGDP computes $C^\star(\tau)$ and $J_{\rm hgdp}(\tau)$. The acceptance set contains graph-valid shortlisted proposals and, when graph-valid, the original input for comparison:
+\begin{equation} 
+\label{eq:accept_set}
+\Omega=\{\tau\in\Psi_{K_s}:C^\star(\tau)<\infty\},\;
+\widehat\Omega=\Omega\cup\{\tau^0:C^\star(\tau^0)<\infty\}.
+\end{equation}
+For a nonempty acceptance set, we select
+\begin{equation}
+\label{eq:hard_output_policy}
+\tau^\star=\lexmin\nolimits_{\tau\in\widehat\Omega}(C^\star(\tau),J_{\rm hgdp}(\tau)).
+\end{equation}
+This policy first minimizes the release count and then $J_{\rm hgdp}$. If $\widehat\Omega=\emptyset$, it returns \textsc{unrepaired}. Keeping a graph-valid input ensures that the accepted $C^\star$ cannot increase. 
+  
+
+\section{Experiments and Analysis}
+\label{sec:experiments}
+% Completed results: updates/20261127_completed/completed_results.json.
+% New-model timing and Fig.7 are still running. Their old numerical claims are not used below.
+\textbf{Platform and objects.} We simulate a Dobot Nova2 in WRS with seven objects (Figs.~\ref{fig:definition} and~\ref{fig:drag_obj}). Data collection, optimization, and downstream planning use the same tabletop scene beside a wall for all seven objects. Timing runs both optimizers exclusively on the SSH workstation with an Intel Core Ultra 7 265K, an NVIDIA RTX A6000, and ten CPU workers for grasp checks. $T_{\rm opt}$ includes proposal generation, CMA updates, hard verification, and selection. The shared initial graph check is omitted. Each object has a separately trained, frozen EBM. Unless stated otherwise, we use $|\mathcal G|=20$ FPS grasps, $\Lambda=0.25$, $\alpha_e=32$, and $\Delta q_{\max}=0.3$\,rad.\footnote{Farthest-point sampling (FPS) selects grasps from a larger object-specific candidate pool by repeatedly adding the grasp farthest from those already chosen.} Trajectories use $0.01$\,m and $0.05$\,rad resampling steps with $20$--$300$ waypoints (Appendix~\ref{sec:appendix_discretization}).
+
+\textbf{Tasks.} Endpoint translations lie in $\mathcal D_{xy}=[-0.7,0.7]\times[0.1,1.0]$\,m, with yaw in $[0,2\pi]$. The optimization comparisons use disjoint frozen splits of $60$ refinement and $60$ repair tasks per object. \rev{Task groups use the original straight trajectory: refinement inputs have $0<C^\star\le4$, mostly $1$--$2$, and repair inputs are graph-invalid. Optimization and its metrics use the fitted initial spline $\tau^0$, whose graph can differ after resampling.} Each task in these optimization splits has a graph-valid \emph{witness} hidden from optimization.\footnote{Endpoint pairs are retained after bidirectional RRT and random fixed-endpoint B-splines find a trajectory with finite $C^\star$, confirmed by hard checks and HGDP. The witness is used only to label the task.} Half of each split belongs to $\mathcal A_0$ (the $c_0$ stratum), whose witness has $C^\star=0$. The other half has a release-required witness ($c_{\ge1}$). Repair rates therefore measure solver success on tasks with graph-valid solutions.
+
+\textbf{Search and metrics.} CMA-ES optimizes three free controls of a fixed-endpoint cubic B-spline, with $n_{\rm pop}=10$, $\sigma_0=0.5$, $N=10$, $s_{xy}=0.05$\,m, and $s_\theta=0.3$\,rad. By default, each task uses $Q=3$ seeds, and each run scores $110$ proposals and verifies the top $K_s=10$. We count verified proposals other than $\tau^0$ as $N_{\rm ver}$. For ESDP-CMA, $N_{\rm ver}=K_s$. All optimization comparisons use the graph-verified selection in equation~\eqref{eq:hard_output_policy}. The rate metrics are $R_{\rm pass}$ (repair runs that become graph-valid), $R_{\rm dec}$ (refinement runs that reduce $C^\star$), $R_0$ (runs reaching $C^\star=0$), and $R_0(\mathcal A_0)$ (restricted to $\mathcal A_0$). Optimization time is $T_{\rm opt}=T_{\rm prop}+T_{\rm ver}$, covering proposal scoring, shortlist construction, and parallel hard checks. \rev{Timing curves use ten fixed tasks per object and split, with the same three seeds for both methods.} Reported means give equal weight to the seven objects. Figure captions specify the error bars.
+
+\textbf{Downstream planning.} Full-plan success requires dense-drag validation and a realizable motion for every release. Dense validation follows the nearest collision-free IK solution in the same grasp--IK family at the above resolution, with joint changes bounded by $\Delta q_{\max}$. Each release uses a $0.07$\,m departure, an RRT-Connect transit limited to $30$\,s, and a $0.07$\,m approach. Release-count and sequence-attempt limits are specified for each study below.
+
+ 
+\subsection{Performance of Proposal Objectives}
+\label{sec:exp_surrogate}
+We compare $J_{\rm pos}$, $J_{\rm best}$, and $J_{\rm esdp}$ (equations~\eqref{eq:j_pos}, \eqref{eq:j_best}, and~\eqref{eq:esdp_terminal_recursion}) with the branch-agnostic ablation $J_{\rm esdp}^{-b}$. The trajectory-ranking test in Table~\ref{tab:main_results}(a) uses up to $40$ fixed endpoint pairs per object, disjoint from the optimization splits. Each pair has one straight trajectory and $30$ perturbed B-splines, including graph-valid and invalid candidates. We compute Spearman agreement with $J_{\rm hgdp}$ within each group and average over groups. Parts~(b)--(c) compare optimization objectives. Parts~(d)--(g) compare ESDP-CMA with random splines at $N_{\rm ver}=10$.
+
+\rev{Since ESDP-CMA hard-checks only its top $K_s=10$ candidates, we assess gate sharpness by graph-valid retrieval within this shortlist. At the preset $\alpha_e=32$, it retrieves a graph-valid candidate in all $217$ ranking pools that contain one (Appendix~\ref{sec:appendix_alpha_e}).}
+
+$J_{\rm esdp}$ has the highest rank agreement on every object, with mean $\rho=\rev{0.758}$. Repair in (b) counts any finite $C^\star$, whereas refinement in (c) counts only $C^\star=0$. $J_{\rm pos}$ leads mean repair success (\rev{$96.1\%$ versus $92.8\%$}), while $J_{\rm esdp}$ leads mean zero-release refinement (\rev{$60.0\%$ versus $57.5\%$}). Pointwise scoring can favor different modes at successive waypoints, while sequence aggregation rewards linked alternatives under a low-release prior. Removing branch identity lowers mean zero-release refinement to \rev{$47.1\%$}, and keeping only one sequence gives the lowest mean rank agreement. Relative to random splines, ESDP-CMA raises mean repair success from \rev{$49.0\%$ to $92.8\%$} and zero-release refinement from \rev{$30.0\%$ to $60.0\%$}.
+
+ 
+\subsection{Comparison with Exact-Score Search}
+\label{sec:exp_hgdp}
+We compare ESDP-CMA with direct exact-score search (HGDP-CMA) by success rates and $T_{\rm opt}$. ESDP-CMA uses $K_s=10$. HGDP-CMA keeps the first $N_{\rm ver}\in\{10,30,60,110\}$ proposals in generation order (Fig.~\ref{fig:time_r0}(a)--(d)). HGDP-CMA uses $11$ generations and skips updates when all scores are infinite.
+
+At $N_{\rm ver}=10$, ESDP-CMA achieves higher mean refinement and repair rates. \rev{With all $110$ proposals verified, HGDP-CMA reaches $61.1\%$ zero-release refinement, compared with $60.0\%$ for ESDP-CMA at $K_s=10$, while its repair success remains lower ($66.8\%$ versus $92.8\%$).} Graph-invalid proposals have $J_{\rm hgdp}=+\infty$, so such generations give CMA-ES no update, whereas $J_{\rm esdp}$ still scores them. \rev{The corresponding exclusive timing results are pending.}
+
+      
+\subsection{Deformation Budget} 
+\label{sec:exp_refinement} 
+   
+\begin{figure}[t] 
+    \centering 
+    \fbox{\parbox[c][0.85in][c]{0.94\columnwidth}{\centering\footnotesize\rev{New-model refinement timing and full-plan results pending.}}}
+    \caption{Refinement shortlist size, task time, and downstream outcomes. New-model results are pending.}
+    \label{fig:task_time} 
+\end{figure}    
+            
+      
+Trajectory deformation can restore connectivity or reduce releases, but the needed deviation is unclear. \rev{Keeping the $110$ proposals of each ESDP-CMA run fixed and graph-verifying all of them offline, we admit only graph-valid proposals whose deformation distance $D_{\rm BS}(\tau,\tau^0)$ is within a budget $B_{\rm def}\in\{0,0.025,\ldots,3.2\}$, and apply the same lexicographic selection.}\footnote{$D_{\rm BS}(\tau,\tau^0)=(1/\ell_0)\int_0^1\|\boldsymbol\xi_\tau(t)-\boldsymbol\xi_{\tau^0}(t)\|_2^2\,d\ell_0(t)$, where $t\in[0,1]$ is the spline shape parameter (not clock time), $\boldsymbol\xi(t)=[x(t),y(t),r_\theta\widetilde\theta(t)]^\top$, $\widetilde\theta$ is the continuous yaw lift, and $r_\theta$ scales yaw relative to translation. $d\ell_0$ and $\ell_0>0$ denote the reference spline's arc-length element and total length in this scaled representation. With yaw in radians, $r_\theta=1$\,m/rad, and $B_{\rm def}$ uses the same squared composite length as $D_{\rm BS}$.} Rates rise with $B_{\rm def}$ and then plateau (Fig.~\ref{fig:b_traj}(e)--(h)). \rev{The examples in Fig.~\ref{fig:b_traj}(i)--(n) reduce refinement release counts from $1$ to $0$ and repair invalid inputs to $C^\star=0$ or $1$.} Larger deviations add little.
+We next evaluate downstream success and task time on the refinement split at $K_s=3$, with three random sequence orders and at most $10$ attempts per order. Success requires at least one successful order. Times average the successful orders, with planning time including all candidate attempts within each. Repair is excluded because its original straight input is graph-invalid. We measure downstream planning time $T_{\rm plan}$ (graph revalidation, dense validation, and release planning) and execution time $T_{\rm exec}$ (TOPP-RA arm duration~\cite{pham2018toppra}). The optimized side additionally pays $T_{\rm opt}$, giving $T_{\rm total}=T_{\rm opt}+T_{\rm plan}+T_{\rm exec}$. The shared HGDP of $\tau^0$ is omitted.
+
+Fallback reuses an already successful $\tau^0$ plan when $\tau^\star$ fails. \rev{The full-plan success and task-time results in Fig.~\ref{fig:task_time} are pending.} In the completed $K_s=10$ optimization runs, ESDP-CMA reaches $C^\star=0$ on \rev{$87.0\%$} of the refinement runs in $\mathcal A_0$ (Table~\ref{tab:main_results}).
+       
+     
+\subsection{Downstream Planning Utility}
+\label{sec:exp_full_plan}
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=\columnwidth]{imgs/downstream_bars_new_ebm.pdf}
+    \caption{Downstream planning. (a)~Success@$10$ for minimum-$J_{\rm hgdp}$, random, and maximum-$J_{\rm hgdp}$ selection at $C^\star{=}1$ ($30$ tasks per object). (b)~Saved graph validity (pale) and full-plan success (solid) for three policies ($40$ tasks per object, $K_s{=}10$). (c)~Paired success gain from minimum $J_{\rm hgdp}$ over random selection within the same minimum-$C^\star$ shortlists, on the tasks in (b). Whiskers: object min--max in (a)--(b), paired $95\%$ CI in (c).}
+    \label{fig:downstream}
+\end{figure} 
+
+Figure~\ref{fig:downstream}(a) tests the hard score on $30$ evaluation tasks per object, using $|\mathcal G|=10$. Each task fixes the endpoints and provides straight and perturbed $C^\star=1$ splines, all verified in the shared wall scene. We compare minimum-$J_{\rm hgdp}$, random, and maximum-$J_{\rm hgdp}$ selection. Success@$10$ counts tasks where one of the first $\min(10,n)$ randomly ordered graph-valid sequences succeeds, with all $30$ tasks in each method's denominator. IK and planning failures count as failures. Minimum $J_{\rm hgdp}$ achieves the highest mean success (\rev{$57.6\%$}), followed by random (\rev{$52.9\%$}) and maximum-score selection (\rev{$44.8\%$}).
+ 
+
+Figure~\ref{fig:downstream}(b) compares mode changes alone (Fix, retaining the original straight trajectory), deformation within one mode (ESDP-Stay), and both (ESDP-Both).\footnote{ESDP-Stay restricts the proposal score, verified graph, and accepted trajectory to one mode, removing release transitions without renormalizing the prior.} We use optimizer seed $0$ and $40$ tasks per object: $20$ refinement and $20$ repair, with $10$ having a zero-release witness and $10$ having no common feasible endpoint mode in each half. This cohort reuses optimization tasks, with additional endpoint pairs for Bx and Lb. Panels (b)--(c) attempt at most $50$ sequences per trajectory, with zero, one, or two releases. Trajectories requiring more than two releases count as failures. ESDP-Both has the highest mean graph-validity and full-plan rates (\rev{$92.1\%$ and $75.0\%$}), compared with \rev{$50.0\%$ and $27.1\%$} for Fix and \rev{$43.6\%$ and $43.6\%$} for ESDP-Stay. Allowing deformation and mode changes handles both invalid inputs and endpoints without a common feasible mode. Further motion validation lowers full-plan success below graph validity.
+ 
+  
+Figure~\ref{fig:downstream}(c) fixes the seed-$0$ ESDP-CMA shortlists for the same $280$ tasks, including graph-valid $\tau^0$. Among minimum-$C^\star$ candidates in the frozen graphs, minimum $J_{\rm hgdp}$ gives \rev{$75.00\%$} full-plan success versus \rev{$74.29\%$} for uniform random selection, a paired gain of \rev{$0.71$} percentage points (\rev{$95\%$ CI $[-0.24,1.79]$}). Empty valid sets count as failures. Sampling details are in Appendix~\ref{sec:appendix_selection}.
+
+\section{Conclusion and Future Work} 
+\label{sec:conclusion}
+We optimize fixed-endpoint drag trajectories for grasp--IK connectivity with a branch-aware EBM and SoftDP, followed by graph verification and selection. On seven objects this refines and repairs trajectories with fewer verifications than direct exact-score search, saturating at moderate deformation budgets. Minimum-score selection improves mean downstream planning success within minimum-release shortlists, and, \rev{among the compared policies}, allowing both deformation and mode changes gives the highest mean full-plan success.
+Future work will bring downstream motion feasibility and dynamics constraints into selection, and extend the model across objects.
+
+
+\section{Appendix}
+\label{sec:appendix}
+  
+\subsection{EBM Input Representation and Training}
+\label{sec:appendix_ebm}
+Following~\cite{qin2026planned}, one branch-aware EBM and one branch-agnostic ablation are trained per object, using a single end-effector and the same FPS20 grasp set. \rev{Each model completes $80$ epochs on $100{,}000$ poses, with $10{,}000$ validation, $10{,}000$ calibration, and $20{,}000$ test poses. The four splits share neither poses nor spatial grid cells. Checkpoints are selected by validation AUPRC, and calibration uses only the calibration split.} The branch-aware model's $27$D input is a $9$D pose, a $10$D grasp, and a learned $8$D branch embedding. Three width-$512$ SELU layers output $E_\phi(\mathbf T,\boldsymbol g,b)$, and the branch-agnostic ablation drops $b$ and reuses one pose--grasp energy for every branch.
+A regular node is positive when equation~\eqref{eq:ik_set} has a collision-free, joint-limit-satisfying solution in its branch. These labels are node feasibility, not pairwise continuation. With $\psi(x)=\log(1+e^x)$, $h_{\rm tr}=0$, $t_{\rm tr}=0.5$ (and $0.2$ for Bx and Lb), and $\tilde E=(E-h_{\rm tr})/t_{\rm tr}$, we minimize $\mathcal L_{\rm EBM}=\mathcal L_{\rm cal}+\lambda_{\rm rank}\mathcal L_{\rm rank}+\lambda_{\rm reg}\mathcal L_{\rm reg}$. Here $E_+$ and $E_-$ are energies of positive and negative nodes, $\mathcal L_{\rm cal}=\mathbb E_+[\psi(\tilde E_+)]+\mathbb E_-[\psi(-\tilde E_-)]$, $\mathcal L_{\rm rank}=\mathbb E[\psi(\tilde E_+-\tilde E_-+\mu/t_{\rm tr})]$, and $\mathcal L_{\rm reg}=\mathbb E[\tilde E^2]$. The rank term uses $16$ pairs per pose, margin $\mu=1$, $\lambda_{\rm rank}=0.1$, and $\lambda_{\rm reg}=10^{-4}$.
+Training values differ from the calibrated $h_e,t_e$ in equation~\eqref{eq:node_cost}. On the calibration split, $h_e$ maximizes node-level $F_1$ and $t_e>0$ maximizes the likelihood of $P(\text{node feasible}\mid\mathbf T,\boldsymbol g,b)=\mathrm{sigm}((h_e-E_\phi)/t_e)$, with $\mathrm{sigm}$ the logistic sigmoid. Both are then frozen. Later gate sharpening and sequence aggregation do not make $J_{\rm esdp}$ a calibrated full-plan success probability.
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=\columnwidth]{imgs/parameter_sensitivity_combined_20261127.pdf}
+    \caption{Parameter sensitivity. (a)~Discretization of $30$ dense-validated zero-release Bottle splines: $R_0$ (left) and mean $C^\star$ over graph-valid trajectories (right). Yellow borders: grid cell nearest the default $\eta=1$, $\Delta q_{\max}=0.3$\,rad. (b)~Top-$10$ graph-valid retrieval on $261$ fixed candidate pools, showing the seven-object mean at $K_s=10$. Dashed line: the preset $\alpha_e=32$.}
+\label{fig:parameter_sensitivity}
+\end{figure}
+
+\subsection{Drag-Trajectory Discretization}
+\label{sec:appendix_discretization}
+The root bits are the signs of $h_s=0.280\sin q_1+0.22501\sin(q_1+q_2)+0.120\sin(q_1+q_2+q_3)$,
+$h_e=\sin q_2$, and $h_w=\sin q_4$ in Nova2 joint coordinates.
+Roots with $|h_s|\le10^{-8}$\,m or $\min(|h_e|,|h_w|)\le10^{-7}$ are treated as numerically degenerate.
+$\eta$ scales the resampling steps in Sec.~\ref{sec:experiments}. With the robot and scene fixed, we use Bottle as a representative object. We freeze $30$ cubic B-splines admitting a collision-free drag under one FPS20 grasp and analytic branch on nested $1$\,mm/$0.005$\,rad and $0.5$\,mm/$0.0025$\,rad grids, with a fixed $0.05$\,rad joint-step bound. Figure~\ref{fig:parameter_sensitivity}(a) varies $\eta$ and $\Delta q_{\max}$ while keeping the continuous curves fixed. \rev{Zero-release rate ranges from $90.0\%$ to $100.0\%$ across the grid.} All $750$ sampled graphs remain valid.
+A transfer is checked at the arrival waypoint: collision-free seeded IK, $\ell_\infty$ joint change at most $\Delta q_{\max}$, the same branch, and agreement within $0.05$\,rad of the enumerated solution.
+SoftDP does not check this continuity, and the joint-change test can reject a continuous continuation near a singularity.
+
+\subsection{Gate-Sharpness Sensitivity}
+\label{sec:appendix_alpha_e}
+\rev{Gate sharpness $\alpha_e$ changes the node costs in equation~\eqref{eq:node_cost} and hence candidate rankings. We test whether it affects graph-valid retrieval within the $K_s=10$ hard-check budget. We rescore the same $261$ ranking pools from Table~\ref{tab:main_results}(a), each with $31$ fixed trajectories, using the seven frozen EBMs and $\alpha_e=4,8,12,16,20,24,28,32$. $S_{10}$ is the fraction of all pools with a graph-valid candidate among the ten lowest-$J_{\rm esdp}$ trajectories, averaged equally over objects. At $8$, $12$, and all tested values from $20$ to $32$, the shortlist retrieves a valid candidate in every one of the $217$ pools containing one, giving $S_{10}=82.8\%$ (Fig.~\ref{fig:parameter_sensitivity}(b)). We retain the preset $\alpha_e=32$.}
+
+\subsection{Downstream Selection Protocol}
+\label{sec:appendix_selection}
+Random selection averages three draws per task, reusing outcomes for identical candidates. The CI uses $5000$ paired task bootstrap resamples within each object. Panel~(b) reports saved graph validity, and minimum-release ties in (c) use frozen optimization graphs. \rev{Fresh downstream graph checks agree with the saved graphs for every evaluated candidate.} Two-release planning validates three consecutive drag segments connected by two release motions.
+
+ 
+\normalem
+\bibliographystyle{IEEEtran}
+\bibliography{citations}
+\end{document}

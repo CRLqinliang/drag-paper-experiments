@@ -1,0 +1,54 @@
+seed: 101
+
+runtime:
+  device: "cuda"
+  require_gpu: true
+
+wandb:
+  enabled: false
+  project: "Drag_EBM"
+  name: "ral_v2_bottle_100k_grasp_only"
+  entity: null
+  tags: ["ral_v2", "bottle", "100k", "grasp_only"]
+  log_model: false
+
+data:
+  train_path: "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/bottle/ebm_100k/train.npz"
+  val_path: "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/bottle/ebm_100k/val.npz"
+  format: "dense"
+  batch_size: 1024
+  num_workers: 8
+
+model:
+  variant: "grasp_only"
+  pose_dim: 9
+  grasp_dim: 10
+  num_families: 8
+  hidden_dim: 512
+  num_layers: 3
+  activation: "selu"
+  dropout: 0.2
+
+loss:
+  h_E: 0.0
+  temperature: 0.5
+  margin: 1.0
+  lambda_rank: 0.1
+  lambda_reg: 1.0e-4
+  num_pairs_per_pose: 16
+
+optim:
+  lr: 1.0e-3
+  weight_decay: 1.0e-4
+  epochs: 40
+  grad_clip_norm: 5.0
+  use_cosine_scheduler: true
+  use_amp: true
+
+eval:
+  topk: [1, 5, 10, 20]
+
+checkpoint:
+  save_dir: "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/bottle/ebm_100k_grasp_only/checkpoints"
+  monitor: "val_auprc"
+  mode: "max"

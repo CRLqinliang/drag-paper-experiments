@@ -1,0 +1,9 @@
+{
+  "job": "fig7_bottle_090",
+  "protocol_sha256": "6717fc6d16ad67e871ac82791bc9dd473bcda842c06d8d97c68c2d81bb44cf8c",
+  "output": "fig7_graph_reuse_20261128/attempts/fig7_bottle_090/001",
+  "study_done_sha256": "9d4a15a8db7d909515b99fa455e13b0e3582fc4c0b8cc0589a4f37e4156ef655",
+  "resource_audit_sha256": "104bd99a6b56ad4c3379bfc5049a1c6c8a56f0b7103ebc6fc256c4ad486741f0",
+  "clean": true,
+  "accepted_at": 1795864132.2008138
+}

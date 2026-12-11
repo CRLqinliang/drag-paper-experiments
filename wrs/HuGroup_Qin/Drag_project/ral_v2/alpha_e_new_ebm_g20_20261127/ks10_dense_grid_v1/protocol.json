@@ -1,0 +1,63 @@
+{
+  "K_s": 10,
+  "added_alphas": [
+    12.0,
+    20.0,
+    24.0,
+    28.0
+  ],
+  "alphas": [
+    4.0,
+    8.0,
+    12.0,
+    16.0,
+    20.0,
+    24.0,
+    28.0,
+    32.0
+  ],
+  "candidates_per_task": 31,
+  "computation": "Reuse saved float32 new-EBM energy matrices. CPU float32 softplus and production float64 SoftDP. All four shared alphas independently recomputed for backend consistency, their original cached scores reused exactly in final outputs.",
+  "created_at": 1795763901.0598078,
+  "inputs": "All 261 audited fixed ranking pools, wall scene, FPS20 analytic regular branches, seven new FA EBMs. No task/candidate/label selection or modification.",
+  "lambda_eval": 0.25,
+  "metric": "Stable ascending J_esdp, then original index. S10=any hard_pass among first10. All261 tasks retained. Equal-object means.",
+  "model_binding_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+  "n_scores": 64728,
+  "n_tasks": 261,
+  "new_alpha_scores": 32364,
+  "objects": [
+    "bottle",
+    "bunny",
+    "big_screwer",
+    "mug",
+    "pitcher",
+    "long_bench",
+    "big_box"
+  ],
+  "reference_tolerance": {
+    "all_alpha32_candidates_checked": true,
+    "atol": 5e-05,
+    "rtol": 2e-06
+  },
+  "resources": {
+    "cpu_workers": 4,
+    "gpu_used": false,
+    "host": "local",
+    "ssh_used": false
+  },
+  "reused_alphas": [
+    4.0,
+    8.0,
+    16.0,
+    32.0
+  ],
+  "runner_sha256": "327a46de77adbf4404b18f42550702c76cb4ab8f26b1d945c7619555ab22ef96",
+  "scope": "Fixed-pool retrieval sensitivity, not new CMA optimization or full-plan success.",
+  "source_complete_sha256": "873c1c118432719caca4f3f1daaafd0eacd03791fca87f7453e0c55c9ae6956d",
+  "source_final_audit_sha256": "2c0332d542a56d613b2abd4cdfe4ac7216612c9183a703d90e2d8aaff98f119b",
+  "source_protocol_sha256": "56331827cfdd4f0ebbda8f440467f4459ac1004188a31b1d6c27f160d9f5c7c6",
+  "source_summary_sha256": "fc8d73045cabcb7f1e8b1378e69b30c01348ad83a227e78c7fc4fbdd9a5ba0c3",
+  "uncertainty": "5000 paired task-bootstrap resamples within object, seed20261127. Stored but not drawn, as requested.",
+  "version": "ks10_dense_grid_v1"
+}

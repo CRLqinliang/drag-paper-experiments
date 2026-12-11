@@ -1,0 +1,146 @@
+{
+  "all_models_new": true,
+  "epochs_completed_each": 80,
+  "objects": {
+    "big_box": {
+      "fa": {
+        "best_epoch": 79,
+        "checkpoint": "data/big_box/models/fa/checkpoints/best.pt",
+        "completed_epochs": 80,
+        "h_e": -0.4020648379877163,
+        "sha256": "c10eb207e0c2c2df193337e543d24c1412ff43285b4d54736a2f7c95ba1da404",
+        "t_e": 0.21340718881297363
+      },
+      "go": {
+        "best_epoch": 73,
+        "checkpoint": "data/big_box/models/go/checkpoints/best.pt",
+        "completed_epochs": 80,
+        "h_e": -0.32605634316208354,
+        "sha256": "d0dc74093c0ff41d950c948bde38dfb9824ab825ba2b14d22e37b2212200216e",
+        "t_e": 0.16376283025495525
+      }
+    },
+    "big_screwer": {
+      "fa": {
+        "best_epoch": 75,
+        "checkpoint": "data/big_screwer/models/fa/checkpoints/best.pt",
+        "completed_epochs": 80,
+        "h_e": -1.8842455949944417,
+        "sha256": "74ab99fe1eeb97e8c0004e648a17469c91e4a1402670cc2b5ff7fd7af447353d",
+        "t_e": 0.36809574707594306
+      },
+      "go": {
+        "best_epoch": 73,
+        "checkpoint": "data/big_screwer/models/go/checkpoints/best.pt",
+        "completed_epochs": 80,
+        "h_e": -1.5121945408243793,
+        "sha256": "6900a24bce3e270a16af3883d43a9d1f8ee4d77abf9e5c146c637c9134370314",
+        "t_e": 0.30534356335407825
+      }
+    },
+    "bottle": {
+      "fa": {
+        "best_epoch": 70,
+        "checkpoint": "data/bottle/models/fa/checkpoints/best.pt",
+        "completed_epochs": 80,
+        "h_e": -1.808886684972959,
+        "sha256": "d1a84753df9be30a066d46188f6693a771b2177b53c1afee36a27c6ce204cd88",
+        "t_e": 0.3797427327594855
+      },
+      "go": {
+        "best_epoch": 72,
+        "checkpoint": "data/bottle/models/go/checkpoints/best.pt",
+        "completed_epochs": 80,
+        "h_e": -1.4410384317623357,
+        "sha256": "e7b753c388c87a169da87ca30281a5d0316f39cd3915ed77466fad6a6375922d",
+        "t_e": 0.273803136334576
+      }
+    },
+    "bunny": {
+      "fa": {
+        "best_epoch": 77,
+        "checkpoint": "data/bunny/models/fa/checkpoints/best.pt",
+        "completed_epochs": 80,
+        "h_e": -2.1277339599132534,
+        "sha256": "c7c26b05c7de5161fa2a1653ff08521302e73be0f0a8bf177552e30f271e199a",
+        "t_e": 0.3979078242363133
+      },
+      "go": {
+        "best_epoch": 76,
+        "checkpoint": "data/bunny/models/go/checkpoints/best.pt",
+        "completed_epochs": 80,
+        "h_e": -1.8056127894023755,
+        "sha256": "4bb7b15e290c6fa27c1f3c5afb5e98e651c77b385699d28c958b947d2687f9d4",
+        "t_e": 0.29597845428377717
+      }
+    },
+    "long_bench": {
+      "fa": {
+        "best_epoch": 80,
+        "checkpoint": "data/long_bench/models/fa/checkpoints/best.pt",
+        "completed_epochs": 80,
+        "h_e": -0.3609261525643841,
+        "sha256": "e91d38fec14df75a8e30c03c132938e99c4cd648778fe08b3c58d72528bb841d",
+        "t_e": 0.19741828084997848
+      },
+      "go": {
+        "best_epoch": 73,
+        "checkpoint": "data/long_bench/models/go/checkpoints/best.pt",
+        "completed_epochs": 80,
+        "h_e": -0.8013112258596701,
+        "sha256": "912e32265f1f7342ec39cf3512091763386f6fe45da7b432e359a6439bc3f10b",
+        "t_e": 0.35129162182231477
+      }
+    },
+    "mug": {
+      "fa": {
+        "best_epoch": 75,
+        "checkpoint": "data/mug/models/fa/checkpoints/best.pt",
+        "completed_epochs": 80,
+        "h_e": -1.3796693605710797,
+        "sha256": "601af16eac69bcd5fdaa9cb11996d591bbd989006b01789c40fd6d8a87c13136",
+        "t_e": 0.3458624840197266
+      },
+      "go": {
+        "best_epoch": 78,
+        "checkpoint": "data/mug/models/go/checkpoints/best.pt",
+        "completed_epochs": 80,
+        "h_e": -1.038207639915207,
+        "sha256": "b7431a0ba07e22d9ad6e40e2f5a7a7fe7b48a12eec9defc65c2bae2258817328",
+        "t_e": 0.24552067396854513
+      }
+    },
+    "pitcher": {
+      "fa": {
+        "best_epoch": 80,
+        "checkpoint": "data/pitcher/models/fa/checkpoints/best.pt",
+        "completed_epochs": 80,
+        "h_e": -1.65195307990309,
+        "sha256": "2e82973270b9f6d848c31e416d6bbbc05051b685d32135f48551a2cfde0454e8",
+        "t_e": 0.3738738890478487
+      },
+      "go": {
+        "best_epoch": 72,
+        "checkpoint": "data/pitcher/models/go/checkpoints/best.pt",
+        "completed_epochs": 80,
+        "h_e": -1.2523625241912997,
+        "sha256": "bd98bac757b9beb827047dbe5ba4b4c67574a5492011c51129da3bc2ec2c0df3",
+        "t_e": 0.2869005799170186
+      }
+    }
+  },
+  "parent_manifest_hash": "f1d362f2485f64937120d9b59d288f4c692e11b935d2537decd48e70c90f5e4c",
+  "training_protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+  "unchanged": [
+    "pose pairs",
+    "grasp IDs",
+    "optimizer seeds",
+    "CMA budgets",
+    "lambda=0.25",
+    "wall scene",
+    "graph oracle",
+    "planning limits",
+    "timing samples"
+  ],
+  "version": "new_ebm_g20_100k80_v1"
+}

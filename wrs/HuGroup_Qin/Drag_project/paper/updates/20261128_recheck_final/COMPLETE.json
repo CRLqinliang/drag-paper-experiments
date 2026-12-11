@@ -1,0 +1,30 @@
+{
+  "completed_at": "2026-11-28T18:10:09.053321+09:00",
+  "resource_recheck_jobs": 23,
+  "new_export_hashes_verified": 1767,
+  "all_resource_audits_clean": true,
+  "all_original_inputs_and_selected_geometries_preserved": true,
+  "planning_outcome_changed_trials": 0,
+  "targeted_planning_trials_rechecked": 285,
+  "original_campaign_outputs_preserved": true,
+  "table_I_unchanged": true,
+  "fig3_fig9_unchanged": true,
+  "fig6_fig7_original_dimensions_preserved": true,
+  "paper_pages": 9,
+  "visual_review_pages": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "paper_timing_and_planning_placeholders_removed": true,
+  "protocol_sha256": "3534e61c66a3eac377ba22dd9e8d117dbf8213b00524155ac99eab89f5d8a960",
+  "resource_complete_sha256": "9233d65f693a300bf43b7c78b9a348f0a900335c302f5e5d5417cd1eb9e4e710",
+  "local_verified_sha256": "43dae35f628b577d60d836ebfb2452a7c329586df753d3b03abd985cabb68c05",
+  "comparison_sha256": "4606e9c5e9a99d60a7074bd72a4dc92649535a2335962551246e1642301929ba",
+  "unresolved_manuscript_review_items": [
+    "Algorithm description versus fitted-input ordering and zero-release early return",
+    "Scope of highest refinement claim in abstract",
+    "Strength of small shortlist tie-break gain and placement of Fig7 discussion"
+  ]
+}

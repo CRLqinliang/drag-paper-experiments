@@ -1,0 +1,16 @@
+{
+  "verified_at": 1795748081.6515384,
+  "n_tasks": 30,
+  "n_settings": 25,
+  "independent_min_plus_checks": 750,
+  "direct_finite_threshold_edge_checks": 3600,
+  "unique_endpoint_pairs": 30,
+  "unique_curve_hashes": 30,
+  "baseline_all_C0": true,
+  "fixed_denominators_verified": true,
+  "admission_order_verified": true,
+  "cohort_frozen_before_grid": true,
+  "export_hashes_verified": 270,
+  "protocol_sha256": "26901e625026861bab11aadcb36b590c1f4549f364ae393d8b607ee34f4542f7",
+  "summary_sha256": "e5aa4db7b0ab470586adbe769636703339dfa6aa1c1f73462fbf2d078ca21fe7"
+}

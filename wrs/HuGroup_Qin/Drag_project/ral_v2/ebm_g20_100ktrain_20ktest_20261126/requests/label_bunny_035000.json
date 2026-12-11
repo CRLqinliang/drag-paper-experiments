@@ -1,0 +1,12 @@
+{
+  "id": "label_bunny_035000",
+  "stage": "label",
+  "object_id": "bunny",
+  "start": 35000,
+  "end": 35500,
+  "protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+  "output": "artifacts/label_bunny_035000",
+  "expected_inputs": {
+    "data/bunny/topup_poses.npz": "16602514f127ffe69082ca276d2d90be047a13b27e9a773f327847afedcc0606"
+  }
+}

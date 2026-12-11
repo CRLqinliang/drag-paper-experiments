@@ -1,0 +1,10 @@
+{
+  "completed": 343,
+  "total": 343,
+  "object_id": "pitcher",
+  "sources": {
+    "fresh_validation_graph": 98,
+    "local_untimed_graph_reconstruction": 125,
+    "original_verified_selected_graph": 120
+  }
+}

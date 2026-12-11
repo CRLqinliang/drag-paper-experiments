@@ -1,0 +1,6 @@
+{
+  "object_id": "mug",
+  "s_max": 1.3,
+  "selection_rule": "shared pre-registered compact-path budget across all objects",
+  "status": "frozen_shared_across_objects"
+}

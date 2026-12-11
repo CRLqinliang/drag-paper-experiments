@@ -1,0 +1,18 @@
+{
+  "all_exports_verified": true,
+  "completed_at": 1795685660.5726297,
+  "coordinator_note": "v3 failed set is in memory: collect with a safe later resume; do not edit status or restart concurrent workers",
+  "figure_job_result_hash": "3636172c5b3ec2055d97166e82ab11c1ec9b1235acaace507d3437e4c6b8d62f",
+  "host": "local",
+  "mask_hashes_sha256": "aec26ca9994f6b15d2b34681607018c0a60a65b24299298a92e4139a3877c282",
+  "migration_sha256": "96c6ac89fb4926914e06c79f73a3e12a7ffdc331df4be77b49e9f222aa11439d",
+  "planning_results_used_for_selection": false,
+  "replaced": 18,
+  "retained": 12,
+  "source_sha256": "08cd56895b24315dd5ecae7e21e546cdf7372be7fd8dbe0547c12792fb4c0586",
+  "splits": {
+    "e08_calibration": 8,
+    "e08_test": 22
+  },
+  "tasks": 30
+}

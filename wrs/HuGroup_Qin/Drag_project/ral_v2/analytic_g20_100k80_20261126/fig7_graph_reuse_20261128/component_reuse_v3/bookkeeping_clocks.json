@@ -1,0 +1,1717 @@
+[
+  {
+    "key": "big_box:a97f56d79060d37f:0",
+    "retention_s": 0.000727764330804348,
+    "handoff_s": 0.00020407792180776596
+  },
+  {
+    "key": "big_box:a97f56d79060d37f:1",
+    "retention_s": 0.00029289117082953453,
+    "handoff_s": 0.00018892204388976097
+  },
+  {
+    "key": "big_box:a97f56d79060d37f:2",
+    "retention_s": 0.00020062830299139023,
+    "handoff_s": 0.00019205687567591667
+  },
+  {
+    "key": "big_screwer:257bb9f9ada30da9:0",
+    "retention_s": 0.0002300851047039032,
+    "handoff_s": 0.00019182870164513588
+  },
+  {
+    "key": "big_screwer:a166adf336186116:0",
+    "retention_s": 0.00020967423915863037,
+    "handoff_s": 0.00018734391778707504
+  },
+  {
+    "key": "big_screwer:a2a86e6d330995de:0",
+    "retention_s": 0.00020584790036082268,
+    "handoff_s": 0.00019317027181386948
+  },
+  {
+    "key": "big_screwer:f6a4a5915ee1807e:0",
+    "retention_s": 0.00020499713718891144,
+    "handoff_s": 0.00018434785306453705
+  },
+  {
+    "key": "big_screwer:257bb9f9ada30da9:1",
+    "retention_s": 0.00021370872855186462,
+    "handoff_s": 0.00019223708659410477
+  },
+  {
+    "key": "big_screwer:a166adf336186116:1",
+    "retention_s": 0.0002547590993344784,
+    "handoff_s": 0.00019046012312173843
+  },
+  {
+    "key": "big_screwer:a2a86e6d330995de:1",
+    "retention_s": 0.00020678434520959854,
+    "handoff_s": 0.00018914975225925446
+  },
+  {
+    "key": "big_screwer:f6a4a5915ee1807e:1",
+    "retention_s": 0.00020934920758008957,
+    "handoff_s": 0.00018851691856980324
+  },
+  {
+    "key": "big_screwer:257bb9f9ada30da9:2",
+    "retention_s": 0.0001983288675546646,
+    "handoff_s": 0.0001827678643167019
+  },
+  {
+    "key": "big_screwer:66777e88f6a5003f:2",
+    "retention_s": 0.0001997188664972782,
+    "handoff_s": 0.00018545985221862793
+  },
+  {
+    "key": "big_screwer:a166adf336186116:2",
+    "retention_s": 0.00021374691277742386,
+    "handoff_s": 0.0001832852140069008
+  },
+  {
+    "key": "big_screwer:a2a86e6d330995de:2",
+    "retention_s": 0.0001941998489201069,
+    "handoff_s": 0.00017944024875760078
+  },
+  {
+    "key": "big_screwer:f6a4a5915ee1807e:2",
+    "retention_s": 0.00019884202629327774,
+    "handoff_s": 0.00018204422667622566
+  },
+  {
+    "key": "big_screwer:41500b466c6d6e2b:0",
+    "retention_s": 0.00020143017172813416,
+    "handoff_s": 0.00018358509987592697
+  },
+  {
+    "key": "big_screwer:7f964f95bad7e0fb:0",
+    "retention_s": 0.00019556889310479164,
+    "handoff_s": 0.0001852591522037983
+  },
+  {
+    "key": "big_screwer:eaf6a40782749a2f:0",
+    "retention_s": 0.0001961500383913517,
+    "handoff_s": 0.00017986493185162544
+  },
+  {
+    "key": "big_screwer:fcf77df8abc88ad2:0",
+    "retention_s": 0.0001950557343661785,
+    "handoff_s": 0.00019066594541072845
+  },
+  {
+    "key": "big_screwer:41500b466c6d6e2b:1",
+    "retention_s": 0.00019014813005924225,
+    "handoff_s": 0.00017809821292757988
+  },
+  {
+    "key": "big_screwer:7f964f95bad7e0fb:1",
+    "retention_s": 0.00030443770810961723,
+    "handoff_s": 0.00020149489864706993
+  },
+  {
+    "key": "big_screwer:eaf6a40782749a2f:1",
+    "retention_s": 0.00022351136431097984,
+    "handoff_s": 0.00020000990480184555
+  },
+  {
+    "key": "big_screwer:fcf77df8abc88ad2:1",
+    "retention_s": 0.00020776037126779556,
+    "handoff_s": 0.00019095931202173233
+  },
+  {
+    "key": "big_screwer:41500b466c6d6e2b:2",
+    "retention_s": 0.0002093869261443615,
+    "handoff_s": 0.00019187340512871742
+  },
+  {
+    "key": "big_screwer:7f964f95bad7e0fb:2",
+    "retention_s": 0.00021255295723676682,
+    "handoff_s": 0.0001933583989739418
+  },
+  {
+    "key": "big_screwer:eaf6a40782749a2f:2",
+    "retention_s": 0.0002047177404165268,
+    "handoff_s": 0.0001874128356575966
+  },
+  {
+    "key": "big_screwer:fcf77df8abc88ad2:2",
+    "retention_s": 0.00020315730944275856,
+    "handoff_s": 0.00019031809642910957
+  },
+  {
+    "key": "big_screwer:4bd1d80e010546a0:0",
+    "retention_s": 0.00020590424537658691,
+    "handoff_s": 0.0001874729059636593
+  },
+  {
+    "key": "big_screwer:5de0ea1ec13ab793:0",
+    "retention_s": 0.00020299479365348816,
+    "handoff_s": 0.0001868363469839096
+  },
+  {
+    "key": "big_screwer:87d52e2c70c11d77:0",
+    "retention_s": 0.00020216405391693115,
+    "handoff_s": 0.00018605776131153107
+  },
+  {
+    "key": "big_screwer:c29260fbf81f01fa:0",
+    "retention_s": 0.0002098088152706623,
+    "handoff_s": 0.00019441219046711922
+  },
+  {
+    "key": "big_screwer:4bd1d80e010546a0:1",
+    "retention_s": 0.00020668376237154007,
+    "handoff_s": 0.0001930687576532364
+  },
+  {
+    "key": "big_screwer:5de0ea1ec13ab793:1",
+    "retention_s": 0.00019753025844693184,
+    "handoff_s": 0.00018224632367491722
+  },
+  {
+    "key": "big_screwer:87d52e2c70c11d77:1",
+    "retention_s": 0.00020813802257180214,
+    "handoff_s": 0.00019005639478564262
+  },
+  {
+    "key": "big_screwer:c29260fbf81f01fa:1",
+    "retention_s": 0.00020965002477169037,
+    "handoff_s": 0.0001961328089237213
+  },
+  {
+    "key": "big_screwer:4bd1d80e010546a0:2",
+    "retention_s": 0.00020658085122704506,
+    "handoff_s": 0.0001855907030403614
+  },
+  {
+    "key": "big_screwer:5de0ea1ec13ab793:2",
+    "retention_s": 0.00020593637600541115,
+    "handoff_s": 0.00018586404621601105
+  },
+  {
+    "key": "big_screwer:87d52e2c70c11d77:2",
+    "retention_s": 0.00019718101248145103,
+    "handoff_s": 0.00018499698489904404
+  },
+  {
+    "key": "big_screwer:c29260fbf81f01fa:2",
+    "retention_s": 0.00020041363313794136,
+    "handoff_s": 0.00018469803035259247
+  },
+  {
+    "key": "big_screwer:6396669035667cdd:0",
+    "retention_s": 0.00020548934116959572,
+    "handoff_s": 0.00018626684322953224
+  },
+  {
+    "key": "big_screwer:d178186d707c851f:0",
+    "retention_s": 0.00030646007508039474,
+    "handoff_s": 0.00020086998119950294
+  },
+  {
+    "key": "big_screwer:d3db3edb0d55ac23:0",
+    "retention_s": 0.0002103610895574093,
+    "handoff_s": 0.00019937194883823395
+  },
+  {
+    "key": "big_screwer:e20448b1eaf25177:0",
+    "retention_s": 0.00020539993420243263,
+    "handoff_s": 0.00019154231995344162
+  },
+  {
+    "key": "big_screwer:f9d557fd8b433d71:0",
+    "retention_s": 0.00020789587870240211,
+    "handoff_s": 0.00019148783758282661
+  },
+  {
+    "key": "big_screwer:6396669035667cdd:1",
+    "retention_s": 0.00022162171080708504,
+    "handoff_s": 0.0001999097876250744
+  },
+  {
+    "key": "big_screwer:d178186d707c851f:1",
+    "retention_s": 0.00019929511472582817,
+    "handoff_s": 0.00018536904826760292
+  },
+  {
+    "key": "big_screwer:d3db3edb0d55ac23:1",
+    "retention_s": 0.00020389724522829056,
+    "handoff_s": 0.00018306728452444077
+  },
+  {
+    "key": "big_screwer:e20448b1eaf25177:1",
+    "retention_s": 0.00020600203424692154,
+    "handoff_s": 0.00019462034106254578
+  },
+  {
+    "key": "big_screwer:f9d557fd8b433d71:1",
+    "retention_s": 0.0001979609951376915,
+    "handoff_s": 0.00018245680257678032
+  },
+  {
+    "key": "big_screwer:6396669035667cdd:2",
+    "retention_s": 0.0002031358890235424,
+    "handoff_s": 0.000186168123036623
+  },
+  {
+    "key": "big_screwer:d178186d707c851f:2",
+    "retention_s": 0.00020533287897706032,
+    "handoff_s": 0.00020276103168725967
+  },
+  {
+    "key": "big_screwer:d3db3edb0d55ac23:2",
+    "retention_s": 0.00019941898062825203,
+    "handoff_s": 0.00018345797434449196
+  },
+  {
+    "key": "big_screwer:e20448b1eaf25177:2",
+    "retention_s": 0.00021705729886889458,
+    "handoff_s": 0.0001932620070874691
+  },
+  {
+    "key": "big_screwer:f9d557fd8b433d71:2",
+    "retention_s": 0.00019938591867685318,
+    "handoff_s": 0.00019026314839720726
+  },
+  {
+    "key": "big_screwer:090a019f4a401f2b:0",
+    "retention_s": 0.00020052818581461906,
+    "handoff_s": 0.00018559396266937256
+  },
+  {
+    "key": "big_screwer:45b9b17ce9d50d99:0",
+    "retention_s": 0.00019593164324760437,
+    "handoff_s": 0.00018221279606223106
+  },
+  {
+    "key": "big_screwer:8869e6ae559783c7:0",
+    "retention_s": 0.000201330054551363,
+    "handoff_s": 0.00019009597599506378
+  },
+  {
+    "key": "big_screwer:92efe07b6d0f6e84:0",
+    "retention_s": 0.0001973710022866726,
+    "handoff_s": 0.00018341001123189926
+  },
+  {
+    "key": "big_screwer:090a019f4a401f2b:1",
+    "retention_s": 0.00019678287208080292,
+    "handoff_s": 0.00018180068582296371
+  },
+  {
+    "key": "big_screwer:45b9b17ce9d50d99:1",
+    "retention_s": 0.00020218314602971077,
+    "handoff_s": 0.00018902728334069252
+  },
+  {
+    "key": "big_screwer:8869e6ae559783c7:1",
+    "retention_s": 0.000300530344247818,
+    "handoff_s": 0.000206660944968462
+  },
+  {
+    "key": "big_screwer:92efe07b6d0f6e84:1",
+    "retention_s": 0.00021346891298890114,
+    "handoff_s": 0.00019423197954893112
+  },
+  {
+    "key": "big_screwer:090a019f4a401f2b:2",
+    "retention_s": 0.00021413806825876236,
+    "handoff_s": 0.00018778210505843163
+  },
+  {
+    "key": "big_screwer:45b9b17ce9d50d99:2",
+    "retention_s": 0.00020879041403532028,
+    "handoff_s": 0.00019344966858625412
+  },
+  {
+    "key": "big_screwer:8869e6ae559783c7:2",
+    "retention_s": 0.0002116677351295948,
+    "handoff_s": 0.00019560614600777626
+  },
+  {
+    "key": "big_screwer:92efe07b6d0f6e84:2",
+    "retention_s": 0.0002130088396370411,
+    "handoff_s": 0.00018675299361348152
+  },
+  {
+    "key": "big_screwer:4ed411a0088798ea:0",
+    "retention_s": 0.00021232198923826218,
+    "handoff_s": 0.00019083498045802116
+  },
+  {
+    "key": "big_screwer:942aa31a27738693:0",
+    "retention_s": 0.00020078103989362717,
+    "handoff_s": 0.00018599489703774452
+  },
+  {
+    "key": "big_screwer:a09a43b0d7208087:0",
+    "retention_s": 0.00020719878375530243,
+    "handoff_s": 0.00019224779680371284
+  },
+  {
+    "key": "big_screwer:f83e91cc08d91865:0",
+    "retention_s": 0.0002010059542953968,
+    "handoff_s": 0.00018869666382670403
+  },
+  {
+    "key": "big_screwer:4ed411a0088798ea:1",
+    "retention_s": 0.0002001333050429821,
+    "handoff_s": 0.00018432596698403358
+  },
+  {
+    "key": "big_screwer:942aa31a27738693:1",
+    "retention_s": 0.00020095426589250565,
+    "handoff_s": 0.0001838449388742447
+  },
+  {
+    "key": "big_screwer:a09a43b0d7208087:1",
+    "retention_s": 0.0001965649425983429,
+    "handoff_s": 0.00019256304949522018
+  },
+  {
+    "key": "big_screwer:f83e91cc08d91865:1",
+    "retention_s": 0.00020493287593126297,
+    "handoff_s": 0.00018494902178645134
+  },
+  {
+    "key": "big_screwer:4ed411a0088798ea:2",
+    "retention_s": 0.00020609796047210693,
+    "handoff_s": 0.00018868222832679749
+  },
+  {
+    "key": "big_screwer:942aa31a27738693:2",
+    "retention_s": 0.00019578589126467705,
+    "handoff_s": 0.00019656680524349213
+  },
+  {
+    "key": "big_screwer:a09a43b0d7208087:2",
+    "retention_s": 0.00019832979887723923,
+    "handoff_s": 0.00018455320969223976
+  },
+  {
+    "key": "big_screwer:f83e91cc08d91865:2",
+    "retention_s": 0.0002012648619711399,
+    "handoff_s": 0.00018280837684869766
+  },
+  {
+    "key": "big_screwer:a31ff3ffc386c3b5:0",
+    "retention_s": 0.00020050816237926483,
+    "handoff_s": 0.00019129598513245583
+  },
+  {
+    "key": "big_screwer:e7af11e747ac8456:0",
+    "retention_s": 0.0002102600410580635,
+    "handoff_s": 0.000186271034181118
+  },
+  {
+    "key": "big_screwer:a31ff3ffc386c3b5:1",
+    "retention_s": 0.0002978355623781681,
+    "handoff_s": 0.00019794516265392303
+  },
+  {
+    "key": "big_screwer:a31ff3ffc386c3b5:2",
+    "retention_s": 0.0002159387804567814,
+    "handoff_s": 0.000193730928003788
+  },
+  {
+    "key": "big_screwer:154a452a126e65d4:0",
+    "retention_s": 0.0002107461914420128,
+    "handoff_s": 0.00019833305850625038
+  },
+  {
+    "key": "big_screwer:9f5bb482bcd5cc78:0",
+    "retention_s": 0.0002038092352449894,
+    "handoff_s": 0.0001880638301372528
+  },
+  {
+    "key": "big_screwer:d04a046ec52149f9:0",
+    "retention_s": 0.00020407186821103096,
+    "handoff_s": 0.00019291695207357407
+  },
+  {
+    "key": "big_screwer:db4117c7ce19a4e7:0",
+    "retention_s": 0.00020584417507052422,
+    "handoff_s": 0.00019461801275610924
+  },
+  {
+    "key": "big_screwer:154a452a126e65d4:1",
+    "retention_s": 0.00019924389198422432,
+    "handoff_s": 0.0001849168911576271
+  },
+  {
+    "key": "big_screwer:db4117c7ce19a4e7:1",
+    "retention_s": 0.00019995076581835747,
+    "handoff_s": 0.00018624914810061455
+  },
+  {
+    "key": "big_screwer:fd610b89c224c4f0:1",
+    "retention_s": 0.00020528258755803108,
+    "handoff_s": 0.00020400900393724442
+  },
+  {
+    "key": "big_screwer:154a452a126e65d4:2",
+    "retention_s": 0.0002055959776043892,
+    "handoff_s": 0.0001858430914580822
+  },
+  {
+    "key": "big_screwer:9f5bb482bcd5cc78:2",
+    "retention_s": 0.0001976420171558857,
+    "handoff_s": 0.00019002705812454224
+  },
+  {
+    "key": "big_screwer:4cfc9b49082c6750:0",
+    "retention_s": 0.00020448677241802216,
+    "handoff_s": 0.00019507389515638351
+  },
+  {
+    "key": "big_screwer:6ebba01b0c955ef7:0",
+    "retention_s": 0.0002005249261856079,
+    "handoff_s": 0.00018609920516610146
+  },
+  {
+    "key": "big_screwer:94cbdc2603e62ba7:0",
+    "retention_s": 0.0002002539113163948,
+    "handoff_s": 0.00018495088443160057
+  },
+  {
+    "key": "big_screwer:cb432d6c9c69ed43:0",
+    "retention_s": 0.00021523283794522285,
+    "handoff_s": 0.00018952181562781334
+  },
+  {
+    "key": "big_screwer:4cfc9b49082c6750:1",
+    "retention_s": 0.00019838707521557808,
+    "handoff_s": 0.00018409080803394318
+  },
+  {
+    "key": "big_screwer:6ebba01b0c955ef7:1",
+    "retention_s": 0.00020057521760463715,
+    "handoff_s": 0.00018345098942518234
+  },
+  {
+    "key": "big_screwer:94cbdc2603e62ba7:1",
+    "retention_s": 0.00020216591656208038,
+    "handoff_s": 0.00018609920516610146
+  },
+  {
+    "key": "big_screwer:4cfc9b49082c6750:2",
+    "retention_s": 0.00019376864656805992,
+    "handoff_s": 0.00018149800598621368
+  },
+  {
+    "key": "big_screwer:6ebba01b0c955ef7:2",
+    "retention_s": 0.00020057382062077522,
+    "handoff_s": 0.00018773600459098816
+  },
+  {
+    "key": "big_screwer:1ad2d161f383099d:0",
+    "retention_s": 0.0002871919423341751,
+    "handoff_s": 0.00019889231771230698
+  },
+  {
+    "key": "big_screwer:68a9d5b3f93b8dfa:0",
+    "retention_s": 0.0002080150879919529,
+    "handoff_s": 0.00018850481137633324
+  },
+  {
+    "key": "big_screwer:a2eaba2742a94b93:0",
+    "retention_s": 0.00020711030811071396,
+    "handoff_s": 0.00018412480130791664
+  },
+  {
+    "key": "big_screwer:1ad2d161f383099d:1",
+    "retention_s": 0.00019990187138319016,
+    "handoff_s": 0.00019120285287499428
+  },
+  {
+    "key": "big_screwer:68a9d5b3f93b8dfa:1",
+    "retention_s": 0.00019692722707986832,
+    "handoff_s": 0.00018660863861441612
+  },
+  {
+    "key": "big_screwer:a2eaba2742a94b93:1",
+    "retention_s": 0.00020669680088758469,
+    "handoff_s": 0.0001810472458600998
+  },
+  {
+    "key": "big_screwer:1ad2d161f383099d:2",
+    "retention_s": 0.00019890815019607544,
+    "handoff_s": 0.0001951390877366066
+  },
+  {
+    "key": "big_screwer:68a9d5b3f93b8dfa:2",
+    "retention_s": 0.00019682012498378754,
+    "handoff_s": 0.00018808618187904358
+  },
+  {
+    "key": "big_screwer:a2eaba2742a94b93:2",
+    "retention_s": 0.00019807694479823112,
+    "handoff_s": 0.00017900485545396805
+  },
+  {
+    "key": "big_screwer:12eae172446a6822:0",
+    "retention_s": 0.0002046450972557068,
+    "handoff_s": 0.00019356096163392067
+  },
+  {
+    "key": "big_screwer:65b318a6481e000c:0",
+    "retention_s": 0.00019990885630249977,
+    "handoff_s": 0.00018266215920448303
+  },
+  {
+    "key": "big_screwer:12eae172446a6822:1",
+    "retention_s": 0.0002020220272243023,
+    "handoff_s": 0.0001827692613005638
+  },
+  {
+    "key": "big_screwer:12eae172446a6822:2",
+    "retention_s": 0.00019994797185063362,
+    "handoff_s": 0.0001958371140062809
+  },
+  {
+    "key": "big_screwer:4bc9a10e29cbe190:2",
+    "retention_s": 0.0001940503716468811,
+    "handoff_s": 0.00017994316294789314
+  },
+  {
+    "key": "big_screwer:65b318a6481e000c:2",
+    "retention_s": 0.00020746327936649323,
+    "handoff_s": 0.0001827450469136238
+  },
+  {
+    "key": "big_screwer:13c57473bac9eda1:0",
+    "retention_s": 0.00019819196313619614,
+    "handoff_s": 0.00019232183694839478
+  },
+  {
+    "key": "big_screwer:a5c76dd8cb2d0d94:0",
+    "retention_s": 0.00019438797608017921,
+    "handoff_s": 0.00017928471788764
+  },
+  {
+    "key": "big_screwer:ae9fce8df25a5107:0",
+    "retention_s": 0.00023975595831871033,
+    "handoff_s": 0.000192347913980484
+  },
+  {
+    "key": "big_screwer:eb81b77ed2e018ed:0",
+    "retention_s": 0.0002156207337975502,
+    "handoff_s": 0.00019656214863061905
+  },
+  {
+    "key": "big_screwer:13c57473bac9eda1:1",
+    "retention_s": 0.0002076001837849617,
+    "handoff_s": 0.00018500164151191711
+  },
+  {
+    "key": "big_screwer:a5c76dd8cb2d0d94:1",
+    "retention_s": 0.00028023216873407364,
+    "handoff_s": 0.00019589299336075783
+  },
+  {
+    "key": "big_screwer:ae9fce8df25a5107:1",
+    "retention_s": 0.00022099213674664497,
+    "handoff_s": 0.00019190413877367973
+  },
+  {
+    "key": "big_screwer:ceb225f2276edab9:1",
+    "retention_s": 0.00020700832828879356,
+    "handoff_s": 0.00019296910613775253
+  },
+  {
+    "key": "big_screwer:eb81b77ed2e018ed:1",
+    "retention_s": 0.0002014031633734703,
+    "handoff_s": 0.00018625613301992416
+  },
+  {
+    "key": "big_screwer:13c57473bac9eda1:2",
+    "retention_s": 0.0002082441933453083,
+    "handoff_s": 0.00018500583246350288
+  },
+  {
+    "key": "big_screwer:a5c76dd8cb2d0d94:2",
+    "retention_s": 0.00019989535212516785,
+    "handoff_s": 0.00018687639385461807
+  },
+  {
+    "key": "big_screwer:ae9fce8df25a5107:2",
+    "retention_s": 0.00019741198047995567,
+    "handoff_s": 0.00018477626144886017
+  },
+  {
+    "key": "big_screwer:ceb225f2276edab9:2",
+    "retention_s": 0.00020982464775443077,
+    "handoff_s": 0.00018339185044169426
+  },
+  {
+    "key": "big_screwer:eb81b77ed2e018ed:2",
+    "retention_s": 0.00019842106848955154,
+    "handoff_s": 0.00018810993060469627
+  },
+  {
+    "key": "bottle:0e70b9851be1069f:0",
+    "retention_s": 0.00020613009110093117,
+    "handoff_s": 0.0001798621378839016
+  },
+  {
+    "key": "bottle:0f31cf296ee034b0:0",
+    "retention_s": 0.0002074497751891613,
+    "handoff_s": 0.0001786351203918457
+  },
+  {
+    "key": "bottle:36e35bb9c0a80a6a:0",
+    "retention_s": 0.00019319308921694756,
+    "handoff_s": 0.00017773406580090523
+  },
+  {
+    "key": "bottle:d165411f69675317:0",
+    "retention_s": 0.00019367411732673645,
+    "handoff_s": 0.00017736619338393211
+  },
+  {
+    "key": "bottle:0e70b9851be1069f:1",
+    "retention_s": 0.000204556155949831,
+    "handoff_s": 0.00018540490418672562
+  },
+  {
+    "key": "bottle:0f31cf296ee034b0:1",
+    "retention_s": 0.00019209599122405052,
+    "handoff_s": 0.00017854105681180954
+  },
+  {
+    "key": "bottle:36e35bb9c0a80a6a:1",
+    "retention_s": 0.00019868230447173119,
+    "handoff_s": 0.0001782379113137722
+  },
+  {
+    "key": "bottle:d165411f69675317:1",
+    "retention_s": 0.0001994897611439228,
+    "handoff_s": 0.00017860205844044685
+  },
+  {
+    "key": "bottle:0e70b9851be1069f:2",
+    "retention_s": 0.0003024688921868801,
+    "handoff_s": 0.00018258020281791687
+  },
+  {
+    "key": "bottle:0f31cf296ee034b0:2",
+    "retention_s": 0.00020048907026648521,
+    "handoff_s": 0.00018933787941932678
+  },
+  {
+    "key": "bottle:36e35bb9c0a80a6a:2",
+    "retention_s": 0.00020526722073554993,
+    "handoff_s": 0.00017680181190371513
+  },
+  {
+    "key": "bottle:d165411f69675317:2",
+    "retention_s": 0.0003049401566386223,
+    "handoff_s": 0.00020224368199706078
+  },
+  {
+    "key": "bottle:25489184b19bc7e0:0",
+    "retention_s": 0.00021305587142705917,
+    "handoff_s": 0.0001954822801053524
+  },
+  {
+    "key": "bottle:6b2e3e6fc292b312:0",
+    "retention_s": 0.0002101389691233635,
+    "handoff_s": 0.00019256910309195518
+  },
+  {
+    "key": "bottle:8ee7cde0998d706b:0",
+    "retention_s": 0.0002033710479736328,
+    "handoff_s": 0.00017788633704185486
+  },
+  {
+    "key": "bottle:96eac7faea968ab9:0",
+    "retention_s": 0.0001921132206916809,
+    "handoff_s": 0.00018065515905618668
+  },
+  {
+    "key": "bottle:25489184b19bc7e0:1",
+    "retention_s": 0.0001944359391927719,
+    "handoff_s": 0.00017894525080919266
+  },
+  {
+    "key": "bottle:6b2e3e6fc292b312:1",
+    "retention_s": 0.00020057708024978638,
+    "handoff_s": 0.0001771058887243271
+  },
+  {
+    "key": "bottle:8ee7cde0998d706b:1",
+    "retention_s": 0.00019406108185648918,
+    "handoff_s": 0.0001783343032002449
+  },
+  {
+    "key": "bottle:96eac7faea968ab9:1",
+    "retention_s": 0.0001909150741994381,
+    "handoff_s": 0.0001768721267580986
+  },
+  {
+    "key": "bottle:25489184b19bc7e0:2",
+    "retention_s": 0.00020023202523589134,
+    "handoff_s": 0.00017693964764475822
+  },
+  {
+    "key": "bottle:6b2e3e6fc292b312:2",
+    "retention_s": 0.0001927921548485756,
+    "handoff_s": 0.0001783529296517372
+  },
+  {
+    "key": "bottle:8ee7cde0998d706b:2",
+    "retention_s": 0.00019663525745272636,
+    "handoff_s": 0.00017642928287386894
+  },
+  {
+    "key": "bottle:96eac7faea968ab9:2",
+    "retention_s": 0.00019557122141122818,
+    "handoff_s": 0.0001805671490728855
+  },
+  {
+    "key": "bottle:5af0eb4d32f177c2:0",
+    "retention_s": 0.00018970388919115067,
+    "handoff_s": 0.00017656013369560242
+  },
+  {
+    "key": "bottle:d4865fb4f02d726d:0",
+    "retention_s": 0.00018824590370059013,
+    "handoff_s": 0.00018171221017837524
+  },
+  {
+    "key": "bottle:5af0eb4d32f177c2:1",
+    "retention_s": 0.00018823985010385513,
+    "handoff_s": 0.00019277911633253098
+  },
+  {
+    "key": "bottle:d4865fb4f02d726d:1",
+    "retention_s": 0.00018537510186433792,
+    "handoff_s": 0.000171612948179245
+  },
+  {
+    "key": "bottle:5af0eb4d32f177c2:2",
+    "retention_s": 0.00019614119082689285,
+    "handoff_s": 0.00017529213801026344
+  },
+  {
+    "key": "bottle:d4865fb4f02d726d:2",
+    "retention_s": 0.0001899232156574726,
+    "handoff_s": 0.00017889775335788727
+  },
+  {
+    "key": "bottle:4dc2efabea06cdb5:0",
+    "retention_s": 0.00018681073561310768,
+    "handoff_s": 0.00017153890803456306
+  },
+  {
+    "key": "bottle:55846eafb162bea0:0",
+    "retention_s": 0.0002721981145441532,
+    "handoff_s": 0.00021479791030287743
+  },
+  {
+    "key": "bottle:bad2d2af193fe343:0",
+    "retention_s": 0.0002744551748037338,
+    "handoff_s": 0.00020916014909744263
+  },
+  {
+    "key": "bottle:cfeb08ada841a2ba:0",
+    "retention_s": 0.0002149050123989582,
+    "handoff_s": 0.00018478604033589363
+  },
+  {
+    "key": "bottle:4dc2efabea06cdb5:1",
+    "retention_s": 0.0001984299160540104,
+    "handoff_s": 0.00018378021195530891
+  },
+  {
+    "key": "bottle:bad2d2af193fe343:1",
+    "retention_s": 0.00019505899399518967,
+    "handoff_s": 0.00018008379265666008
+  },
+  {
+    "key": "bottle:cfeb08ada841a2ba:1",
+    "retention_s": 0.0002005491405725479,
+    "handoff_s": 0.00017868075519800186
+  },
+  {
+    "key": "bottle:4dc2efabea06cdb5:2",
+    "retention_s": 0.00018943613395094872,
+    "handoff_s": 0.0001756320707499981
+  },
+  {
+    "key": "bottle:bad2d2af193fe343:2",
+    "retention_s": 0.00019294116646051407,
+    "handoff_s": 0.0001795371063053608
+  },
+  {
+    "key": "bottle:cfeb08ada841a2ba:2",
+    "retention_s": 0.00019761500880122185,
+    "handoff_s": 0.00017929216846823692
+  },
+  {
+    "key": "bottle:8355a87df8ea014d:0",
+    "retention_s": 0.00018683681264519691,
+    "handoff_s": 0.00017244508489966393
+  },
+  {
+    "key": "bottle:a1da136d72301e65:0",
+    "retention_s": 0.00019177468493580818,
+    "handoff_s": 0.00017577596008777618
+  },
+  {
+    "key": "bottle:dcd75938b295ad43:0",
+    "retention_s": 0.00019760290160775185,
+    "handoff_s": 0.00018543703481554985
+  },
+  {
+    "key": "bottle:8355a87df8ea014d:1",
+    "retention_s": 0.00019360287114977837,
+    "handoff_s": 0.00017827190458774567
+  },
+  {
+    "key": "bottle:a1da136d72301e65:1",
+    "retention_s": 0.0001885620877146721,
+    "handoff_s": 0.0001736776903271675
+  },
+  {
+    "key": "bottle:dcd75938b295ad43:1",
+    "retention_s": 0.0001874552108347416,
+    "handoff_s": 0.00018937606364488602
+  },
+  {
+    "key": "bottle:8355a87df8ea014d:2",
+    "retention_s": 0.0001942240633070469,
+    "handoff_s": 0.00017878413200378418
+  },
+  {
+    "key": "bottle:a1da136d72301e65:2",
+    "retention_s": 0.00020400993525981903,
+    "handoff_s": 0.00017405301332473755
+  },
+  {
+    "key": "bottle:dcd75938b295ad43:2",
+    "retention_s": 0.00018942588940262794,
+    "handoff_s": 0.00017850100994110107
+  },
+  {
+    "key": "bottle:714c13f9da09b651:1",
+    "retention_s": 0.00019204895943403244,
+    "handoff_s": 0.0001736590638756752
+  },
+  {
+    "key": "bottle:69413b049f342473:2",
+    "retention_s": 0.00019783899188041687,
+    "handoff_s": 0.00017537595704197884
+  },
+  {
+    "key": "bottle:714c13f9da09b651:2",
+    "retention_s": 0.0002978839911520481,
+    "handoff_s": 0.0001940978690981865
+  },
+  {
+    "key": "bottle:8586aec14d14d90c:0",
+    "retention_s": 0.00020351214334368706,
+    "handoff_s": 0.0001925467513501644
+  },
+  {
+    "key": "bottle:bf652420aebe0ed1:0",
+    "retention_s": 0.00020419806241989136,
+    "handoff_s": 0.00019171275198459625
+  },
+  {
+    "key": "bottle:8586aec14d14d90c:1",
+    "retention_s": 0.00019928999245166779,
+    "handoff_s": 0.0001822509802877903
+  },
+  {
+    "key": "bottle:bf652420aebe0ed1:1",
+    "retention_s": 0.00020118802785873413,
+    "handoff_s": 0.0001856018789112568
+  },
+  {
+    "key": "bottle:8586aec14d14d90c:2",
+    "retention_s": 0.00021061627194285393,
+    "handoff_s": 0.00019570672884583473
+  },
+  {
+    "key": "bottle:bf652420aebe0ed1:2",
+    "retention_s": 0.00020462321117520332,
+    "handoff_s": 0.00018897000700235367
+  },
+  {
+    "key": "bottle:88d2e6567c68632f:0",
+    "retention_s": 0.0002030758187174797,
+    "handoff_s": 0.0001818900927901268
+  },
+  {
+    "key": "bottle:e0294c45fd255fd7:0",
+    "retention_s": 0.0002017281949520111,
+    "handoff_s": 0.00019506877288222313
+  },
+  {
+    "key": "bottle:24a053969951068a:1",
+    "retention_s": 0.0001941281370818615,
+    "handoff_s": 0.00017919810488820076
+  },
+  {
+    "key": "bottle:88d2e6567c68632f:1",
+    "retention_s": 0.00020150840282440186,
+    "handoff_s": 0.0001791953109204769
+  },
+  {
+    "key": "bottle:e0294c45fd255fd7:1",
+    "retention_s": 0.00019479775801301003,
+    "handoff_s": 0.00019181473180651665
+  },
+  {
+    "key": "bottle:e0294c45fd255fd7:2",
+    "retention_s": 0.0001959088258445263,
+    "handoff_s": 0.0001795077696442604
+  },
+  {
+    "key": "bottle:1d6f5d7800199b05:0",
+    "retention_s": 0.0001987079158425331,
+    "handoff_s": 0.000179218128323555
+  },
+  {
+    "key": "bottle:63f646f6a1d1174c:0",
+    "retention_s": 0.0002025580033659935,
+    "handoff_s": 0.00018431106582283974
+  },
+  {
+    "key": "bottle:1d6f5d7800199b05:1",
+    "retention_s": 0.00019219331443309784,
+    "handoff_s": 0.0001833220012485981
+  },
+  {
+    "key": "bottle:483bc603f798ddf8:1",
+    "retention_s": 0.00019663013517856598,
+    "handoff_s": 0.00018417323008179665
+  },
+  {
+    "key": "bottle:63f646f6a1d1174c:1",
+    "retention_s": 0.00019183196127414703,
+    "handoff_s": 0.00018580304458737373
+  },
+  {
+    "key": "bottle:1d6f5d7800199b05:2",
+    "retention_s": 0.0001958073116838932,
+    "handoff_s": 0.00018206099048256874
+  },
+  {
+    "key": "bottle:332c3a3dbaaf21b8:2",
+    "retention_s": 0.00019610300660133362,
+    "handoff_s": 0.00018110405653715134
+  },
+  {
+    "key": "bottle:483bc603f798ddf8:2",
+    "retention_s": 0.0002911561168730259,
+    "handoff_s": 0.00019527971744537354
+  },
+  {
+    "key": "bottle:63f646f6a1d1174c:2",
+    "retention_s": 0.00020397687330842018,
+    "handoff_s": 0.00018623704090714455
+  },
+  {
+    "key": "bottle:0f993b3c3d661a06:0",
+    "retention_s": 0.0002072928473353386,
+    "handoff_s": 0.0001852652058005333
+  },
+  {
+    "key": "bottle:b4e973a69c9d20ff:0",
+    "retention_s": 0.00019562756642699242,
+    "handoff_s": 0.00018126936629414558
+  },
+  {
+    "key": "bottle:0f993b3c3d661a06:1",
+    "retention_s": 0.00019542593508958817,
+    "handoff_s": 0.00018235808238387108
+  },
+  {
+    "key": "bottle:d16a5c3f4880b4af:1",
+    "retention_s": 0.00019965460523962975,
+    "handoff_s": 0.0001845010556280613
+  },
+  {
+    "key": "bottle:0f993b3c3d661a06:2",
+    "retention_s": 0.00019525690004229546,
+    "handoff_s": 0.00019064871594309807
+  },
+  {
+    "key": "bottle:b4e973a69c9d20ff:2",
+    "retention_s": 0.0001947544515132904,
+    "handoff_s": 0.0001797601580619812
+  },
+  {
+    "key": "bottle:d16a5c3f4880b4af:2",
+    "retention_s": 0.00020204298198223114,
+    "handoff_s": 0.00018249312415719032
+  },
+  {
+    "key": "bottle:642aec4a4e5f6ea9:0",
+    "retention_s": 0.0001947958953678608,
+    "handoff_s": 0.00017982767894864082
+  },
+  {
+    "key": "bottle:ad787ec65a8f203b:0",
+    "retention_s": 0.000196739099919796,
+    "handoff_s": 0.0001772879622876644
+  },
+  {
+    "key": "bottle:f077504253fe1d03:0",
+    "retention_s": 0.00025574304163455963,
+    "handoff_s": 0.0002255239523947239
+  },
+  {
+    "key": "bottle:642aec4a4e5f6ea9:1",
+    "retention_s": 0.0002058553509414196,
+    "handoff_s": 0.00019226595759391785
+  },
+  {
+    "key": "bottle:ad787ec65a8f203b:1",
+    "retention_s": 0.00019788695499300957,
+    "handoff_s": 0.00018017319962382317
+  },
+  {
+    "key": "bottle:ad787ec65a8f203b:2",
+    "retention_s": 0.00020240899175405502,
+    "handoff_s": 0.00017921021208167076
+  },
+  {
+    "key": "bottle:82253c2096952b11:0",
+    "retention_s": 0.0002016732469201088,
+    "handoff_s": 0.00019177980720996857
+  },
+  {
+    "key": "bottle:82253c2096952b11:1",
+    "retention_s": 0.00019491510465741158,
+    "handoff_s": 0.0001796283759176731
+  },
+  {
+    "key": "bottle:0096ae2fba71b63d:2",
+    "retention_s": 0.00020236708223819733,
+    "handoff_s": 0.00018241768702864647
+  },
+  {
+    "key": "bottle:0384ede721c205bd:2",
+    "retention_s": 0.00019387993961572647,
+    "handoff_s": 0.00018357299268245697
+  },
+  {
+    "key": "bottle:82253c2096952b11:2",
+    "retention_s": 0.0001918543130159378,
+    "handoff_s": 0.00017830217257142067
+  },
+  {
+    "key": "bottle:f0a1fb0ed7df06f9:2",
+    "retention_s": 0.0002803509123623371,
+    "handoff_s": 0.00019844481721520424
+  },
+  {
+    "key": "bunny:545509db20b10165:0",
+    "retention_s": 0.00023461505770683289,
+    "handoff_s": 0.0001986478455364704
+  },
+  {
+    "key": "bunny:9a864230e059e891:0",
+    "retention_s": 0.00021320488303899765,
+    "handoff_s": 0.00019635306671261787
+  },
+  {
+    "key": "bunny:ac8d5faaddd5f357:0",
+    "retention_s": 0.00023097218945622444,
+    "handoff_s": 0.00019513675943017006
+  },
+  {
+    "key": "bunny:545509db20b10165:1",
+    "retention_s": 0.00021106097847223282,
+    "handoff_s": 0.00019790604710578918
+  },
+  {
+    "key": "bunny:9a864230e059e891:1",
+    "retention_s": 0.00021055014804005623,
+    "handoff_s": 0.00019359495490789413
+  },
+  {
+    "key": "bunny:ac8d5faaddd5f357:1",
+    "retention_s": 0.0002133939415216446,
+    "handoff_s": 0.0001909569837152958
+  },
+  {
+    "key": "bunny:545509db20b10165:2",
+    "retention_s": 0.00020619994029402733,
+    "handoff_s": 0.00021242070943117142
+  },
+  {
+    "key": "bunny:9a864230e059e891:2",
+    "retention_s": 0.00020576128736138344,
+    "handoff_s": 0.0001910589635372162
+  },
+  {
+    "key": "bunny:2e4ef021cc664781:0",
+    "retention_s": 0.00020970823243260384,
+    "handoff_s": 0.00019147805869579315
+  },
+  {
+    "key": "bunny:c10bdf54a1484176:0",
+    "retention_s": 0.00020848680287599564,
+    "handoff_s": 0.0002015228383243084
+  },
+  {
+    "key": "bunny:2e4ef021cc664781:1",
+    "retention_s": 0.0002017519436776638,
+    "handoff_s": 0.0001881229691207409
+  },
+  {
+    "key": "bunny:c10bdf54a1484176:1",
+    "retention_s": 0.00020781578496098518,
+    "handoff_s": 0.00019320612773299217
+  },
+  {
+    "key": "bunny:0766438a91b9cb96:2",
+    "retention_s": 0.00020247604697942734,
+    "handoff_s": 0.00019796006381511688
+  },
+  {
+    "key": "bunny:c10bdf54a1484176:2",
+    "retention_s": 0.00020052678883075714,
+    "handoff_s": 0.0001870337873697281
+  },
+  {
+    "key": "bunny:19d0f72f11cf7e85:0",
+    "retention_s": 0.00020411284640431404,
+    "handoff_s": 0.00018752925097942352
+  },
+  {
+    "key": "bunny:327beaaee2786cfe:0",
+    "retention_s": 0.00020478293299674988,
+    "handoff_s": 0.00019662315025925636
+  },
+  {
+    "key": "bunny:84909f389f706e72:0",
+    "retention_s": 0.0002010590396821499,
+    "handoff_s": 0.00018934626132249832
+  },
+  {
+    "key": "bunny:19d0f72f11cf7e85:1",
+    "retention_s": 0.00020299013704061508,
+    "handoff_s": 0.00018615787848830223
+  },
+  {
+    "key": "bunny:327beaaee2786cfe:1",
+    "retention_s": 0.00020486162975430489,
+    "handoff_s": 0.0001972457394003868
+  },
+  {
+    "key": "bunny:90d1dbc56c56d1f5:1",
+    "retention_s": 0.00031832093372941017,
+    "handoff_s": 0.00021654414013028145
+  },
+  {
+    "key": "bunny:84909f389f706e72:2",
+    "retention_s": 0.00021349918097257614,
+    "handoff_s": 0.00019557587802410126
+  },
+  {
+    "key": "bunny:1321071c67199c6a:0",
+    "retention_s": 0.00022248877212405205,
+    "handoff_s": 0.00019674655050039291
+  },
+  {
+    "key": "bunny:51cdacd5ad07d3cd:0",
+    "retention_s": 0.0002074562944471836,
+    "handoff_s": 0.0008011171594262123
+  },
+  {
+    "key": "bunny:1321071c67199c6a:1",
+    "retention_s": 0.00023850705474615097,
+    "handoff_s": 0.0001955479383468628
+  },
+  {
+    "key": "bunny:51cdacd5ad07d3cd:1",
+    "retention_s": 0.00021219393238425255,
+    "handoff_s": 0.000205168966203928
+  },
+  {
+    "key": "bunny:1321071c67199c6a:2",
+    "retention_s": 0.00020662276074290276,
+    "handoff_s": 0.00019267015159130096
+  },
+  {
+    "key": "bunny:51cdacd5ad07d3cd:2",
+    "retention_s": 0.00020971987396478653,
+    "handoff_s": 0.00019329600036144257
+  },
+  {
+    "key": "bunny:348e27c73cdf58d7:1",
+    "retention_s": 0.00020981021225452423,
+    "handoff_s": 0.00019767507910728455
+  },
+  {
+    "key": "bunny:fed905f30093ad71:0",
+    "retention_s": 0.00020605698227882385,
+    "handoff_s": 0.0001913611777126789
+  },
+  {
+    "key": "bunny:fed905f30093ad71:1",
+    "retention_s": 0.00020995596423745155,
+    "handoff_s": 0.0001914510503411293
+  },
+  {
+    "key": "bunny:fed905f30093ad71:2",
+    "retention_s": 0.00022289669141173363,
+    "handoff_s": 0.0001899278722703457
+  },
+  {
+    "key": "bunny:b694a68739832591:0",
+    "retention_s": 0.00020363787189126015,
+    "handoff_s": 0.00020420784130692482
+  },
+  {
+    "key": "bunny:b694a68739832591:1",
+    "retention_s": 0.00020437315106391907,
+    "handoff_s": 0.00019130902364850044
+  },
+  {
+    "key": "bunny:b694a68739832591:2",
+    "retention_s": 0.00020534498617053032,
+    "handoff_s": 0.00018743379041552544
+  },
+  {
+    "key": "bunny:ea4a310ae994d6a6:2",
+    "retention_s": 0.0002061869017779827,
+    "handoff_s": 0.00019319774582982063
+  },
+  {
+    "key": "bunny:2988252a8fc616d9:0",
+    "retention_s": 0.0002027740702033043,
+    "handoff_s": 0.00018718000501394272
+  },
+  {
+    "key": "bunny:35e3c97d435f99d9:0",
+    "retention_s": 0.00021118996664881706,
+    "handoff_s": 0.00018967874348163605
+  },
+  {
+    "key": "bunny:3819300f98a98666:0",
+    "retention_s": 0.00020908936858177185,
+    "handoff_s": 0.00019531277939677238
+  },
+  {
+    "key": "bunny:2988252a8fc616d9:1",
+    "retention_s": 0.00020204391330480576,
+    "handoff_s": 0.00018811598420143127
+  },
+  {
+    "key": "bunny:35e3c97d435f99d9:1",
+    "retention_s": 0.0002938290126621723,
+    "handoff_s": 0.00020643183961510658
+  },
+  {
+    "key": "bunny:3819300f98a98666:1",
+    "retention_s": 0.0002176780253648758,
+    "handoff_s": 0.0002017570659518242
+  },
+  {
+    "key": "bunny:2988252a8fc616d9:2",
+    "retention_s": 0.000223550945520401,
+    "handoff_s": 0.00020537897944450378
+  },
+  {
+    "key": "bunny:35e3c97d435f99d9:2",
+    "retention_s": 0.00021002301946282387,
+    "handoff_s": 0.00019445596262812614
+  },
+  {
+    "key": "bunny:3819300f98a98666:2",
+    "retention_s": 0.00021719606593251228,
+    "handoff_s": 0.00020011700689792633
+  },
+  {
+    "key": "bunny:1a5fea9c71d106eb:0",
+    "retention_s": 0.0002118423581123352,
+    "handoff_s": 0.00019820407032966614
+  },
+  {
+    "key": "bunny:1a5fea9c71d106eb:1",
+    "retention_s": 0.00020855804905295372,
+    "handoff_s": 0.00019451184198260307
+  },
+  {
+    "key": "bunny:1a5fea9c71d106eb:2",
+    "retention_s": 0.00021452410146594048,
+    "handoff_s": 0.0001977561041712761
+  },
+  {
+    "key": "bunny:5cae8f792024b8d0:2",
+    "retention_s": 0.00021209334954619408,
+    "handoff_s": 0.0002065827138721943
+  },
+  {
+    "key": "bunny:ed7a16cc407a7e1c:1",
+    "retention_s": 0.00020774360746145248,
+    "handoff_s": 0.00019244616851210594
+  },
+  {
+    "key": "bunny:ed7a16cc407a7e1c:2",
+    "retention_s": 0.00021943403407931328,
+    "handoff_s": 0.00019256211817264557
+  },
+  {
+    "key": "bunny:85017ffce418767d:0",
+    "retention_s": 0.00021431408822536469,
+    "handoff_s": 0.00020306603983044624
+  },
+  {
+    "key": "bunny:b223a2a49b6b6d88:0",
+    "retention_s": 0.0002066441811621189,
+    "handoff_s": 0.00019207224249839783
+  },
+  {
+    "key": "bunny:85017ffce418767d:1",
+    "retention_s": 0.00020900415256619453,
+    "handoff_s": 0.00019534630700945854
+  },
+  {
+    "key": "bunny:b223a2a49b6b6d88:1",
+    "retention_s": 0.00020903907716274261,
+    "handoff_s": 0.00020812265574932098
+  },
+  {
+    "key": "bunny:85017ffce418767d:2",
+    "retention_s": 0.00020573893561959267,
+    "handoff_s": 0.00019178399816155434
+  },
+  {
+    "key": "bunny:b223a2a49b6b6d88:2",
+    "retention_s": 0.0002104886807501316,
+    "handoff_s": 0.0001917579211294651
+  },
+  {
+    "key": "long_bench:36c151860fbb76ec:0",
+    "retention_s": 0.000212009996175766,
+    "handoff_s": 0.00018296204507350922
+  },
+  {
+    "key": "long_bench:36c151860fbb76ec:1",
+    "retention_s": 0.00019206292927265167,
+    "handoff_s": 0.00017660623416304588
+  },
+  {
+    "key": "long_bench:36c151860fbb76ec:2",
+    "retention_s": 0.00019076140597462654,
+    "handoff_s": 0.00017706677317619324
+  },
+  {
+    "key": "long_bench:41c7aa8af80ef150:2",
+    "retention_s": 0.000286041758954525,
+    "handoff_s": 0.00019330298528075218
+  },
+  {
+    "key": "long_bench:0ebfb5baf117e338:0",
+    "retention_s": 0.00019957823678851128,
+    "handoff_s": 0.00019509298726916313
+  },
+  {
+    "key": "long_bench:430d893f1241f8e6:0",
+    "retention_s": 0.0002050427719950676,
+    "handoff_s": 0.0001879311166703701
+  },
+  {
+    "key": "long_bench:62e201ffddd71507:0",
+    "retention_s": 0.0001973421312868595,
+    "handoff_s": 0.0001788879744708538
+  },
+  {
+    "key": "long_bench:0ebfb5baf117e338:1",
+    "retention_s": 0.0001930990256369114,
+    "handoff_s": 0.00018565496429800987
+  },
+  {
+    "key": "long_bench:430d893f1241f8e6:1",
+    "retention_s": 0.00019920896738767624,
+    "handoff_s": 0.00018108030781149864
+  },
+  {
+    "key": "long_bench:62e201ffddd71507:1",
+    "retention_s": 0.00019650068134069443,
+    "handoff_s": 0.0001785270869731903
+  },
+  {
+    "key": "long_bench:0ebfb5baf117e338:2",
+    "retention_s": 0.0001940680667757988,
+    "handoff_s": 0.0001931348815560341
+  },
+  {
+    "key": "long_bench:430d893f1241f8e6:2",
+    "retention_s": 0.00020744465291500092,
+    "handoff_s": 0.00019153393805027008
+  },
+  {
+    "key": "long_bench:53ce94a83e9aa5d8:0",
+    "retention_s": 0.0001977737993001938,
+    "handoff_s": 0.0001780148595571518
+  },
+  {
+    "key": "long_bench:fb2424c81c161fe2:0",
+    "retention_s": 0.00020237499848008156,
+    "handoff_s": 0.00018289824947714806
+  },
+  {
+    "key": "long_bench:53ce94a83e9aa5d8:1",
+    "retention_s": 0.000193027313798666,
+    "handoff_s": 0.00017723999917507172
+  },
+  {
+    "key": "long_bench:c9dc8d102cd3dadd:0",
+    "retention_s": 0.0001943330280482769,
+    "handoff_s": 0.00017854198813438416
+  },
+  {
+    "key": "long_bench:c9dc8d102cd3dadd:2",
+    "retention_s": 0.00019347714260220528,
+    "handoff_s": 0.00018088286742568016
+  },
+  {
+    "key": "long_bench:eba428d36251de25:0",
+    "retention_s": 0.00018940214067697525,
+    "handoff_s": 0.00018057506531476974
+  },
+  {
+    "key": "long_bench:eba428d36251de25:1",
+    "retention_s": 0.00020642485469579697,
+    "handoff_s": 0.00017647957429289818
+  },
+  {
+    "key": "long_bench:ffff029473da1f84:1",
+    "retention_s": 0.0001875641755759716,
+    "handoff_s": 0.00017319386824965477
+  },
+  {
+    "key": "long_bench:ffff029473da1f84:2",
+    "retention_s": 0.0001887730322778225,
+    "handoff_s": 0.00017441203817725182
+  },
+  {
+    "key": "long_bench:b20cf7b5625fdaf3:0",
+    "retention_s": 0.0001932070590555668,
+    "handoff_s": 0.00017866306006908417
+  },
+  {
+    "key": "long_bench:50f224eb6dce8136:1",
+    "retention_s": 0.00018761632964015007,
+    "handoff_s": 0.00017423229292035103
+  },
+  {
+    "key": "long_bench:50f224eb6dce8136:2",
+    "retention_s": 0.0002701506018638611,
+    "handoff_s": 0.0001948932185769081
+  },
+  {
+    "key": "long_bench:b20cf7b5625fdaf3:2",
+    "retention_s": 0.00019879918545484543,
+    "handoff_s": 0.0001855120062828064
+  },
+  {
+    "key": "mug:d85ddb86491ffd3c:0",
+    "retention_s": 0.00023237476125359535,
+    "handoff_s": 0.00020337430760264397
+  },
+  {
+    "key": "mug:d85ddb86491ffd3c:1",
+    "retention_s": 0.0002229670062661171,
+    "handoff_s": 0.00019674981012940407
+  },
+  {
+    "key": "mug:d85ddb86491ffd3c:2",
+    "retention_s": 0.00021178321912884712,
+    "handoff_s": 0.00019698916003108025
+  },
+  {
+    "key": "mug:475d6f1b9327a2a4:0",
+    "retention_s": 0.00020470190793275833,
+    "handoff_s": 0.00018915580585598946
+  },
+  {
+    "key": "mug:475d6f1b9327a2a4:1",
+    "retention_s": 0.00021687010303139687,
+    "handoff_s": 0.00019264686852693558
+  },
+  {
+    "key": "mug:d9b7def4a7dda78e:1",
+    "retention_s": 0.00021594669669866562,
+    "handoff_s": 0.00019174301996827126
+  },
+  {
+    "key": "mug:475d6f1b9327a2a4:2",
+    "retention_s": 0.00020592100918293,
+    "handoff_s": 0.00019997311756014824
+  },
+  {
+    "key": "mug:d9b7def4a7dda78e:2",
+    "retention_s": 0.00020179711282253265,
+    "handoff_s": 0.00018689502030611038
+  },
+  {
+    "key": "mug:9aa9e2240f3fd29d:0",
+    "retention_s": 0.00020366394892334938,
+    "handoff_s": 0.00019191298633813858
+  },
+  {
+    "key": "mug:9aa9e2240f3fd29d:1",
+    "retention_s": 0.00020630890503525734,
+    "handoff_s": 0.0001966981217265129
+  },
+  {
+    "key": "mug:9aa9e2240f3fd29d:2",
+    "retention_s": 0.00020298268646001816,
+    "handoff_s": 0.00018854206427931786
+  },
+  {
+    "key": "mug:f877b133fd191316:0",
+    "retention_s": 0.00020676013082265854,
+    "handoff_s": 0.0001871073618531227
+  },
+  {
+    "key": "mug:f877b133fd191316:1",
+    "retention_s": 0.0002032443881034851,
+    "handoff_s": 0.00020860880613327026
+  },
+  {
+    "key": "mug:f877b133fd191316:2",
+    "retention_s": 0.0002070339396595955,
+    "handoff_s": 0.0001859813928604126
+  },
+  {
+    "key": "mug:c5aa5311fa888705:0",
+    "retention_s": 0.00020623113960027695,
+    "handoff_s": 0.00018981890752911568
+  },
+  {
+    "key": "mug:c5aa5311fa888705:1",
+    "retention_s": 0.00021481560543179512,
+    "handoff_s": 0.00019519822672009468
+  },
+  {
+    "key": "mug:c5aa5311fa888705:2",
+    "retention_s": 0.00020384136587381363,
+    "handoff_s": 0.00018923217430710793
+  },
+  {
+    "key": "mug:c26e0047a5ef584d:0",
+    "retention_s": 0.00020965887233614922,
+    "handoff_s": 0.00019753584638237953
+  },
+  {
+    "key": "mug:c26e0047a5ef584d:1",
+    "retention_s": 0.0002936040982604027,
+    "handoff_s": 0.00020320294424891472
+  },
+  {
+    "key": "mug:c26e0047a5ef584d:2",
+    "retention_s": 0.0002255910076200962,
+    "handoff_s": 0.00019759032875299454
+  },
+  {
+    "key": "mug:9d83c09d0957671e:0",
+    "retention_s": 0.0002244720235466957,
+    "handoff_s": 0.0006516333669424057
+  },
+  {
+    "key": "mug:b2c6932a3df37863:0",
+    "retention_s": 0.00025440799072384834,
+    "handoff_s": 0.00019863899797201157
+  },
+  {
+    "key": "mug:9d83c09d0957671e:1",
+    "retention_s": 0.00020976504310965538,
+    "handoff_s": 0.00019824504852294922
+  },
+  {
+    "key": "mug:b2c6932a3df37863:1",
+    "retention_s": 0.00020469492301344872,
+    "handoff_s": 0.0001920219510793686
+  },
+  {
+    "key": "mug:9d83c09d0957671e:2",
+    "retention_s": 0.00021519092842936516,
+    "handoff_s": 0.00019549718126654625
+  },
+  {
+    "key": "mug:b2c6932a3df37863:2",
+    "retention_s": 0.00020597083494067192,
+    "handoff_s": 0.00019983015954494476
+  },
+  {
+    "key": "mug:292b3a6650658d29:0",
+    "retention_s": 0.00020376499742269516,
+    "handoff_s": 0.00019152602180838585
+  },
+  {
+    "key": "mug:292b3a6650658d29:1",
+    "retention_s": 0.00021662376821041107,
+    "handoff_s": 0.00019244523718953133
+  },
+  {
+    "key": "mug:292b3a6650658d29:2",
+    "retention_s": 0.0002084299921989441,
+    "handoff_s": 0.00020215613767504692
+  },
+  {
+    "key": "mug:97b67cbd574f1f7a:1",
+    "retention_s": 0.00021211476996541023,
+    "handoff_s": 0.00019322102889418602
+  },
+  {
+    "key": "mug:97b67cbd574f1f7a:2",
+    "retention_s": 0.00021335529163479805,
+    "handoff_s": 0.000191480852663517
+  },
+  {
+    "key": "mug:e98223d8f38f0e5d:0",
+    "retention_s": 0.0002134600654244423,
+    "handoff_s": 0.00019891373813152313
+  },
+  {
+    "key": "mug:e98223d8f38f0e5d:1",
+    "retention_s": 0.00020179012790322304,
+    "handoff_s": 0.0001881900243461132
+  },
+  {
+    "key": "mug:e98223d8f38f0e5d:2",
+    "retention_s": 0.00020738691091537476,
+    "handoff_s": 0.00019009271636605263
+  },
+  {
+    "key": "pitcher:12171f0e34f46a17:0",
+    "retention_s": 0.00022799987345933914,
+    "handoff_s": 0.00019508879631757736
+  },
+  {
+    "key": "pitcher:f02cf659c9862400:0",
+    "retention_s": 0.00020749494433403015,
+    "handoff_s": 0.00019452208653092384
+  },
+  {
+    "key": "pitcher:f02cf659c9862400:1",
+    "retention_s": 0.0002150610089302063,
+    "handoff_s": 0.0001978641375899315
+  },
+  {
+    "key": "pitcher:60e510d7642b6b5e:0",
+    "retention_s": 0.00021169893443584442,
+    "handoff_s": 0.00019404804334044456
+  },
+  {
+    "key": "pitcher:60e510d7642b6b5e:1",
+    "retention_s": 0.00031344639137387276,
+    "handoff_s": 0.00022140610963106155
+  },
+  {
+    "key": "pitcher:60e510d7642b6b5e:2",
+    "retention_s": 0.00022497866302728653,
+    "handoff_s": 0.00019973330199718475
+  }
+]

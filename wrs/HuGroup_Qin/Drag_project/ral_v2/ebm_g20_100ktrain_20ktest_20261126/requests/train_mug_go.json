@@ -1,0 +1,11 @@
+{
+  "id": "train_mug_go",
+  "stage": "train",
+  "object_id": "mug",
+  "variant": "go",
+  "protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+  "output": "artifacts/train_mug_go",
+  "expected_inputs": {
+    "data/mug/models/go/train_template.json": "07453d1c4d6f79572d11b2657d56f821817a3adcbcb18c6c3465952443e5f6c6"
+  }
+}

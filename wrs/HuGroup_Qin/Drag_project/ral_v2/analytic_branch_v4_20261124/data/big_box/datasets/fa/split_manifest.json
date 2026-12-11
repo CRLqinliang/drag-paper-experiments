@@ -1,0 +1,45 @@
+{
+  "branch_convention": "nova2_analytic_sew_v1",
+  "branch_policy": "regular_roots_only_v1",
+  "manifest_hash": "f1d362f2485f64937120d9b59d288f4c692e11b935d2537decd48e70c90f5e4c",
+  "normalization": "original feature arrays and statistics retained",
+  "split_assignment_hash": "b0618d021cd66493be6e6d73148706bdce7b6a95bbd2271c695e89bf6f4ea50e",
+  "split_policy": "preserve every original split membership",
+  "splits": {
+    "cal": {
+      "excluded_source_indices": [],
+      "masked_mode_labels": 0,
+      "original_n": 18583,
+      "retained_n": 18583,
+      "source_sha256": "d1230e785610cb0f8bbdee8bd19e742807baacaed310fc64b3b74f31c838d803",
+      "undefined_branch_source_indices": []
+    },
+    "test": {
+      "excluded_source_indices": [],
+      "masked_mode_labels": 0,
+      "original_n": 8558,
+      "retained_n": 8558,
+      "source_sha256": "94ba4d9ac3c91a780d14ad0605e3a3f34ee7385ffa6a4070e969799708c08ddb",
+      "undefined_branch_source_indices": []
+    },
+    "train": {
+      "excluded_source_indices": [],
+      "masked_mode_labels": 14,
+      "original_n": 157326,
+      "retained_n": 157326,
+      "source_sha256": "5c765a9d6f2994dada887aee41a65618a307a7e2ea00cd393e90256150ffadad",
+      "undefined_branch_source_indices": [
+        12330,
+        155740
+      ]
+    },
+    "val": {
+      "excluded_source_indices": [],
+      "masked_mode_labels": 0,
+      "original_n": 20533,
+      "retained_n": 20533,
+      "source_sha256": "c365a7ec786fa35e3f17b008dfebbc3ef714cc1012c075c4890760d44c117897",
+      "undefined_branch_source_indices": []
+    }
+  }
+}

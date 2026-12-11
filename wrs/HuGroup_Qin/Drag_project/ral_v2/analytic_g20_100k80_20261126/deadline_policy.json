@@ -1,0 +1,25 @@
+{
+  "version": "deadline_24h_ssh_timing_v1",
+  "enabled": true,
+  "requested_at": 1795600440.0,
+  "deadline_epoch": 1795686840.0,
+  "deadline_local": "2026-11-26 18:54 JST",
+  "timing_host": "a6000",
+  "timing_hostname": "WRS-A6000",
+  "timing_workers": 10,
+  "timing_exclusive": true,
+  "fig7_same_timed_host": true,
+  "authorization": "User explicitly allowed all new timing experiments to move to SSH on 2026-11-25. User maximum computation budget: 24 hours.",
+  "frozen_manifest_hash": "f1d362f2485f64937120d9b59d288f4c692e11b935d2537decd48e70c90f5e4c",
+  "unchanged": [
+    "cohorts",
+    "task counts",
+    "seeds",
+    "candidate budgets",
+    "ten timing workers",
+    "graph checks",
+    "planning settings"
+  ],
+  "amendment": "Timing and Fig.7 platform is now SSH. Do not compare new absolute timings against old local measurements.",
+  "completed_numerical_artifacts_reused": true
+}

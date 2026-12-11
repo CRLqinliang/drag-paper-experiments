@@ -1,0 +1,14 @@
+{
+  "exports": {
+    "all_optimization_and_planning_rows.json": "90c4d742e9439d827397152521840c45fd13f89799b8069e58ddb9002721e968",
+    "paired_time_rows.json": "4c5c940887b75db156de1c22ee83941ddb7847f678937fc79b81fe0fdc98b37a",
+    "independent_task_times.json": "cf80d133bd802b8574022f748e4bc539824f88fe5425cba171fa4d43d35c6d3d",
+    "summary.json": "4d46cc15356ff6d224e3228aa74ee9e33e39970f4a559acc36ecf89fbc9eadbd",
+    "report.txt": "ef58df93ee8df41c9954287a659d0fd5de303e1464b3ceccc46600428a359415"
+  },
+  "ready_sha256": "7378b4e3b430d2b5a9d22fb25301ef6b760e94028293599a5e1d45e66da20da7",
+  "timing_complete_sha256": "705fa9e24d535d408a7788e3c1e772f2a66ed369d758311df043eef385ae6482",
+  "all_60_expected_optimization_rows_verified": true,
+  "original_manuscript_unchanged": true,
+  "finished_at": 1795869790.856628
+}

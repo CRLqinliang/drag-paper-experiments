@@ -1,0 +1,157 @@
+{
+  "models": {
+    "pitcher_fa": {
+      "latest_epoch": 80,
+      "best_epoch": 80,
+      "passed": true
+    },
+    "pitcher_go": {
+      "latest_epoch": 80,
+      "best_epoch": 72,
+      "passed": true
+    },
+    "bottle_fa": {
+      "latest_epoch": 80,
+      "best_epoch": 70,
+      "passed": true
+    },
+    "bottle_go": {
+      "latest_epoch": 80,
+      "best_epoch": 72,
+      "passed": true
+    },
+    "bunny_fa": {
+      "latest_epoch": 80,
+      "best_epoch": 77,
+      "passed": true
+    },
+    "bunny_go": {
+      "latest_epoch": 80,
+      "best_epoch": 76,
+      "passed": true
+    },
+    "big_screwer_fa": {
+      "latest_epoch": 80,
+      "best_epoch": 75,
+      "passed": true
+    },
+    "big_screwer_go": {
+      "latest_epoch": 80,
+      "best_epoch": 73,
+      "passed": true
+    },
+    "mug_fa": {
+      "latest_epoch": 80,
+      "best_epoch": 75,
+      "passed": true
+    },
+    "mug_go": {
+      "latest_epoch": 80,
+      "best_epoch": 78,
+      "passed": true
+    },
+    "long_bench_fa": {
+      "latest_epoch": 80,
+      "best_epoch": 80,
+      "passed": true
+    },
+    "long_bench_go": {
+      "latest_epoch": 80,
+      "best_epoch": 73,
+      "passed": true
+    },
+    "big_box_fa": {
+      "latest_epoch": 80,
+      "best_epoch": 79,
+      "passed": true
+    },
+    "big_box_go": {
+      "latest_epoch": 80,
+      "best_epoch": 73,
+      "passed": true
+    }
+  },
+  "datasets": {
+    "pitcher": {
+      "counts": {
+        "train": 100000,
+        "val": 10000,
+        "cal": 10000,
+        "test": 20000
+      },
+      "duplicate_poses": 0,
+      "cross_split_grid_overlap": 0,
+      "passed": true
+    },
+    "bottle": {
+      "counts": {
+        "train": 100000,
+        "val": 10000,
+        "cal": 10000,
+        "test": 20000
+      },
+      "duplicate_poses": 0,
+      "cross_split_grid_overlap": 0,
+      "passed": true
+    },
+    "bunny": {
+      "counts": {
+        "train": 100000,
+        "val": 10000,
+        "cal": 10000,
+        "test": 20000
+      },
+      "duplicate_poses": 0,
+      "cross_split_grid_overlap": 0,
+      "passed": true
+    },
+    "big_screwer": {
+      "counts": {
+        "train": 100000,
+        "val": 10000,
+        "cal": 10000,
+        "test": 20000
+      },
+      "duplicate_poses": 0,
+      "cross_split_grid_overlap": 0,
+      "passed": true
+    },
+    "mug": {
+      "counts": {
+        "train": 100000,
+        "val": 10000,
+        "cal": 10000,
+        "test": 20000
+      },
+      "duplicate_poses": 0,
+      "cross_split_grid_overlap": 0,
+      "passed": true
+    },
+    "long_bench": {
+      "counts": {
+        "train": 100000,
+        "val": 10000,
+        "cal": 10000,
+        "test": 20000
+      },
+      "duplicate_poses": 0,
+      "cross_split_grid_overlap": 0,
+      "passed": true
+    },
+    "big_box": {
+      "counts": {
+        "train": 100000,
+        "val": 10000,
+        "cal": 10000,
+        "test": 20000
+      },
+      "duplicate_poses": 0,
+      "cross_split_grid_overlap": 0,
+      "passed": true
+    }
+  },
+  "exports_checked": 374,
+  "completed_at": 1795676058.5112135,
+  "passed": true,
+  "checked_at": 1795676288.7874815
+}

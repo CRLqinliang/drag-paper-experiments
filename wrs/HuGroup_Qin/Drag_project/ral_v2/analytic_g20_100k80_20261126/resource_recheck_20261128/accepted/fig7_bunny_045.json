@@ -1,0 +1,9 @@
+{
+  "job": "fig7_bunny_045",
+  "protocol_sha256": "3534e61c66a3eac377ba22dd9e8d117dbf8213b00524155ac99eab89f5d8a960",
+  "output": "resource_recheck_20261128/attempts/fig7_bunny_045/001",
+  "study_done_sha256": "2450a47fda37c293877c16bb3854ee6dbdff689dffa3b873dafe24ca21420a93",
+  "resource_audit_sha256": "379fafee450e9424aef694900b9bd67adfa2095b9ec80fd7518ac5a177abe54a",
+  "clean": true,
+  "accepted_at": 1795852117.7922616
+}

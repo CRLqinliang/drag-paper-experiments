@@ -1,0 +1,11 @@
+{
+  "id": "train_bottle_fa",
+  "stage": "train",
+  "object_id": "bottle",
+  "variant": "fa",
+  "protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+  "output": "artifacts/train_bottle_fa",
+  "expected_inputs": {
+    "data/bottle/models/fa/train_template.json": "fd04a21b13eba11fbd13aa19cad30ab573d3830613ef253d80910b0eb37fdf0f"
+  }
+}

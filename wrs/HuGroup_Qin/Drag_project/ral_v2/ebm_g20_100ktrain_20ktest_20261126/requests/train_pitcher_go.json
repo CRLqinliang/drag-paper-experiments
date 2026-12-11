@@ -1,0 +1,11 @@
+{
+  "id": "train_pitcher_go",
+  "stage": "train",
+  "object_id": "pitcher",
+  "variant": "go",
+  "protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+  "output": "artifacts/train_pitcher_go",
+  "expected_inputs": {
+    "data/pitcher/models/go/train_template.json": "7e082336ef81d87f4a77030dd7cb0b25b5010c9e85e8644f0b7ef8daec9d37ba"
+  }
+}

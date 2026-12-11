@@ -1,0 +1,13 @@
+{
+  "baseline_all_C0": true,
+  "completed_at": 1795748062.3382342,
+  "exports": {
+    "all_rows.json": "9744907a96f289838af96887771857173259eefbc694dbf725501fce88771e55",
+    "cohort.json": "c199e25947a3d85240dfd6886cfbfa06f439e5ee6ad44fc1be0c70f6d36bb942",
+    "protocol.json": "26901e625026861bab11aadcb36b590c1f4549f364ae393d8b607ee34f4542f7",
+    "summary.json": "e5aa4db7b0ab470586adbe769636703339dfa6aa1c1f73462fbf2d078ca21fe7"
+  },
+  "n_evaluations": 750,
+  "n_tasks": 30,
+  "screen_and_sweep_exports_verified": true
+}

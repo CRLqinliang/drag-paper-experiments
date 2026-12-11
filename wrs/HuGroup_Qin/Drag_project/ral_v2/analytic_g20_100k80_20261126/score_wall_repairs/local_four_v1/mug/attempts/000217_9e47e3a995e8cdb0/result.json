@@ -1,0 +1,10 @@
+{
+  "endpoint_mode_counts": [
+    31,
+    15
+  ],
+  "kind": "new",
+  "qualified": false,
+  "reason": "straight_not_C1",
+  "task_id": "9e47e3a995e8cdb0"
+}

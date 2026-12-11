@@ -1,0 +1,11 @@
+{
+  "id": "train_mug_fa",
+  "stage": "train",
+  "object_id": "mug",
+  "variant": "fa",
+  "protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+  "output": "artifacts/train_mug_fa",
+  "expected_inputs": {
+    "data/mug/models/fa/train_template.json": "5daee2de65f9f00979ab453f6a21de96c61ca71fb1c46da3618f36877c991552"
+  }
+}

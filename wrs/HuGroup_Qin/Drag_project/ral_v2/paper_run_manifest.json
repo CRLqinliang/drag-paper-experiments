@@ -1,0 +1,10 @@
+{
+  "campaign": "paired_flat_v1",
+  "prior_spec": {
+    "Lambda": 0.25,
+    "kind": "flat_stay_release",
+    "version": "v1"
+  },
+  "source": "paired_flat_v1",
+  "summary": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/summary_paired_flat_v1.json"
+}

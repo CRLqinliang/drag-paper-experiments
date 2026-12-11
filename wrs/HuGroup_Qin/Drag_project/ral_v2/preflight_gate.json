@@ -1,0 +1,26 @@
+{
+  "big_screwer": {
+    "gate": "pass",
+    "n_duplicate_pose_ids": 0,
+    "n_families_seen": 8,
+    "n_grasps_seen": 28,
+    "n_poses": 2000,
+    "pose_positive_rate": 0.5525
+  },
+  "bottle": {
+    "gate": "pass",
+    "n_duplicate_pose_ids": 0,
+    "n_families_seen": 8,
+    "n_grasps_seen": 31,
+    "n_poses": 2000,
+    "pose_positive_rate": 0.57
+  },
+  "bunny": {
+    "gate": "pass",
+    "n_duplicate_pose_ids": 0,
+    "n_families_seen": 8,
+    "n_grasps_seen": 12,
+    "n_poses": 2000,
+    "pose_positive_rate": 0.3065
+  }
+}

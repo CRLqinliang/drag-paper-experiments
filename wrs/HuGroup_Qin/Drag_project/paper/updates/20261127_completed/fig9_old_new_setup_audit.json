@@ -1,0 +1,15 @@
+{
+  "checked_at": 1795746871.0074499,
+  "old_result": "experiment/results/paper/discretization_v2_grid30/discretization_v2_summary.json",
+  "old_cache": "experiment/trajectory_cache/data/bspline_near_infeasible_full_bottle_57.pkl",
+  "old_grasp_count": 57,
+  "old_environment_module": "wrs.HuGroup_Qin.robot_sim.nova2_wrsv3gripper_regrasp_env_without_wall",
+  "new_grasp_count": 20,
+  "new_grasp_selection": "FPS20",
+  "new_environment_module": "wrs.HuGroup_Qin.robot_sim.nova2_wrsv3gripper_drag_env_with_wall",
+  "new_branch_convention": "nova2_analytic_sew_v1",
+  "frozen_task_count": 30,
+  "frozen_panel_a_denominator": 29,
+  "new_always_invalid_tasks": 10,
+  "interpretation": "Old versus new absolute rate changes conflate grasp set, scene and branch verification changes. Individual contributions are not measured by this comparison."
+}

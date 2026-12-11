@@ -1,0 +1,169 @@
+{
+  "alpha_e_proposed": 32.0,
+  "connectivity_gate": "G10",
+  "connectivity_subsets": [
+    "G10",
+    "G20",
+    "G40",
+    "G80",
+    "G120",
+    "G160"
+  ],
+  "e01": {
+    "n_per_object": 100,
+    "require_g10_valid": false,
+    "resample": true
+  },
+  "full_plan": {
+    "refinement": 20,
+    "repair": 20,
+    "subset": "G20"
+  },
+  "gamma_e_proposed": 32.0,
+  "gamma_e_sensitivity": [
+    16,
+    32,
+    64,
+    128
+  ],
+  "grasp_master": "FPS160",
+  "grasp_subsets": [
+    "G10",
+    "G20",
+    "G40"
+  ],
+  "lambda_default": 0.25,
+  "main_K": 20,
+  "object_display_names": {
+    "big_screwer": "Pentagon",
+    "bottle": "Bottle",
+    "bunny": "Bunny",
+    "mug": "Mug",
+    "pitcher": "Pitcher"
+  },
+  "object_radii": {
+    "big_screwer": 0.061778187117512394,
+    "bottle": 0.14570976208970923,
+    "bunny": 0.10271402429162842,
+    "mug": 0.13456040081879805,
+    "pitcher": 0.15743149857871086
+  },
+  "objects": [
+    "bottle",
+    "bunny",
+    "big_screwer",
+    "mug",
+    "pitcher"
+  ],
+  "optimizer_seeds": [
+    0,
+    1,
+    2
+  ],
+  "paired_quota": {
+    "pairs_per_object": 140,
+    "pairs_total": 700,
+    "per_stratum": 35,
+    "refinement": 70,
+    "repair": 70,
+    "strata": [
+      "c0",
+      "cge1"
+    ]
+  },
+  "proposed_method": "esdp_cma",
+  "proposed_objective": {
+    "J_pr": "J_esdp",
+    "lambda_best": 0,
+    "lambda_btl": 0,
+    "lambda_pos": 0
+  },
+  "proposed_optimizer": "cma_es",
+  "protocol_version": "known_connected_paired_v1",
+  "refinement_search": {
+    "cma_popsize": 10,
+    "cma_sigma0": 0.5,
+    "cma_updates": 10,
+    "grasp_subset": "G20",
+    "hard_cma_H": [
+      10,
+      30,
+      60,
+      110
+    ],
+    "init_scale": 0.5,
+    "methods": {
+      "hard": [
+        "cma_hard"
+      ],
+      "objectives_under_cma": [
+        "cma_j_pos",
+        "cma_j_esdp_without_beta",
+        "cma_j_best",
+        "cma_j_sum",
+        "cma_j_esdp"
+      ],
+      "optimizers_under_j_esdp": [
+        "cma_j_esdp",
+        "gd_j_esdp",
+        "langevin_j_esdp",
+        "random_j_esdp"
+      ]
+    },
+    "noise_std": 0.5,
+    "num_chains": 10,
+    "num_gradient_steps": 10,
+    "protocol_version": "known_connected_paired_v1",
+    "result_dir": "RAL_E03_paired_v1",
+    "shortlist_k": 10,
+    "soft_evals": 110,
+    "step_size": 0.01
+  },
+  "sampling_anchor": "G20",
+  "seeds": {
+    "big_screwer": 303,
+    "bottle": 101,
+    "bunny": 202,
+    "mug": 404,
+    "pitcher": 505
+  },
+  "selection_policy": {
+    "c_star_role": "lexmin_primary",
+    "hard_final_key": "lexmin(C_star, J_shgdp)",
+    "lexmin": true,
+    "shortlist_k": 10,
+    "soft_rank_key": "J_esdp",
+    "soft_shortlist_key": "J_esdp",
+    "zero_release_early_return": true
+  },
+  "stretch": {
+    "filters_shortlist": false,
+    "in_J_pr": false,
+    "role": "diagnostic_only",
+    "symbol": "s_max"
+  },
+  "superseded": [
+    "known_connected_v5",
+    "known_feasible_v4",
+    "ral_v2_n50_pressure_test"
+  ],
+  "watchdog": {
+    "max_retries": 2,
+    "poll_s": 10,
+    "recycle_exit": 75
+  },
+  "workspace_lhs": {
+    "theta": [
+      0.0,
+      6.283185307179586
+    ],
+    "x": [
+      -0.7,
+      0.7
+    ],
+    "y": [
+      0.1,
+      1.0
+    ]
+  }
+}

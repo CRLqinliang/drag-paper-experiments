@@ -1,0 +1,10 @@
+{
+  "protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+  "exports": {
+    "data/big_box/dataset/split_manifest.json": "6bd23bf8dc1a8e955495008cd86afcb4bb282527f3cc9be844db11ea4690b754",
+    "data/big_box/dataset/train.npz": "7c5e787c8778ea4974bf394f367f56d2b5b13c1543dabe7c3e44dde718f76d3d",
+    "data/big_box/dataset/cal.npz": "1db94d2f7f80d4b6838bf695822cebac2e288b3ae2233da50ea12aa5c78b1bab",
+    "data/big_box/dataset/val.npz": "10e2eb8ea39955ea6c91d7f4fc5a70cfec4d77f27e3925aa1392cb6ddfc2c017",
+    "data/big_box/dataset/test.npz": "ac11eac4b45d0c49eca5135c9f872c499e512ed067cc9ba549c3a4c09966f923"
+  }
+}

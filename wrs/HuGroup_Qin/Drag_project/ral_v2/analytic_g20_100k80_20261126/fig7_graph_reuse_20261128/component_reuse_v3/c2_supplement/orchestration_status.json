@@ -1,0 +1,13 @@
+{
+  "phase": "fresh_measurements_complete_pending_statistical_review",
+  "updated_at": 1795869790.296147,
+  "tasks": {
+    "bottle": 3,
+    "bunny": 1,
+    "big_screwer": 3,
+    "mug": 5,
+    "pitcher": 3,
+    "long_bench": 2,
+    "big_box": 3
+  }
+}

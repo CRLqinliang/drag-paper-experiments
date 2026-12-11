@@ -1,0 +1,48 @@
+{
+  "source_summary_sha256": "9ca9d0fef60f363a4d76e518c774004ef95254f024bbcdaa37305cdd9c663f19",
+  "source_verified_sha256": "ea0151993da8ee8593881717db0b974c5cd17f453b910b4f0e0da295f1ea3414",
+  "alphas": [
+    4.0,
+    8.0,
+    12.0,
+    16.0,
+    20.0,
+    24.0,
+    28.0,
+    32.0
+  ],
+  "means": [
+    0.8206992706992707,
+    0.8278421278421277,
+    0.8278421278421277,
+    0.8242706992706993,
+    0.8278421278421277,
+    0.8278421278421277,
+    0.8278421278421277,
+    0.8278421278421277
+  ],
+  "hits": [
+    215,
+    217,
+    217,
+    216,
+    217,
+    217,
+    217,
+    217
+  ],
+  "n_tasks": 261,
+  "n_candidates": 8091,
+  "K_s": 10,
+  "aggregation": "equal object weights",
+  "ylim": [
+    0.82,
+    0.83
+  ],
+  "error_bars_or_shading": false,
+  "ceiling_line_or_label": false,
+  "single_column": true,
+  "script_sha256": "8834b7e9e77cc5a0b29282514107401395ef660dc659947b01583e10bba402aa",
+  "pdf_sha256": "1c59ad00232ac79fc3c1e426f4e6441b007473abf4f26c76d61ce919f76bab92",
+  "png_sha256": "36aa9ed30200a5f52b88a31327ac5085fc3f30a36efda559ab7a4011f264ca18"
+}

@@ -1,0 +1,31 @@
+{
+  "base_code_sha256": "d01e61eb2e65bcdf99f2dfb2b839c0b409e9bd0ee17e646dea8029fd8f18f1b7",
+  "checkpoints": {
+    "big_screwer": 22,
+    "bottle": 127,
+    "bunny": 76,
+    "mug": null
+  },
+  "created_at": 1795682569.7045949,
+  "finite_two_waypoint_expected_counts": [
+    0.0,
+    0.0
+  ],
+  "frozen_input_sha256": {
+    "big_screwer": "58ae791bc5bc2c442b928f3304e331861e090b4afd26a4785054af40518d933e",
+    "bottle": "88f74243fb2c8511c34f84dad36cec6ccc1b3fe9848229d82d5b5a27260e4c64",
+    "bunny": "52fd0da1ed4766e023a12728c732b8b11a23ead10639520ad257f4e5a3c019d5",
+    "mug": "a52d789371fbb845b2fe4c8fe28ccc66a0fb3e2cfd2ecef2f7e719b44e128252"
+  },
+  "infeasible_two_waypoint_expected_counts": [
+    null,
+    null
+  ],
+  "longer_graph_exact_equivalence_cases": 3,
+  "only_modified_behavior": "Return mathematically exact release expectations for two-waypoint graphs; retain original implementation for all longer graphs",
+  "original_repair_service_stopped_before_recovery": true,
+  "overlay_code_sha256": "2e4ad3fbf37d624ce69bc7e3e3378026531be5a5baca9466425ec8f2c923bdc5",
+  "reason": "Bunny attempt76 endpoint-only finite graph has no release layer; optional expected-release diagnostic attempted autograd on a constant",
+  "sampling_geometry_seeds_budgets_unchanged": true,
+  "two_waypoint_original_failure_reproduced": true
+}

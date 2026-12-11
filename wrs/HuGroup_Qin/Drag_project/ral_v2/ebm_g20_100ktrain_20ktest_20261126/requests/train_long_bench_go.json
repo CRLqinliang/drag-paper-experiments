@@ -1,0 +1,11 @@
+{
+  "id": "train_long_bench_go",
+  "stage": "train",
+  "object_id": "long_bench",
+  "variant": "go",
+  "protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+  "output": "artifacts/train_long_bench_go",
+  "expected_inputs": {
+    "data/long_bench/models/go/train_template.json": "fd2c0751e8ece49376a4b01943655c2302d6b97d7eeddd998823fa811a4227b4"
+  }
+}

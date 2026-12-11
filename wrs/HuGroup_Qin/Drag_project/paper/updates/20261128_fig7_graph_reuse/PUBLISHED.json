@@ -1,0 +1,30 @@
+{
+  "published_at": 1795871676.797375,
+  "files_sha256": {
+    "paper/main.tex": "79534b4d4ec4dc5e943598fb82e6cfd20a94e836bd94789c4884ae594b2ebc40",
+    "paper/main.pdf": "4de7355c008e2f5e642f4f03581c666c3164b4a42d36f557969e44a30ff68f9d",
+    "paper/imgs/task_time_graph_reuse_20261128.pdf": "a863bedb5a3c56d2dd7114b09caf1c7f46f2dd99f976deb62ae43bc873697b68",
+    "paper/updates/20261128_fig7_graph_reuse/figure_data.json": "c99c189383481ccbd3e74c9dfb46929f7e5589c2281b3ea9305c00355d5d1107",
+    "paper/updates/20261128_fig7_graph_reuse/fig7e_combined_rows.jsonl": "1b64f5cba556dcaffca42c4348bca5c1807ad0d0e876ce6c77cf98528527412d",
+    "paper/imgs_program/update_fig7_graph_reuse_20261128.py": "1565d4ba84fba01a83542008d0df4ef24eee2e1b86414a5c28a1782eacdf3d52"
+  },
+  "original_figure_size_preserved": true,
+  "panels_a_to_d_pixel_identical": true,
+  "independent_tasks_by_displayed_transition": {
+    "1->0": 80,
+    "2->1": 2,
+    "2->0": 9,
+    "1->1": 51
+  },
+  "supplementary_paired_runs_added": 3,
+  "supplementary_independent_tasks_added": 1,
+  "caption_and_text_updated": true,
+  "no_significance_claim_added": true,
+  "page_count": 9,
+  "no_overfull_or_undefined_references": true,
+  "fig3_fig9_unchanged": true,
+  "visual_review": [
+    "fig7-preview.png",
+    "page-7.png"
+  ]
+}

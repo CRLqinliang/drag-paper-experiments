@@ -1,0 +1,29 @@
+{
+  "root": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126",
+  "service": "drag-new-ebm-experiments-v3-20261126.service",
+  "scheduler": "run_v3.py",
+  "manifest_hash": "0885e93d30ac575ecaa807ea19126c266159494f73b37ba02d25f45ab21f5193",
+  "model_binding_sha256": "81cda79ea7e967537b64a3259e23e5609431a5609c0f6a5103094225438f0807",
+  "uses_all_fourteen_new_ebms": true,
+  "started_at": 1795678724,
+  "parent_model_dependent_queue_stopped": true,
+  "automatic_stop_enabled": false,
+  "scheduler_recovery_at": 1795679449.2385778,
+  "previous_coordinators_fully_stopped": true,
+  "resource_recheck": {
+    "root": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/analytic_g20_100k80_20261126/resource_recheck_20261128",
+    "ssh_service": "drag-resource-recheck-v3-20261128.service",
+    "local_sync_service": "drag-resource-recheck-sync-v3-20261128.service",
+    "protocol_sha256": "3534e61c66a3eac377ba22dd9e8d117dbf8213b00524155ac99eab89f5d8a960",
+    "status": "complete_verified_and_published",
+    "original_campaign_complete": true,
+    "entry": "driver_v3.py",
+    "sync_entry": "sync_v3.py",
+    "protocol_file": "protocol_v3.json",
+    "desktop_platform_baseline_bound": true,
+    "jobs_completed": 23,
+    "completed_at": "2026-11-28T18:10:09.053321+09:00",
+    "publication_record": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/paper/updates/20261128_fig6_fig7_setup_audit/PUBLISHED.json",
+    "setup_audit_record": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/paper/updates/20261128_fig6_fig7_setup_audit/setup_audit.json"
+  }
+}

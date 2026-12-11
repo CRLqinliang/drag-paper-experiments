@@ -1,0 +1,12 @@
+{
+  "id": "label_bottle_023500",
+  "stage": "label",
+  "object_id": "bottle",
+  "start": 23500,
+  "end": 24000,
+  "protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+  "output": "artifacts/label_bottle_023500",
+  "expected_inputs": {
+    "data/bottle/topup_poses.npz": "35aaec033bf979a223dddb1b2bb4c667cc3be8852d50e3f4455665601f3e708f"
+  }
+}

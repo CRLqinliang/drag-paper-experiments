@@ -1,0 +1,39 @@
+{
+  "elapsed_s": 988.4664397239685,
+  "execution": "pretrained_model_import",
+  "exports": {
+    "artifacts/train_bunny_go/comparison.json": "57fb6199160b957b39c9c95f55e048efd4c5223016729340e00a4f3a579ee5e8",
+    "artifacts/train_bunny_go/curve.jsonl": "0d27b5fb423b58fde13383dd09232cbad2e1f64865c6c88d1c67258966c6c899",
+    "artifacts/train_bunny_go/execution_platform.json": "1e5f86986259420360e23bcd922f8eb63c596e5846d27064d83256ad12fef86e",
+    "artifacts/train_bunny_go/progress.json": "b12ac31574536b91dbfd02c2ebe64ada536a7b035b731643f169c616a8dbfced",
+    "data/bunny/models/go/calibration_report.json": "3768cde1e92a1d8a60c8e14c8dd39f48a6a2b9c40e9450cd6d265d7fffaf91e0",
+    "data/bunny/models/go/checkpoints/best.pt": "4bb7b15e290c6fa27c1f3c5afb5e98e651c77b385699d28c958b947d2687f9d4",
+    "data/bunny/models/go/checkpoints/latest.pt": "2aa9560ab42d2e8b2648313f5b2cb7b411c7c8511ff0e597948c2e06aab26e60",
+    "data/bunny/models/go/train.yaml": "8c5b94cf71e5d37e7bef03e7c7508a94797f4dcf9d69f6676e29831c1ce9bd02",
+    "data/bunny/models/go/train_template.json": "7fd7c9b4b48cce1fb6cd4c6539464c1eca3d3fd0d9084369367c51df956b33ef"
+  },
+  "fingerprint": "51b732a091237a310a3c014c771f79fdf9220d05546736850e60d49e0d6cde79",
+  "finished_at": 1795668102.9551022,
+  "imported_at": 1795678369.6814804,
+  "job": {
+    "expected_inputs": {
+      "data/bunny/models/go/train_template.json": "7fd7c9b4b48cce1fb6cd4c6539464c1eca3d3fd0d9084369367c51df956b33ef"
+    },
+    "id": "train_bunny_go",
+    "object_id": "bunny",
+    "output": "artifacts/train_bunny_go",
+    "protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+    "stage": "train",
+    "variant": "go"
+  },
+  "job_id": "train_bunny_go",
+  "manifest_hash": "0885e93d30ac575ecaa807ea19126c266159494f73b37ba02d25f45ab21f5193",
+  "protocol_sha256": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee",
+  "result_hash": "3809695b548ab4cbc057a0680903e7abfb2a681a38f4f526270799cd5835f32b",
+  "reused_from": {
+    "done_json": "/home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/ral_v2/ebm_g20_100ktrain_20ktest_20261126/artifacts/train_bunny_go/done.json",
+    "done_sha256": "d4d19bcc54b0951ab57c6b624907a331e7e3b4ec5e9b13f36cbaa560a5ee5628",
+    "manifest_hash": "ebfe4bdb5d4f3c0c189925db9543136a2594a5a4e74632ad7bc6d58feaee26ee"
+  },
+  "stage": "train"
+}

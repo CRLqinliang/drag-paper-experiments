@@ -1,0 +1,15 @@
+{
+  "activated_at": 1795684272.230694,
+  "completed_at": 1795682267.5567873,
+  "mask_hashes_sha256": "ccfe14e36b53f8f823ac12d49d64fa0fd43649d677ecd097e59e4d5bd4067623",
+  "migration_sha256": "fdce7edcc72ec000cecac83d808dddd0f97e80242131a1a045dc369f834a7a13",
+  "planning_results_used_for_selection": false,
+  "replaced": 2,
+  "retained": 28,
+  "source_sha256": "fe3d7c40c48edac764352cca0ab66a0d3f0539d958a0450a8718ffbad18fdc79",
+  "splits": {
+    "e08_calibration": 7,
+    "e08_test": 23
+  },
+  "tasks": 30
+}

@@ -1,0 +1,156 @@
+protocol_version: drag_v8
+paths:
+  grasp_pickle: /home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Shared_grasp_project/grasps/Bottle/bottle_grasp_57.pickle
+  object_mesh: /home/lqin/Desktop/wrs/wrs/HuGroup_Qin/objects/meshes/bottle.stl
+  trajectory_cache: /home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/new_experiment/datasets/cache/opt_parents/opt_parents.pkl
+  family_aware_checkpoint: /home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/family_aware_ebm/checkpoints/family_aware_ebm/best.pt
+  grasp_only_checkpoint: /home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/family_aware_ebm/checkpoints/grasp_only_ebm/best.pt
+  mask_cache_dir: /home/lqin/Desktop/wrs/wrs/HuGroup_Qin/Drag_project/new_experiment/datasets/cache
+graph:
+  num_grasps: 57
+  num_ik_families: 8
+  mu_switch: 1.0
+  mu_regrasp: 1.0
+  tau_joint_deg: 17.2
+  lambda_eval: 0.25
+surrogate:
+  energy_threshold: FROM_CALIBRATION
+  energy_temperature: FROM_CALIBRATION
+proposal:
+  num_chains: 10
+  num_gradient_steps: 10
+  shortlist_k: 5
+  cma_budget: 5
+  step_size: 0.02
+  init_scale: 0.1
+  n_ctrl: 13
+  degree: 3
+  opt_scale_xy: 0.05
+  opt_scale_theta: 0.3
+  lambda_gen:
+  - 0.25
+  - 0.5
+  - 1.0
+  - 2.0
+  - 4.0
+  seeds:
+  - 0
+  - 1
+  - 2
+  resample:
+    target_step_xy: 0.01
+    target_step_theta: 0.05
+    min_waypoints: 20
+    max_waypoints: 300
+data:
+  mode: full
+  smoke:
+    common_pool_tasks: 5
+    perturbations_per_scale: 2
+    calibration_tasks_per_cohort: 3
+    test_tasks_per_cohort: 5
+    sensitivity_tasks: 5
+    e3_n_pass: 20
+    e3_n_fail: 20
+  full:
+    common_pool_tasks: 30
+    perturbations_per_scale: 6
+    calibration_tasks_per_cohort: 20
+    test_tasks_per_cohort: 100
+    sensitivity_tasks: 50
+    e3_n_pass: 100
+    e3_n_fail: 100
+  perturb_scales:
+    s002: 0.02
+    s004: 0.04
+    s007: 0.07
+    s011: 0.11
+    s016: 0.16
+  hard_pass_target_lo: 0.4
+  hard_pass_target_hi: 0.7
+  min_pose_feasible_ratio: 0.5
+  mixed_task_target: 0.6
+e1:
+  lambda_sweep:
+  - 0.25
+  mass_cutoff: 0.999
+  max_r: 10
+  max_s: 10
+  dup_factors:
+  - 1
+  - 2
+  - 4
+  - 8
+e2:
+  k_sweep:
+  - 1
+  - 3
+  - 5
+  - 10
+  n_calibration_tasks: 5
+  methods:
+  - j_pos
+  - j_esdp_without_beta
+  - j_best
+  - j_esdp
+  - j_esdp_plus_j_pos
+  - random
+e3:
+  eta_test: 0.02
+  directions:
+  - random
+  - j_pos
+  - j_esdp_without_beta
+  - j_best
+  - j_esdp
+e7:
+  alpha_grid:
+  - 0.5
+  - 0.75
+  - 1.0
+  - 1.25
+  - 1.5
+  tau_joint_deg_grid:
+  - 10.0
+  - 12.5
+  - 15.0
+  - 17.5
+  - 20.0
+e8:
+  P_sweep:
+  - 1
+  - 3
+  - 5
+  - 10
+  n_tasks: 20
+  n_robot_tasks: 10
+stats:
+  num_bootstrap: 2000
+  confidence_level: 0.95
+device: cuda
+seed: 7
+cal:
+  shared:
+    lambda_gen: 0.25
+    scale_file: experiments/e02_surrogate_ranking/results/e02_scales.json
+    scale_hash: 1c0e9680c637a420
+  e04:
+    step_size: 0.02
+    init_scale: 0.1
+    noise_std: 0.05
+    lambda_pos: 2.0
+    noise_anneal_final_frac: 1.0
+    grad_clip_norm: null
+    num_chains: 10
+    num_gradient_steps: 10
+    shortlist_k: 10
+  e05:
+    step_size: 0.01
+    noise_std: 0.02
+    scales_plan:
+    - - 1.0
+      - 3
+    - - 2.0
+      - 3
+    - - 3.0
+      - 4
